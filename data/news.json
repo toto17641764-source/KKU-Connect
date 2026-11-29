@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-29T04:03:37.217Z",
+  "updatedAt": "2026-11-29T14:36:58.005Z",
   "sources": [
     {
       "id": "med",
@@ -265,6 +265,17 @@
     }
   ],
   "items": [
+    {
+      "title": "ช่างคึด ครั้งที่ 18 เทศกาลอาร์ตอีสานบ้านนา 11–13 ธ.ค. ที่สถาปัตย์ มข.",
+      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1pX1ZtMTN4TXdTTVd5NGpTY1VKem9rNXpoNkJ4cE9pTUlLZDdpNEc2emNaTHZ4OE9kd19YemMxTTdleTlkdW9yLVJXWHF3ZzBDU0VSX1NqNzdzMjdYMjM2R1VEVTFzUE5f?oc=5",
+      "outlet": "ขอนแก่นลิงก์ Khon Kaen Link",
+      "publishedAt": "2026-11-28T17:00:00.000Z",
+      "sourceId": "arch",
+      "category": "คณะสถาปัตยกรรมศาสตร์",
+      "image": null,
+      "topic": "activity",
+      "imageSrc": null
+    },
     {
       "title": "22 นักศึกษาคณะวิทยาศาสตร์ มข. คว้ารางวัลผลการศึกษายอดเยี่ยมทางวิทยาศาสตร์ระดับประเทศ",
       "link": "https://sc.kku.ac.th/news/133422/",
@@ -838,23 +849,23 @@
       "imageSrc": null
     },
     {
-      "title": "คณะวิทยาศาสตร์ มข. เปิดบ้านแนะแนวศึกษาต่อ ต้อนรับนักเรียนจากระยอง–ยโสธร เปิดมุมมองการเรียนรู้และเส้นทางอาชีพด้านวิทยาศาสตร์ - Khon Kaen University",
-      "link": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE02bWNPeHlmWlJRRkxQZ2RDQVJkaFdvN0wwOG1UMDZ4Q0QyZnhhRDR2bWk2V3JvanpuN2hVX2FtSDllTGFOek1R?oc=5",
-      "outlet": "มหาวิทยาลัยขอนแก่น (KKU)",
-      "publishedAt": "2026-11-13T08:00:00.000Z",
-      "sourceId": "sci",
-      "category": "คณะวิทยาศาสตร์",
-      "image": null,
-      "topic": "activity",
-      "imageSrc": null
-    },
-    {
       "title": "คณะเกษตรศาสตร์ มข. จัดค่ายอาสาพัฒนาและเผยแพร่วิชาการเกษตร นำความรู้สู่ชุมชน สร้างจิตอาสาและเรียนรู้วิถีชีวิตท้องถิ่น - Khon Kaen University",
       "link": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE1HVFFRY1l3NVVFWEpoMlNBUXBleEZ6Qkxud1V2WFBoMU9mdTN6NlNrT0Jfd1JXYVBUS0ZXWGR3bHJYejUzSGtz?oc=5",
       "outlet": "มหาวิทยาลัยขอนแก่น (KKU)",
       "publishedAt": "2026-11-13T08:00:00.000Z",
       "sourceId": "agri",
       "category": "คณะเกษตรศาสตร์",
+      "image": null,
+      "topic": "activity",
+      "imageSrc": null
+    },
+    {
+      "title": "คณะวิทยาศาสตร์ มข. เปิดบ้านแนะแนวศึกษาต่อ ต้อนรับนักเรียนจากระยอง–ยโสธร เปิดมุมมองการเรียนรู้และเส้นทางอาชีพด้านวิทยาศาสตร์ - Khon Kaen University",
+      "link": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE02bWNPeHlmWlJRRkxQZ2RDQVJkaFdvN0wwOG1UMDZ4Q0QyZnhhRDR2bWk2V3JvanpuN2hVX2FtSDllTGFOek1R?oc=5",
+      "outlet": "มหาวิทยาลัยขอนแก่น (KKU)",
+      "publishedAt": "2026-11-13T08:00:00.000Z",
+      "sourceId": "sci",
+      "category": "คณะวิทยาศาสตร์",
       "image": null,
       "topic": "activity",
       "imageSrc": null
@@ -1762,17 +1773,6 @@
       "imageSrc": null
     },
     {
-      "title": "คณบดีคณะเศรษฐศาสตร์ มข. ได้รับเชิญร่วมเวทีเสวนานานาชาติด้านการเติบโตสีเขียวของแอฟริกา ในงาน IMF–World Bank Annual Meetings 2026",
-      "link": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE1iZ3phUGdNeS1EdjF1Vjljd29pVjQxSGlreDBhMDEyaXh5QzU4Zlg5V0hXWWkwaFljZ3BpT2VRWUNZQXVSSmlr?oc=5",
-      "outlet": "มหาวิทยาลัยขอนแก่น (KKU)",
-      "publishedAt": "2026-10-13T07:00:00.000Z",
-      "sourceId": "econ",
-      "category": "คณะเศรษฐศาสตร์",
-      "image": null,
-      "topic": "activity",
-      "imageSrc": null
-    },
-    {
       "title": "มาแล้ว! ม.ขอนแก่น เปิดรับสมัครสอบ \"วิชาเฉพาะ\" 14 - 18 ต.ค. นี้ ใช้ยื่น Quota70",
       "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTFBPOVRGTEF3Vk5SLXg2aGV0NFowcDFoQkN6OUU0ektvNlhyTVZlLXdnaUs5MDVGVTRELW55YmtGWVViWWJGWVVhUQ?oc=5",
       "outlet": "Dek-D.com",
@@ -1781,6 +1781,17 @@
       "category": "มข.",
       "image": null,
       "topic": "study",
+      "imageSrc": null
+    },
+    {
+      "title": "คณบดีคณะเศรษฐศาสตร์ มข. ได้รับเชิญร่วมเวทีเสวนานานาชาติด้านการเติบโตสีเขียวของแอฟริกา ในงาน IMF–World Bank Annual Meetings 2026",
+      "link": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE1iZ3phUGdNeS1EdjF1Vjljd29pVjQxSGlreDBhMDEyaXh5QzU4Zlg5V0hXWWkwaFljZ3BpT2VRWUNZQXVSSmlr?oc=5",
+      "outlet": "มหาวิทยาลัยขอนแก่น (KKU)",
+      "publishedAt": "2026-10-13T07:00:00.000Z",
+      "sourceId": "econ",
+      "category": "คณะเศรษฐศาสตร์",
+      "image": null,
+      "topic": "activity",
       "imageSrc": null
     },
     {
@@ -4652,17 +4663,6 @@
       "category": "วิทยาลัยการคอมพิวเตอร์",
       "image": null,
       "topic": "study",
-      "imageSrc": null
-    },
-    {
-      "title": "คณะทันตแพทยศาสตร์ มข. ผนึกกำลังคณะแพทยศาสตร์ มข. จัดค่ายวิชาการ “พระธาตุพนมทองคำวิทยานุสรณ์ ครั้งที่ 13” จุดประกายเยาวชนสู่เส้นทางสายสุขภาพ - Khon Kaen University",
-      "link": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE1IbDBmZWhDTzE1V1o4NEN4VGRiRkRJVFhpOUZyVDB6WElxV3UtMGJDcUVkUDMyakxuMlBSdkVzM2QyVjBxTUJR?oc=5",
-      "outlet": "มหาวิทยาลัยขอนแก่น (KKU)",
-      "publishedAt": "2026-05-06T03:24:56.000Z",
-      "sourceId": "med",
-      "category": "คณะแพทยศาสตร์",
-      "image": null,
-      "topic": "activity",
       "imageSrc": null
     }
   ]
