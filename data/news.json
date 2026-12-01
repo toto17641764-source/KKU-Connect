@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-30T17:30:08.351Z",
+  "updatedAt": "2026-12-01T07:56:51.617Z",
   "sources": [
     {
       "id": "med",
@@ -303,8 +303,8 @@
       "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPUFJWV3UwQmc3Zm04cFRpXzFWYmJRRUlVUnlJUEh2WTN1NDFiZ3VlWEhTckJPMGpCbUVsWGg3NjgzeHBFUTVpelZrSWNHSlhLN2g4Rk9WaXQtOExTVi1nQnRxNHVkblVuRjVQNFh4NE1pMUhyWElmV0JZR2JtY3VwUHB3V2UzRms4UEVlR19Bc1QtNHJtSHc?oc=5",
       "outlet": "ขอนแก่นลิงก์ Khon Kaen Link",
       "publishedAt": "2026-11-30T06:55:11.000Z",
-      "sourceId": "med",
-      "category": "คณะแพทยศาสตร์",
+      "sourceId": "nurse",
+      "category": "คณะพยาบาลศาสตร์",
       "image": null,
       "topic": "study",
       "imageSrc": null
@@ -369,8 +369,8 @@
       "link": "https://news.google.com/rss/articles/CBMiR0FVX3lxTFBCb25BRHVGV0pxc24yNXNfVm9mcUp6aEluckxYZno1YjA2TTEzb2JOR19sd1p5OTY2dXh5VE9ETzhpQ19IWlJJ?oc=5",
       "outlet": "มหาวิทยาลัยขอนแก่น (KKU)",
       "publishedAt": "2026-11-27T08:00:00.000Z",
-      "sourceId": "gs",
-      "category": "บัณฑิตวิทยาลัย",
+      "sourceId": "kku",
+      "category": "มข.",
       "image": null,
       "topic": "study",
       "imageSrc": null
@@ -4307,8 +4307,8 @@
       "link": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE1JRHN4ck4zQkhFTVBUX0FhZU9GQ2x5clN1NmFmSEEtazNOWWtvZkNkTjFtUDZpYTBWVThHbW1kcnRGV3dPckdV?oc=5",
       "outlet": "มหาวิทยาลัยขอนแก่น (KKU)",
       "publishedAt": "2026-06-10T07:00:00.000Z",
-      "sourceId": "kku",
-      "category": "มข.",
+      "sourceId": "arch",
+      "category": "คณะสถาปัตยกรรมศาสตร์",
       "image": null,
       "topic": "research",
       "imageSrc": null
