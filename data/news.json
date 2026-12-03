@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-02T05:12:53.350Z",
+  "updatedAt": "2026-12-03T05:42:03.702Z",
   "sources": [
     {
       "id": "med",
@@ -266,6 +266,28 @@
   ],
   "items": [
     {
+      "title": "📢 ประชาสัมพันธ์ทุนสนับสนุนนักศึกษาระดับบัณฑิตศึกษาเพื่อศึกษาวิจัย ณ ต่างประเทศ ประจำปีงบประมาณ พ.ศ. 2570",
+      "link": "https://sc.kku.ac.th/%e0%b8%97%e0%b8%b8%e0%b8%99%e0%b9%81%e0%b8%a5%e0%b8%b0%e0%b8%81%e0%b8%b4%e0%b8%88%e0%b8%81%e0%b8%a3%e0%b8%a3%e0%b8%a1-%e0%b8%aa%e0%b8%b3%e0%b8%ab%e0%b8%a3%e0%b8%b1%e0%b8%9a%e0%b8%99%e0%b8%b1%e0%b8%81/133797/",
+      "outlet": "เว็บไซต์คณะ",
+      "publishedAt": "2026-12-02T23:56:36.000Z",
+      "sourceId": "sci",
+      "category": "คณะวิทยาศาสตร์",
+      "image": null,
+      "topic": "scholarship",
+      "imageSrc": null
+    },
+    {
+      "title": "ขอเชิญชมนิทรรศการศิลปกรรม “แรงบันดาลใจ (Inspiration)” ณ หอศิลป์ มหาวิทยาลัยขอนแก่น",
+      "link": "https://news.google.com/rss/articles/CBMizwJBVV95cUxOUndoZmJVeXIyVUgtQm95SHpoMzVZNkxmN2xlYVJQeWt6WWJ6MmpzN080dHBFRm82TTBBTDMtTVM1TmFCTklnRGZjRHdIRG1sYnZNR0ZhTTVhcGtPTEQ3eVhoVHJ2Z0x0THJCOEFfemhpVGxuSHVpZ1JvVjdSdXM4SjNBZVRPQm1tdC1vdm9fYUlvNThnTy1mSk5RYWptcFJYZVRUamo2THZ0SnBmcmZyMDd2QkRJLUQ3akE0bkVHVXpTYjg4X082SWZUUS1LNzlzZTVaQWRmRUl1eEkyOTZHUk1DNmZSOXNKcFVUTW9NeFZydzMxbU52dE1sOERKa3FiaXBtcXFrS3Ribl81S0NEUmJGM2RzeXh3c2dzaHV4bmRRYjZWcmJ2REtJUGFrbzF6MlJFNTVYWjQ1b1lnbkhKdG1SREdLay1IR1lITEJoVQ?oc=5",
+      "outlet": "มหาวิทยาลัยขอนแก่น (KKU)",
+      "publishedAt": "2026-12-02T23:01:46.000Z",
+      "sourceId": "kku",
+      "category": "มข.",
+      "image": null,
+      "topic": "activity",
+      "imageSrc": null
+    },
+    {
       "title": "คณะศึกษาศาสตร์ มข. ร่วมภาคภูมิใจ สโมสรนักศึกษาคว้า 4 รางวัลจากงาน SITHAN KKU INTERNATIONAL FESTIVAL 2026 สะท้อนพลังสร้างสรรค์ของนักศึกษา สืบสานศิลปวัฒนธรรม",
       "link": "https://ednet.kku.ac.th/news/21824/",
       "outlet": "เว็บไซต์คณะ",
@@ -288,6 +310,17 @@
       "imageSrc": null
     },
     {
+      "title": "มหาวิทยาลัยขอนแก่น ร่วมกับ มูลนิธิสถาบันพลังจิตตานุภาพ หลวงพ่อวิริยังค์ สิรินฺธโร ขอเชิญร่วมงานประชุมวิชาการ สมาธิเพื่อสุขภาวะองค์รวม : งานวิจัย นวัตกรรมและการประยุกต์ใช้ 8 ธันวาคม นี้ - Khon Kaen University",
+      "link": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE9XanU3OXBPYmJSbC1TRlB6d0daZ3BuckZiTDZ6M1R5aGpja21KMVNFUUZTUDRESmN5YTA3OXJ0cGZZVXIwTzFF?oc=5",
+      "outlet": "มหาวิทยาลัยขอนแก่น (KKU)",
+      "publishedAt": "2026-12-01T15:36:05.000Z",
+      "sourceId": "kku",
+      "category": "มข.",
+      "image": null,
+      "topic": "research",
+      "imageSrc": null
+    },
+    {
       "title": "โครงการ Presentation for International CWIE KKU ประจำภาคการศึกษาต้น ปีการศึกษา 2569",
       "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1IdERDeVR3RzdTTi1hS19fcWJkeXhMUVh5VTVYYzBleUxXa0gtMGJGSzg4MEtaUnNTQjh1czloajhqMnc3aGF1OVphYngtM0k?oc=5",
       "outlet": "มหาวิทยาลัยขอนแก่น (KKU)",
@@ -296,6 +329,17 @@
       "category": "มข.",
       "image": null,
       "topic": "other",
+      "imageSrc": null
+    },
+    {
+      "title": "ศูนย์นวัตกรรมการเรียนการสอน มข. จัดเวทีแลกเปลี่ยนเรียนรู้เครือข่ายอุดมศึกษาอีสานตอนบน พร้อมมอบรางวัลสื่อนวัตกรรมต้นแบบ ประจำปี 2569 - Khon Kaen University",
+      "link": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE51a09KdG1mYVQxVVVnaXNLX3V1VU8zQTh0VnhfUzdkX0NHZXRzTkE1VEVZTHdBXzRSbXd6Rjl0OFh0aktVWnhB?oc=5",
+      "outlet": "มหาวิทยาลัยขอนแก่น (KKU)",
+      "publishedAt": "2026-12-01T08:00:00.000Z",
+      "sourceId": "kku",
+      "category": "มข.",
+      "image": null,
+      "topic": "research",
       "imageSrc": null
     },
     {
@@ -325,8 +369,8 @@
       "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOSF9vaU5tS1pPcHJIcnRkYUh0Q0JaRkJvUG1YZER5TXBvdzJidkFjeDBjYTdhYXdNSTF5S3RoVW1VN0Zad0VJazJsRGVaSlhiYXhMN0x5SmJObUx5bmNMM09udEVWVnlpWW5RdTk0OXRGNFVyQXRUUHJRUDZzN2Zpajg5V2RRR2pU?oc=5",
       "outlet": "ขอนแก่นลิงก์ Khon Kaen Link",
       "publishedAt": "2026-11-30T06:55:25.000Z",
-      "sourceId": "nurse",
-      "category": "คณะพยาบาลศาสตร์",
+      "sourceId": "eng",
+      "category": "คณะวิศวกรรมศาสตร์",
       "image": null,
       "topic": "study",
       "imageSrc": null
@@ -399,7 +443,7 @@
     },
     {
       "title": "22 นักศึกษาคณะวิทยาศาสตร์ มข. คว้ารางวัลผลการศึกษายอดเยี่ยมทางวิทยาศาสตร์ระดับประเทศ",
-      "link": "https://sc.kku.ac.th/news/133422/",
+      "link": "https://sc.kku.ac.th/studentnews/133422/",
       "outlet": "เว็บไซต์คณะ",
       "publishedAt": "2026-11-27T11:04:12.000Z",
       "sourceId": "sci",
@@ -880,6 +924,17 @@
       "image": "assets/news/de62c080a92b890e.jpg",
       "topic": "activity",
       "imageSrc": "https://kkbs.kku.ac.th/wp-content/uploads/2026/11/j-mat-award-35-3-1024x683.jpg"
+    },
+    {
+      "title": "UPDATE: 14 คณะทางการแพทย์ส่งอาจารย์ นักศึกษา ร่วมสิงห์อาสา ออกหน่วยแพทย์ฯ 9 จังหวัด สิงห์อาสา โดย มูลนิธิพระยาภิรมย์ภักดี และ บริษัท บุญรอดบริวเวอรี่ จำกัด เดินหน้าภารกิจหน่วยแพทย์เคลื่อนที่สิงห์อาสาปีที่ 39 ร่วมกับ 9 มหาวิทยาลัย 14 คณะทางการแพทย์ ลงพื้นที่ตรวจสุขภาพฟรีแก่ประชาชนในพื้นที่ห่างไกล 9 จังหวัด เชียงใหม่ เชียงราย ขอนแก่น มหาสารคาม สุราษฎร์ธานี นครปฐม สิงห์บุรี ปทุมธานี อยุธยา โดยเริ่มที่ชุมชนต.ป่าเมี่ยง อ.ดอยสะเก็ด จ.เชียงใหม่ การลงพื้นที่ที่เชียงใหม่ในครั้งนี้ จะมุ่งคัดกรองโรคทางเดินหายใจและโรคปอดจากปัญหาฝุ่น PM2.5 พร้อมให้บริการตรวจสุขภาพทั่วไปครบวงจร ทั้งตรวจคัดกรองโรคไม่ติดต่อเรื้อรัง (NCDs) ทันตกรรม รวมถึงโรคกระดูกและข้อ ผศ.พญ.ปัญจพร วงศ์มณีรุ่ง รองผู้อำนวยการโรงพยาบาลมหาราชนครเชียงใหม่ กล่าวว่า \"วิกฤตฝุ่น PM2.5 ในภาคเหนือส่งผลกระทบโดยตรงต่อโรคระบบทางเดินหายใจของประชาชนในภาคเหนือ การนำหน่วยแพทย์เคลื่อนที่เข้าไปให้บริการถึงชุมชน และการตรวจสุขภาพจะช่วยให้ตรวจพบและดูแลความผิดปกติได้ตั้งแต่ระยะเริ่มต้น ขณะเดียวกันยังเป็นห้องเรียนชีวิตสำหรับนักศึกษาและแพทย์รุ่นใหม่ ให้ได้",
+      "link": "https://news.google.com/rss/articles/CBMihwdBVV95cUxOaHJLZ2taTmZXampKc25ObGZfNF9GRVlxeXBGdEFVd2RWaGViRjdmN2ttNWd5RFJwWklGNHN6UFJnNTU2UTRYbTVvOElxRTJURklEYlJLcGY0Yl80dkoxTTRjUUNYZ29nVF91aDcwazlYUWYyQmdwYXNWUVlOcjZXSS1ReGRSNGxkZE1USFpERm90dHg1Z0Y5Zm5UMjUzekpfRF9QNHpoVndPS25TOFBrU0NKa2JRdlJGR0MwSXZrNzZrRFJuem1SUVY1amV1ME1FOFpSQVZCUTJjUjFJQkJ0TEpLc1g1bGY2TC1TTHdMOWcwY0RZczBuaFQ3SUkyRWxaVWdvVHE3WDFEV0dtSzhHN3lTWWpCeWVZQmlqR1VMWGFIeFdGZkF5Mk8zS3JiMXV1emtFSU9walczUklSbjQ3bEF0T0NUUTNRTFlwemU1Z1BsTmhLM29ZczVERDF2Ti12RzNYTGZDQ2toMXNzazNtY0k0cW9ZaThiZ2s4N3A0T2V1Unp3UERtTkxHYkwtcC1UMmNUanMwd1M0U0ZwVnJHUlRISWZWbDhlQkFkUlIzb200SDNaYXJQc0hxT0RsRUpyM3FwZGtNTmZwUVMwUDl3VXNreGdrenR6S0hYbWl6TER1cm1DYWNYVUpXNkw4d3AxZzRfQzhRdVJpTE5sa3ozY1B5bE5CUVdPejdybENqVlNjVnRNTlRtZlhZMVhIemlNVTZzQXQwdEcxRS1PcUtfakNFdzVXdE81bXk4TGVSSDB0MzR0Y05BUkpBWk04VEJMNnYwMkFuc0xmRHBEMThFTHZ0XzRpaUp2X0c4MnFSdXViWm5CZmkwSzBkNWtVRXR1aHlCdThOX1cwU3VRa3Q4LXAxZjM5NnpwUFVXSTIydEZPcjIyanJNRFhjSzBIN1lUM2FsUG15OWUwbUx1a0hWYkFjUjBTTkE5MjEtUnhZQ1BwSjNOR3NtWU5uTFdManpYQjRUdDdQRnlNa193eEhPdlFyT0NUd0cyX2FZUlRFX1B4TGNrNUNwRnVRaGxLdklpcy00VWJYems1RTNrQkFkREFTNjY4YWxTVTd3U1NtdmxEbW90YjBRMGJrb2JUbGh3djBtRVZwYXBtS3JuelhWc1ZRYjFERFFacnk1X25BeXNjSFQ1WWlRbnQ1QnpiTU90d0R1ZXlLb0pqTEw2T0lkUUlPTEVFdm8?oc=5",
+      "outlet": "Facebook",
+      "publishedAt": "2026-11-16T08:00:00.000Z",
+      "sourceId": "med",
+      "category": "คณะแพทยศาสตร์",
+      "image": null,
+      "topic": "other",
+      "imageSrc": null
     },
     {
       "title": "มข. ร่วมจัด “ค่ายเวทีนักวิทยาศาสตร์รุ่นเยาว์แห่งชาติ” ครั้งที่ 22 เปิดเวทีเยาวชนทั่วประเทศแสดงศักยภาพทางวิทยาศาสตร์ - Khon Kaen University",
@@ -4608,61 +4663,6 @@
       "category": "คณะมนุษยศาสตร์และสังคมศาสตร์",
       "image": null,
       "topic": "research",
-      "imageSrc": null
-    },
-    {
-      "title": "บัณฑิตวิทยาลัยจัดอบรม “Smart Officer with Vibe Coding” ยกระดับบุคลากรสู่ยุคดิจิทัล",
-      "link": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE43ZU1ZaFZvYS0tbHlWMXBBeFdZUjd3UTVBMGdjYWdIeTRJZjMtcHJ4VmsxVmI1TzlkSDQ4X1dWaFZCbndfeVdR?oc=5",
-      "outlet": "มหาวิทยาลัยขอนแก่น (KKU)",
-      "publishedAt": "2026-05-19T02:55:36.000Z",
-      "sourceId": "gs",
-      "category": "บัณฑิตวิทยาลัย",
-      "image": null,
-      "topic": "activity",
-      "imageSrc": null
-    },
-    {
-      "title": "คณะเกษตรฯ ม.ขอนแก่น ผนึก ซูมิโตโมฯ ญี่ปุ่น วิจัยด้านยาง และพัฒนา นศ. สหกิจ ขับเคลื่อนอุตสาหกรรมยาง",
-      "link": "https://news.google.com/rss/articles/CBMiQkFVX3lxTE8xT0luVTJYVXdjN0R5TFdrNl82SHhCTVBuUUtLRnFHX2hpRnhGSENQU01HUHFSNHItUXJ2b01PeU9nQQ?oc=5",
-      "outlet": "มหาวิทยาลัยขอนแก่น",
-      "publishedAt": "2026-05-18T14:10:18.000Z",
-      "sourceId": "agri",
-      "category": "คณะเกษตรศาสตร์",
-      "topic": "job",
-      "image": null,
-      "imageSrc": null
-    },
-    {
-      "title": "นักศึกษาชีววิทยา คณะวิทยาศาสตร์ มข. โชว์ศักยภาพเวทีระดับชาติ คว้า 3 รางวัลวิจัยดีเด่น งานประชุม TST ครั้งที่ 14 มุ่งต่อยอดความหลากหลายทางชีวภาพสู่ความยั่งยืน - Khon Kaen University",
-      "link": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE5kNmY0ZjdCSmxTdTQxeHUxYU10NkdaTlZZWWdOQWdTUVVGZU5VcmhnbDlnNldjd3NOZHM1R3E1eUVvS2xRUWE0?oc=5",
-      "outlet": "มหาวิทยาลัยขอนแก่น (KKU)",
-      "publishedAt": "2026-05-15T09:42:34.000Z",
-      "sourceId": "sci",
-      "category": "คณะวิทยาศาสตร์",
-      "image": null,
-      "topic": "research",
-      "imageSrc": null
-    },
-    {
-      "title": "COLA KKU จัดสัมมนาทบทวนแผนปฏิบัติการสู่ความเป็นเลิศ พร้อมเปิดโลกทัศน์การพัฒนาอนุภูมิภาคลุ่มน้ำโขง ณ เมืองดานัง ประเทศเวียดนาม - Khon Kaen University",
-      "link": "https://news.google.com/rss/articles/CBMiR0FVX3lxTFB3Rlo1Z3ZUaUpVVzJxRlF4VHl5aGNKTjFhVXpIeUlHRzBBeE1ObHZEbE9rSmNKVlpTQXNueXJscVNfam9PWE0w?oc=5",
-      "outlet": "มหาวิทยาลัยขอนแก่น (KKU)",
-      "publishedAt": "2026-05-14T09:43:39.000Z",
-      "sourceId": "cola",
-      "category": "วิทยาลัยการปกครองท้องถิ่น",
-      "image": null,
-      "topic": "activity",
-      "imageSrc": null
-    },
-    {
-      "title": "ขอเชิญอาจารย์และบุคลากร มหาวิทยาลัยขอนแก่น เข้าทดสอบความรู้ “ความปลอดภัยทางไซเบอร์” ประจำปี 2569",
-      "link": "https://news.google.com/rss/articles/CBMizwJBVV95cUxPOHRJajI2bU5LWVNUbVNLb0xrQW1PZnR6NTRCN1VRVWFiS2ZRX0xMb3V5ekZDeElENnUzQXhGV2RYVEVDazNRNk9EZ05hZ0VMdmtPRDVwYmhMdUQ2elpoVlRSMHRpVEVWVUZxb2V2ZnFqYW5LNkhhMXZqYTJIUTVwbW85UVZQdzlVTDJ0UkR5TzRPUW80WEZJRWMyYTBJQ2Q1M1hMcGlIQTZwYXg0dzcydXdOckJMLWlGbFBKQ19rNnk4blJiRF9FbWI1R3R1aGMxUDVDVEJubVlCRFg1cTZQS25FWk9RakNjTXZEOUZTZUtIUkRVVkZ3VkxVN0hzaUlHWFFTbnFzd0cybDdWZTBscHZfT3ZzcVVsTUVOVTFCUmVJQ3REd2s2ZmVGYlNIVjZnVGpEYllzU3JBbVBLVHE4SEdkbUxnNmlBeVJHRWpfYw?oc=5",
-      "outlet": "มหาวิทยาลัยขอนแก่น (KKU)",
-      "publishedAt": "2026-05-11T07:00:00.000Z",
-      "sourceId": "kku",
-      "category": "มข.",
-      "image": null,
-      "topic": "study",
       "imageSrc": null
     }
   ]
