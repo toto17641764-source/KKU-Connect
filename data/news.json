@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-03T05:42:03.702Z",
+  "updatedAt": "2026-12-04T06:25:14.176Z",
   "sources": [
     {
       "id": "med",
@@ -266,6 +266,17 @@
   ],
   "items": [
     {
+      "title": "นักศึกษา KKBS คว้ารางวัลชนะเลิศและรองชนะเลิศอันดับสอง จากการแข่งขัน PEAK Digital Accounting Championship 2026",
+      "link": "https://kkbs.kku.ac.th/insight-kkbs/34257/",
+      "outlet": "เว็บไซต์คณะ",
+      "publishedAt": "2026-12-03T09:10:38.000Z",
+      "sourceId": "kkbs",
+      "category": "คณะบริหารธุรกิจและการบัญชี",
+      "image": "assets/news/43404ef94103990c.jpg",
+      "topic": "activity",
+      "imageSrc": "https://kkbs.kku.ac.th/wp-content/uploads/2026/12/935907585-1159291773149494-6789917619421086052-n-1024x1024.jpg"
+    },
+    {
       "title": "📢 ประชาสัมพันธ์ทุนสนับสนุนนักศึกษาระดับบัณฑิตศึกษาเพื่อศึกษาวิจัย ณ ต่างประเทศ ประจำปีงบประมาณ พ.ศ. 2570",
       "link": "https://sc.kku.ac.th/%e0%b8%97%e0%b8%b8%e0%b8%99%e0%b9%81%e0%b8%a5%e0%b8%b0%e0%b8%81%e0%b8%b4%e0%b8%88%e0%b8%81%e0%b8%a3%e0%b8%a3%e0%b8%a1-%e0%b8%aa%e0%b8%b3%e0%b8%ab%e0%b8%a3%e0%b8%b1%e0%b8%9a%e0%b8%99%e0%b8%b1%e0%b8%81/133797/",
       "outlet": "เว็บไซต์คณะ",
@@ -358,8 +369,8 @@
       "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5KSTJnenhoakNxVW5YeXhEU0lsS2Nqb2JkaTg2Z1dZQ3laTjk2SWxfS2E1eHpZS2RUdUk5Q2lMc0xnWFNFVGpkQk1obXNjRE5Kb1ktRlB4dDNreG5OdVpYUV9hNDRWdHdhWU5VS0xWajFqdTFfZTBMUnVR?oc=5",
       "outlet": "ขอนแก่นลิงก์ Khon Kaen Link",
       "publishedAt": "2026-11-30T06:55:36.000Z",
-      "sourceId": "med",
-      "category": "คณะแพทยศาสตร์",
+      "sourceId": "nurse",
+      "category": "คณะพยาบาลศาสตร์",
       "image": null,
       "topic": "study",
       "imageSrc": null
@@ -391,8 +402,8 @@
       "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPUFJWV3UwQmc3Zm04cFRpXzFWYmJRRUlVUnlJUEh2WTN1NDFiZ3VlWEhTckJPMGpCbUVsWGg3NjgzeHBFUTVpelZrSWNHSlhLN2g4Rk9WaXQtOExTVi1nQnRxNHVkblVuRjVQNFh4NE1pMUhyWElmV0JZR2JtY3VwUHB3V2UzRms4UEVlR19Bc1QtNHJtSHc?oc=5",
       "outlet": "ขอนแก่นลิงก์ Khon Kaen Link",
       "publishedAt": "2026-11-30T06:55:11.000Z",
-      "sourceId": "med",
-      "category": "คณะแพทยศาสตร์",
+      "sourceId": "eng",
+      "category": "คณะวิศวกรรมศาสตร์",
       "image": null,
       "topic": "study",
       "imageSrc": null
@@ -593,6 +604,17 @@
       "category": "คณะศิลปกรรมศาสตร์",
       "image": null,
       "topic": "other",
+      "imageSrc": null
+    },
+    {
+      "title": "วิ่งกับนายช่าง มข. 2026 ครั้งที่ 7",
+      "link": "https://news.google.com/rss/articles/CBMi0wJBVV95cUxOWmNYOG5QUXVFOEVsam5tTDVqOFJobXp5aVZac3dJRlVReWtwRm4zNVNnckUtTlQ5Z1BYMjhrWXlNMTdvNTdYTTNLb0plWUptVFhILTJFZEZxWjUwS2cyaUVmVnlZRy1JbmFQbzlUTnNxRTNiSjdXY0pieEJSX3AwUmhPOVljdWhMSmo2bEdiZXFLbUpmeTBZalg1R3RCNndxLTAyV3U0cVhqNEk5ZXhnaC04dk80eWpiRkhfMDRVMGduY3lJSVhId204ZFhxLVo2TlBGcmk1QS1XOHBUaWVySWlxa2d5bnhzcGFKUi03TFBpd3NXczFXOW9OTENvSzFqM0VSNGZMcjBaTi1hYmVWYnRuMXU3T1JTZXI4YzZwTGRxX1N5alBLTTMxZDBmbnByVnZaNWtKTG5qVF9pV2p5RnpfMmF6RF9LTFg3SDBlNk41RDA?oc=5",
+      "outlet": "ขอนแก่นลิงก์ Khon Kaen Link",
+      "publishedAt": "2026-11-22T08:00:00.000Z",
+      "sourceId": "eng",
+      "category": "คณะวิศวกรรมศาสตร์",
+      "image": null,
+      "topic": "activity",
       "imageSrc": null
     },
     {
@@ -901,6 +923,17 @@
       "category": "คณะทันตแพทยศาสตร์",
       "image": null,
       "topic": "study",
+      "imageSrc": null
+    },
+    {
+      "title": "“สิงห์อาสา” ผนึก 9 มหาวิทยาลัย ออกหน่วยแพทย์อาสา ดูแลชาวบ้าน 9 จังหวัด สิงห์อาสา โดย มูลนิธิพระยาภิรมย์ภักดี และ บริษัท บุญรอดบริวเวอรี่ จำกัด เดินหน้าภารกิจหน่วยแพทย์เคลื่อนที่สิงห์อาสาปีที่ 39 ร่วมกับ 9 มหาวิทยาลัย 14 คณะทางการแพทย์ ลงพื้นที่ตรวจสุขภาพฟรีแก่ประชาชนในพื้นที่ห่างไกล 9 จังหวัด เชียงใหม่ เชียงราย ขอนแก่น มหาสารคาม สุราษฎร์ธานี นครปฐม สิงห์บุรี ปทุมธานี อยุธยา โดยเริ่มที่ชุมชนต.ป่าเมี่ยง อ.ดอยสะเก็ด จ.เชียงใหม่ การลงพื้นที่ที่เชียงใหม่ในครั้งนี้ จะมุ่งคัดกรองโรคทางเดินหายใจและโรคปอดจากปัญหาฝุ่น PM2.5 พร้อมให้บริการตรวจสุขภาพทั่วไปครบวงจร ทั้งตรวจคัดกรองโรคไม่ติดต่อเรื้อรัง (NCDs) ทันตกรรม รวมถึงโรคกระดูกและข้อ ผศ.พญ.ปัญจพร วงศ์มณีรุ่ง รองผู้อำนวยการโรงพยาบาลมหาราชนครเชียงใหม่ กล่าวว่า \"วิกฤตฝุ่น PM2.5 ในภาคเหนือส่งผลกระทบโดยตรงต่อโรคระบบทางเดินหายใจของประชาชนในภาคเหนือ การนำหน่วยแพทย์เคลื่อนที่เข้าไปให้บริการถึงชุมชน และการตรวจสุขภาพจะช่วยให้ตรวจพบและดูแลความผิดปกติได้ตั้งแต่ระยะเริ่มต้น ขณะเดียวกันยังเป็นห้องเรียนชีวิตสำหรับนักศึกษาและแพทย์รุ่นใหม่ ให้ได้เรียนรู้จากพื้",
+      "link": "https://news.google.com/rss/articles/CBMisAdBVV95cUxQcW1vX0J4cXRBNmJtZnhWS1AxMm0tY1plSjZLUW1FRTVGYmRLSU9QN1FVM0Y5d2pOTTZMcmxUSDBQaWt0YXVGUHJQQnlnSnhISnc3X3ZtQ3dJeG1NLWFtX1VfX0VNbkVwdDBpeXdoM2ZMVDhsT09jbkdVenJWYzZpaFNOeGtxTlAweDdFdjBydUdXTWJOcUNwUTdKcWhlUThpaUdyNklPM2NyWjZneDUzbTg4ZENKbFNkTk41YWlGSEpvTldhOG5fc3dUUlFlNHdweDM3RmR6TTIzOEQ4YVoxa3NDQk1iRTZvQWl2Z3hWVFNtS0dOYkdTUkdWR000NTNpSHpZNjVNbjRTclZaemg3S3J3bUZTOEJiQ3ZwNExaWUF4YVhTWWRmNHBlUHloTzl0YWdNSURhX1lvSUdWUzBIbEtIMVVabVJLZ0hpNjdMM0dBTG9EQUpKQnRRSUl1dGdseEU5bnNKMmVLSnpLRnNIc0Z5TXNVZndqTjR0MXpGZkRobW5JMWxRY0lvRTZwUEFSQXZtemJxN3lxOHFrNmMzcl9oZG52b3U2UUZvVmpfbUx6a19sYTFJUVhfS2NaaFBIclNPbU9PdURrYU1GYUZpQ0VCZ21ac0s0YjljaHBpZ0VCcUVTOXFtMnV1RU1haWN5cnQ0OC1VYW9kSmF6UE9CZERQc2xqTTJSOXdCZElIaERkYUdWWDZ2ZmtWUGtZak1aR21oelAwZVJoSkJCbmVoUFQyUmg2NDJtME1JNkhkTm1Za28xSjZGMGhIZEo0bVlYOVQwU0ZyY3pneXpOTWM5RjlkNEdIbGc4RkRES0VIZGE3TlBvd3Jhc1NmdGIwRms1Z01vbGptc1FMRWw4VnB3Z2FETnI0RzVZSU85YW1wTWZxdUNUaV9UVVlOTE9MN0ExelRMS0lReV91TDZUUUZsc1llSWV6eURGOU9JNURLR0ZfbW5DaktYZ0FOOHY0T2d3LVh5NnEyZWdxUDBQYlc2VmhLcC1Hems5dHo5NjlzcEdoTzNreGRhcldHTHl4NGI3ZHh5QVMzbUNnUW5kSUZuTEhjY2VhOUZGUkVuMmRhUGU3aDBna2wtaWRYRnpoODBxUUtyMjFreXZYZEEtTTBwRVFKU0F2aE1Wd1JfNGVwRkxQMHVjTHVtU3gyWVhta1dkMk56YmR2TVdORzQwLWcybU1ORlFxcHdON1VFeE0weGRyTHlta2MyLTZkWWF0UzZ3dnZwYTNLQW5VN0FyVk0yNA?oc=5",
+      "outlet": "Facebook",
+      "publishedAt": "2026-11-17T02:00:05.000Z",
+      "sourceId": "ams",
+      "category": "คณะเทคนิคการแพทย์",
+      "image": null,
+      "topic": "other",
       "imageSrc": null
     },
     {
@@ -1366,17 +1399,6 @@
       "imageSrc": "https://fa.kku.ac.th/wp-content/uploads/2026/11/898714507_29381018524863185_8060629105689566230_n-enhanced-1024x1024.jpg"
     },
     {
-      "title": "บัณฑิตวิทยาลัย มข. จัดงานปฐมนิเทศนักศึกษาใหม่ หลักสูตรสาขาวิชาร่วม ประจำภาคปลาย ปีการศึกษา 2569 เตรียมความพร้อมสู่ก้าวใหม่แห่งการเรียนรู้ - Khon Kaen University",
-      "link": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE5teEc2Rk9wMng1NVhsMkx6d3l5RXNyQnkwdU1CdktDQk0tdDdkQ3dvSVptRnBzdEduaTlTTXhsdlpOVXVBNmww?oc=5",
-      "outlet": "มหาวิทยาลัยขอนแก่น (KKU)",
-      "publishedAt": "2026-11-10T08:00:00.000Z",
-      "sourceId": "gs",
-      "category": "บัณฑิตวิทยาลัย",
-      "image": null,
-      "topic": "study",
-      "imageSrc": null
-    },
-    {
       "title": "นักศึกษาปี 1 จากมหาวิทยาลัยขอนแก่น ได้รับหนังสือขอบคุณจาก NASA หลังค้นพบและแจ้งช่องโหว่ทางไซเบอร์ อ่านต่อคลิก >>> https://www.fm91bkk.com/newsarticle/81837 #NASA #มหาวิทยาลัยขอนแก่น #ข่าวสวพFM91",
       "link": "https://news.google.com/rss/articles/CBMixwdBVV95cUxQZlE5YmxOTUNwU2NQSTRXc1lyaG1FMEFrYk80NVJNU3lWYTRReF8yT3BTOUFBOXAzekhXYTRqdmJVejdIR1ZfVGpHbTVHOEM4cXVQQ2N5ZVlFUlBZYm1FWHVlUE01MXRaMW9LTlNidGtiWlZTaWR4SGJST04zLS0xWFR6TFpkVlAtWFk5MWpMVFVtSTNOazBuOEhOWlZ2U3FNbTEwaG9jTVFRNDRrS1Fxc2FxQTVNOVFGTXhOdTV5T3UzdXM1TF9jM2ozQVZkanZyTjd4LWU0UVFOTG1udnoyX0x3ZGlOaWdwQkh1SFEwcFhJQWNfQ2c3NjQtV3Z1amRIdWpJMDRGbzJ4RWNZOGJCN2tBaDdGN01vVzZ3U2tVcjZVLTh5QTNnaVpnNVNkcjVESjZ6dUJScXpDejBEYzlJeG5PYUV5TFVBWWx5bkN5VDZkeHdGZDhLQU1PdEtyVmhpT095TnNlTUx0cTFKa3U2eFJWMU8yY3MwT3dXQ08yUGc2U1VwN280Ql9YRGpWTVllNmx4OEU3dXJmTTFNeko5TWprTnVhajBwNW9ISmtlTTVnRGp1VWVTYWJhWDB3al9rMjVySXBha1VIMENOdGpPT2lUSFhYSmszVUJiYk5xRXEwRXNINEtQVUlzcERtOVQ0RGc3NWJhdERJU2Z5eFBmOFRNTnJubFJQRG81RU1TNE5QNW4zc1Q2OXB5SXY2OXRkMFo3OE1wXzNxOGN4TURmVFdsLWJRRW1vUUFxMEVhSkQ5dnZUd0N2Q3c3REVaVGY3d3FYdmFUQ0tqUFdNYmNrUkc0MFRObXVjYWpQZHYxUDVubW12ZklleEhYbmpSUU5oU0YzZFdTZ1YzZTJ4aUM0Y3Rqbm9MSmRQanJzaDUwemU5Z2VsakxmbnFBdURMNDVIcTNfYnR3eng3dzdpOXVYQzlwbFl0RW5vcjYxR2J2dVdHdk81LWxpb2Z4SjlPOVZjeXZ1Yjk5TDhobU4xWHpBZXNiUE5ZenVObXVhU0JUZ1BjRDVlQm9vVy14Z29qZWxZeTlWMzN6Z0NqSVpvQ3F1bm1BdmxaZDNpUm5SM1djUFUtMkdyYzQxelhQQ1NGZTRQNmdNa2Q5Y29GUFdiRFRlM1RISUlqa3J1STVuQ3V2QVQwLTZTNzJRQk5nUXM5UVNSOTBvNWU5Xy1GRk5TcHptNWtnbnlYblFqZGY2LVpMczFLVFFZaHM2eTJhMTlMRUlYTXdBVUdpRDFIYzVidHdtRW5qNjZ2VkJDS2lUbHowa0NDZmJ4MGZR?oc=5",
       "outlet": "Facebook",
@@ -1539,6 +1561,17 @@
       "category": "มข.",
       "image": null,
       "topic": "other",
+      "imageSrc": null
+    },
+    {
+      "title": "บัณฑิตวิทยาลัย มข. จัดงานปฐมนิเทศนักศึกษาใหม่ หลักสูตรสาขาวิชาร่วม ประจำภาคปลาย ปีการศึกษา 2569 เตรียมความพร้อมสู่ก้าวใหม่แห่งการเรียนรู้ - Khon Kaen University",
+      "link": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE5teEc2Rk9wMng1NVhsMkx6d3l5RXNyQnkwdU1CdktDQk0tdDdkQ3dvSVptRnBzdEduaTlTTXhsdlpOVXVBNmww?oc=5",
+      "outlet": "มหาวิทยาลัยขอนแก่น (KKU)",
+      "publishedAt": "2026-11-06T08:00:00.000Z",
+      "sourceId": "gs",
+      "category": "บัณฑิตวิทยาลัย",
+      "image": null,
+      "topic": "study",
       "imageSrc": null
     },
     {
@@ -4630,39 +4663,6 @@
       "category": "คณะเกษตรศาสตร์",
       "image": null,
       "topic": "activity",
-      "imageSrc": null
-    },
-    {
-      "title": "ทุนไปอังกฤษฟรี!! คณะมนุษยศาสตร์ มข. ส่งตัวแทนนักศึกษาจาก 13 วิชาเอก บินลัดฟ้าพัฒนาทักษะภาษาอังกฤษ ณ University of Leeds ประเทศอังกฤษ ผ่านโครงการทุนเต็มจำนวน “UKind ทุนเรียนดี มีน้ำใจ ไปอังกฤษ” - Khon Kaen University",
-      "link": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE5HbUFEaGRCY0hIeDV0cFpXSkVhZUsyZzA5ajg0R3Z5cTFRdjVqa24yTHFNbGZHX3FJNWlUT1NvdFppQTVqVHBF?oc=5",
-      "outlet": "มหาวิทยาลัยขอนแก่น (KKU)",
-      "publishedAt": "2026-05-25T03:48:44.000Z",
-      "sourceId": "hs",
-      "category": "คณะมนุษยศาสตร์และสังคมศาสตร์",
-      "image": null,
-      "topic": "scholarship",
-      "imageSrc": null
-    },
-    {
-      "title": "“ทีมหวานใจ” นักศึกษาคณะพยาบาลศาสตร์ มข. คว้ารางวัล Platinum ( ชนะเลิศอันดับ 1) ในการแข่งขันจำลองสถานการณ์ทางการพยาบาลระดับประเทศ (The 1st INACSL Thailand RIG) - Khon Kaen University",
-      "link": "https://news.google.com/rss/articles/CBMiR0FVX3lxTFA3cC1oemhmOFBjdWNSR29vbkw2ZmgyYTVPemxUc2tPWC16bk1WaFlwMmwyaWNWRVc4eTB4N0hub3oxOUd6aF9J?oc=5",
-      "outlet": "มหาวิทยาลัยขอนแก่น (KKU)",
-      "publishedAt": "2026-05-25T03:34:42.000Z",
-      "sourceId": "nurse",
-      "category": "คณะพยาบาลศาสตร์",
-      "image": null,
-      "topic": "activity",
-      "imageSrc": null
-    },
-    {
-      "title": "คณะมนุษยศาสตร์ฯ มข. ยกระดับงานวิจัยไทยสู่เวทีนานาชาติ ผนึกความร่วมมือนักวิจัยมหาวิทยาลัยชั้นนำ จัดนิทรรศการ ‘Science as Diplomacy: a Thai Historical Context’ ถ่ายทอดบทบาท ‘วิทยาศาสตร์การทูต’ ในบริบทประวัติศาสตร์ไทย ณ เมืองลีดส์ สหราชอาณาจักร - Khon Kaen Univ",
-      "link": "https://news.google.com/rss/articles/CBMiR0FVX3lxTFAtWld5MDZfSVVtOEhEY2VZTGJKaTI5a2lPenZhbnVLZzQ1ak9KSjFUWTJlWlowcjlKSkR2TjhjSEdVOWtHWU13?oc=5",
-      "outlet": "มหาวิทยาลัยขอนแก่น (KKU)",
-      "publishedAt": "2026-05-21T04:18:36.000Z",
-      "sourceId": "hs",
-      "category": "คณะมนุษยศาสตร์และสังคมศาสตร์",
-      "image": null,
-      "topic": "research",
       "imageSrc": null
     }
   ]
