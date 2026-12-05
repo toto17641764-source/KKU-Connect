@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-05T09:52:59.371Z",
+  "updatedAt": "2026-12-05T18:29:32.716Z",
   "sources": [
     {
       "id": "med",
@@ -387,17 +387,6 @@
       "imageSrc": null
     },
     {
-      "title": "คณะพยาบาลศาสตร์ มข. รับอาจารย์ เลข 31706 วุฒิ ป.เอก เงินเดือน 37,90…",
-      "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1NXzljNGtqcGRmcVl0Mk9URWVtUFF6ZGFBbWdJNjh2V29EVF8zWVlrbHk2RnFpQ01SMkZ2OWFseDRwdzJqMUdhVkdfeXJRTm9vNDlLbi02U2c1QklvRFhoUGM4Yw?oc=5",
-      "outlet": "ขอนแก่นลิงก์ Khon Kaen Link",
-      "publishedAt": "2026-11-30T08:00:00.000Z",
-      "sourceId": "nurse",
-      "category": "คณะพยาบาลศาสตร์",
-      "image": null,
-      "topic": "study",
-      "imageSrc": null
-    },
-    {
       "title": "รพ.ศรีนครินทร์ มข. ร่วมภาคีเครือข่าย จัดหน่วยแพทย์พระราชทาน ออกตรวจรักษาประชาชนและนักเรียน อ.เซกา จ.บึงกาฬ",
       "link": "https://news.google.com/rss/articles/CBMiR0FVX3lxTFBZbmhwTV9KcG9SdkV0cUI0WnJOb0FfVFhFaEdCTWMtT3dLWFBDTFBLZ05NdFR4RTlVYWpWUzd3NzhfZzZHZTFN?oc=5",
       "outlet": "มหาวิทยาลัยขอนแก่น (KKU)",
@@ -406,6 +395,17 @@
       "category": "มข.",
       "image": null,
       "topic": "other",
+      "imageSrc": null
+    },
+    {
+      "title": "คณะพยาบาลศาสตร์ มข. รับอาจารย์ เลข 31706 วุฒิ ป.เอก เงินเดือน 37,90…",
+      "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1NXzljNGtqcGRmcVl0Mk9URWVtUFF6ZGFBbWdJNjh2V29EVF8zWVlrbHk2RnFpQ01SMkZ2OWFseDRwdzJqMUdhVkdfeXJRTm9vNDlLbi02U2c1QklvRFhoUGM4Yw?oc=5",
+      "outlet": "ขอนแก่นลิงก์ Khon Kaen Link",
+      "publishedAt": "2026-11-30T08:00:00.000Z",
+      "sourceId": "nurse",
+      "category": "คณะพยาบาลศาสตร์",
+      "image": null,
+      "topic": "study",
       "imageSrc": null
     },
     {
@@ -1432,17 +1432,6 @@
       "imageSrc": "https://fa.kku.ac.th/wp-content/uploads/2026/11/898714507_29381018524863185_8060629105689566230_n-enhanced-1024x1024.jpg"
     },
     {
-      "title": "เนสกาแฟ เรดคัพปลื้ม! ความสำเร็จ “เนสกาแฟ รัน ขอนแก่น 2026” คอกาแฟสายวิ่งร่วมงานกว่า 4,000 คน พร้อมมอบเงินสนับสนุนให้แก่โรงพยาบาลศรีนครินทร์ และมหาวิทยาลัยขอนแก่นรวม 2 ล้านบาท",
-      "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9jQ3pTQmxmeW9JNW5MSDJyLXFFcFo2ZEYyQy1PbGI1NVZ0OVBqLXhyS2dJSUNmX3JGM1lpcFJjVExjajdsMFRKUXEwbGpJMzNCWXc?oc=5",
-      "outlet": "workpointtoday.com",
-      "publishedAt": "2026-11-10T08:00:00.000Z",
-      "sourceId": "med",
-      "category": "คณะแพทยศาสตร์",
-      "image": null,
-      "topic": "activity",
-      "imageSrc": null
-    },
-    {
       "title": "NASA ส่งหนังสือขอบคุณ นศ.ปี 1 ม.ขอนแก่น ตรวจพบช่องโหว่ XSS",
       "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1hVUhTRHUzaGdiUG1iNEY0SzVhWkx2NElhMFJGUENlWWlObF9McmxfMGFRLTJnbFN4UWItWjJYNWJjanMtOWtzX3VUWGxXNndYRHNZaHNVSHQ?oc=5",
       "outlet": "Thai PBS",
@@ -1451,6 +1440,17 @@
       "category": "วิทยาลัยการคอมพิวเตอร์",
       "image": null,
       "topic": "other",
+      "imageSrc": null
+    },
+    {
+      "title": "เนสกาแฟ เรดคัพปลื้ม! ความสำเร็จ “เนสกาแฟ รัน ขอนแก่น 2026” คอกาแฟสายวิ่งร่วมงานกว่า 4,000 คน พร้อมมอบเงินสนับสนุนให้แก่โรงพยาบาลศรีนครินทร์ และมหาวิทยาลัยขอนแก่นรวม 2 ล้านบาท",
+      "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9jQ3pTQmxmeW9JNW5MSDJyLXFFcFo2ZEYyQy1PbGI1NVZ0OVBqLXhyS2dJSUNmX3JGM1lpcFJjVExjajdsMFRKUXEwbGpJMzNCWXc?oc=5",
+      "outlet": "workpointtoday.com",
+      "publishedAt": "2026-11-10T08:00:00.000Z",
+      "sourceId": "med",
+      "category": "คณะแพทยศาสตร์",
+      "image": null,
+      "topic": "activity",
       "imageSrc": null
     },
     {
