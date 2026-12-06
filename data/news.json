@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-06T01:18:00.652Z",
+  "updatedAt": "2026-12-06T09:32:10.582Z",
   "sources": [
     {
       "id": "med",
@@ -265,6 +265,17 @@
     }
   ],
   "items": [
+    {
+      "title": "Night to Remember | 40YEARS VET KKU : Charity Concert คอนเสิร์ตการกุศล คณะสัตวแพทยศาสตร์ ม.ขอนแก่น",
+      "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5Mc1BBYVpiVlh2dlFCVFBkVTd4VVhiVmltWVA3ZkxSOFZmNzVGZmlrc0d3XzV3dFdCSzN2N0k3bTcxRzZadDZydGpPajhXanBIR1E?oc=5",
+      "outlet": "CH3Plus.com",
+      "publishedAt": "2026-12-05T16:41:49.000Z",
+      "sourceId": "vet",
+      "category": "คณะสัตวแพทยศาสตร์",
+      "image": null,
+      "topic": "activity",
+      "imageSrc": null
+    },
     {
       "title": "KKBS ผนึกกำลัง อบจ.ขอนแก่น ลงนาม MOU ยกระดับองค์ความรู้ด้านบริหารธุรกิจและบัญชี พร้อมเสริมทักษะผู้ประกอบการยุคดิจิทัลสู่โรงเรียนในสังกัด - Khon Kaen University",
       "link": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE9ybG5EUnZhek1Gajl0bVVad1ZvMnNza2JLWXU2MGVyWGdoN0V1VTBoUG5iT25Od0FUS0NCQU00bDBGUzZfNVVj?oc=5",
@@ -1999,17 +2010,6 @@
       "publishedAt": "2026-10-15T09:27:04.000Z",
       "sourceId": "kku",
       "category": "มข.",
-      "image": null,
-      "topic": "activity",
-      "imageSrc": null
-    },
-    {
-      "title": "Night to Remember | 40YEARS VET KKU : Charity Concert คอนเสิร์ตการกุศล คณะสัตวแพทยศาสตร์ ม.ขอนแก่น",
-      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBrdVQ0MTQ5OFctXzNFZTc3dlBJc0swN3BkcDVfcWRSRXNvZENMNTlBVllKV0ZtSF9MczBTQkxnQjB5eEU0NlBMY0hFNklqVjNLbnJSdWRQaDF0aGs?oc=5",
-      "outlet": "ช่อง3",
-      "publishedAt": "2026-10-15T07:00:00.000Z",
-      "sourceId": "vet",
-      "category": "คณะสัตวแพทยศาสตร์",
       "image": null,
       "topic": "activity",
       "imageSrc": null
