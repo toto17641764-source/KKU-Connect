@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-05T18:29:32.716Z",
+  "updatedAt": "2026-12-06T01:18:00.652Z",
   "sources": [
     {
       "id": "med",
@@ -277,6 +277,17 @@
       "imageSrc": null
     },
     {
+      "title": "มข. โชว์ศักยภาพเวทีอุดมศึกษาโลก ASAIHL ครั้งที่ 166 ชูนวัตกรรม AI \"Program Landscape\" ยกระดับหลักสูตรไทยเทียบชั้นสากล พร้อมเปิดซอร์สโค้ดให้มหาวิทยาลัยทั่วประเทศใช้ฟรี - Khon Kaen University",
+      "link": "https://news.google.com/rss/articles/CBMiR0FVX3lxTFB5dHVNVXdFbkpfZl9VMXRnQmwtRU5zUGEzUWFhM1N3dDBHdVRRb3Z4eWRUXzNaRGFMT3FmZUtQMldSTjdNdnA4?oc=5",
+      "outlet": "มหาวิทยาลัยขอนแก่น (KKU)",
+      "publishedAt": "2026-12-03T15:07:17.000Z",
+      "sourceId": "kku",
+      "category": "มข.",
+      "image": null,
+      "topic": "research",
+      "imageSrc": null
+    },
+    {
       "title": "นักศึกษา KKBS คว้ารางวัลชนะเลิศและรองชนะเลิศอันดับสอง จากการแข่งขัน PEAK Digital Accounting Championship 2026",
       "link": "https://kkbs.kku.ac.th/insight-kkbs/34257/",
       "outlet": "เว็บไซต์คณะ",
@@ -286,6 +297,17 @@
       "image": "assets/news/43404ef94103990c.jpg",
       "topic": "activity",
       "imageSrc": "https://kkbs.kku.ac.th/wp-content/uploads/2026/12/935907585-1159291773149494-6789917619421086052-n-1024x1024.jpg"
+    },
+    {
+      "title": "มหาวิทยาลัยขอนแก่น ร่วมกับ มูลนิธิสถาบันพลังจิตตานุภาพ หลวงพ่อวิริยังค์ สิรินฺธโร ขอเชิญร่วมงานประชุมวิชาการ สมาธิเพื่อสุขภาวะองค์รวม : งานวิจัย นวัตกรรมและการประยุกต์ใช้ 8 ธันวาคม นี้ - Khon Kaen University",
+      "link": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE9XanU3OXBPYmJSbC1TRlB6d0daZ3BuckZiTDZ6M1R5aGpja21KMVNFUUZTUDRESmN5YTA3OXJ0cGZZVXIwTzFF?oc=5",
+      "outlet": "มหาวิทยาลัยขอนแก่น (KKU)",
+      "publishedAt": "2026-12-03T08:00:00.000Z",
+      "sourceId": "kku",
+      "category": "มข.",
+      "image": null,
+      "topic": "research",
+      "imageSrc": null
     },
     {
       "title": "📢 ประชาสัมพันธ์ทุนสนับสนุนนักศึกษาระดับบัณฑิตศึกษาเพื่อศึกษาวิจัย ณ ต่างประเทศ ประจำปีงบประมาณ พ.ศ. 2570",
@@ -336,17 +358,6 @@
       "link": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE81b2xmUE03R2lwa1pfcC1kcS01N0R5WlR1YWJlSnNTZk1paUNneTVfY0R2YWk2RHpTVXJWZHhWRlNoUjFsbHVr?oc=5",
       "outlet": "มหาวิทยาลัยขอนแก่น (KKU)",
       "publishedAt": "2026-12-02T02:28:52.000Z",
-      "sourceId": "kku",
-      "category": "มข.",
-      "image": null,
-      "topic": "research",
-      "imageSrc": null
-    },
-    {
-      "title": "มหาวิทยาลัยขอนแก่น ร่วมกับ มูลนิธิสถาบันพลังจิตตานุภาพ หลวงพ่อวิริยังค์ สิรินฺธโร ขอเชิญร่วมงานประชุมวิชาการ สมาธิเพื่อสุขภาวะองค์รวม : งานวิจัย นวัตกรรมและการประยุกต์ใช้ 8 ธันวาคม นี้ - Khon Kaen University",
-      "link": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE9XanU3OXBPYmJSbC1TRlB6d0daZ3BuckZiTDZ6M1R5aGpja21KMVNFUUZTUDRESmN5YTA3OXJ0cGZZVXIwTzFF?oc=5",
-      "outlet": "มหาวิทยาลัยขอนแก่น (KKU)",
-      "publishedAt": "2026-12-01T15:36:05.000Z",
       "sourceId": "kku",
       "category": "มข.",
       "image": null,
@@ -4652,17 +4663,6 @@
       "category": "บัณฑิตวิทยาลัย",
       "image": null,
       "topic": "study",
-      "imageSrc": null
-    },
-    {
-      "title": "มข.เปิดพิกัด! 7 จุดศูนย์อาหารและบริการ ต้อนรับนักศึกษาใหม่ ภาคการศึกษา 2569 อิ่ม ครบ จบ ในมหาวิทยาลัย",
-      "link": "https://news.google.com/rss/articles/CBMiR0FVX3lxTFBFRGl1TGd2SDR4ZTVsR21fbG8tQm9Ub0JEczladXFtOHNoRTdJN2ZoN1pXSDN3ZUo2TDRVQ3ZTU0ZSZTRqZnZz?oc=5",
-      "outlet": "มหาวิทยาลัยขอนแก่น (KKU)",
-      "publishedAt": "2026-05-27T13:13:13.000Z",
-      "sourceId": "kku",
-      "category": "มข.",
-      "image": null,
-      "topic": "activity",
       "imageSrc": null
     }
   ]
