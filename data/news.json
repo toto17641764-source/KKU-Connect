@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-08T00:51:03.091Z",
+  "updatedAt": "2026-12-08T12:27:08.049Z",
   "sources": [
     {
       "id": "med",
@@ -265,6 +265,28 @@
     }
   ],
   "items": [
+    {
+      "title": "คณะวิทยาศาสตร์ มข. เสริมทักษะคณาจารย์ รับฟังอย่างเข้าใจ สร้างพื้นที่ปลอดภัยดูแลใจนักศึกษา",
+      "link": "https://sc.kku.ac.th/news/134181/",
+      "outlet": "เว็บไซต์คณะ",
+      "publishedAt": "2026-12-08T04:19:47.000Z",
+      "sourceId": "sci",
+      "category": "คณะวิทยาศาสตร์",
+      "image": null,
+      "topic": "other",
+      "imageSrc": null
+    },
+    {
+      "title": "มข. คว้า 2 รางวัลชนะเลิศ เวทีบัณฑิตศึกษาระดับประเทศ Thailand Graduate Impact Excellence Award",
+      "link": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE1LLUR6bE9RcnJtU3NIQVZpNlFmd2ZEY3F4Z3RWTEViQ21ab1gyZDZtblYxUWNDeU1FMVFlVTd6RlpWeGptT25V?oc=5",
+      "outlet": "มหาวิทยาลัยขอนแก่น (KKU)",
+      "publishedAt": "2026-12-08T03:47:41.000Z",
+      "sourceId": "kku",
+      "category": "มข.",
+      "image": null,
+      "topic": "activity",
+      "imageSrc": null
+    },
     {
       "title": "มข.จัดใหญ่ นำนักศึกษาสักการะพระธาตุพนม สืบสานวัฒนธรรมอีสาน พลังศรัทธาชาวมอดินแดง!",
       "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9Tb2ZTa1FwRXBsUHdvUzY3MEVhTmlONzY0aVB3SUJoWm1IWW1aZHo4c2VNdlZiUlRqdlEzRmxKQ0ZnbkQwcEtZaGhwMllxSzNOY0lTenhtblI?oc=5",
@@ -1828,6 +1850,17 @@
       "imageSrc": null
     },
     {
+      "title": "คณะเทคโนโลยี มข. เปิดค่ายโอลิมปิกวิชาการ วิทยาศาสตร์โลกและอวกาศ (TESO7) ค่าย 1 ประจำปีการศึกษา 2569 มุ่งพัฒนาศักยภาพเยาวชนอีสานสู่เวทีระดับชาติและนานาชาติ - Khon Kaen University",
+      "link": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE1IcE5WUk0zcmZ3WjgwNURTWlZtVnFqZEMzTWQ0Q0JmY2NORGdSclc0Tzk4ejM1VUZBSGZwUnY1RnJ1TXBwU29z?oc=5",
+      "outlet": "มหาวิทยาลัยขอนแก่น (KKU)",
+      "publishedAt": "2026-10-29T04:30:19.000Z",
+      "sourceId": "tech",
+      "category": "คณะเทคโนโลยี",
+      "image": null,
+      "topic": "activity",
+      "imageSrc": null
+    },
+    {
       "title": "KKBS จัดอบรม “Personal Branding & Communication for Research Scholar” เสริมทักษะการสร้างแบรนด์บุคคลและการสื่อสารความเชี่ยวชาญนักวิจัยสู่โอกาสทางวิชาชีพ",
       "link": "https://kkbs.kku.ac.th/insight-kkbs/33984/",
       "outlet": "เว็บไซต์คณะ",
@@ -1847,17 +1880,6 @@
       "category": "คณะสหวิทยาการ (หนองคาย)",
       "image": null,
       "topic": "study",
-      "imageSrc": null
-    },
-    {
-      "title": "คณะเทคโนโลยี มข. เปิดค่ายโอลิมปิกวิชาการ วิทยาศาสตร์โลกและอวกาศ (TESO7) ค่าย 1 ประจำปีการศึกษา 2569 มุ่งพัฒนาศักยภาพเยาวชนอีสานสู่เวทีระดับชาติและนานาชาติ - Khon Kaen University",
-      "link": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE1IcE5WUk0zcmZ3WjgwNURTWlZtVnFqZEMzTWQ0Q0JmY2NORGdSclc0Tzk4ejM1VUZBSGZwUnY1RnJ1TXBwU29z?oc=5",
-      "outlet": "มหาวิทยาลัยขอนแก่น (KKU)",
-      "publishedAt": "2026-10-27T07:00:00.000Z",
-      "sourceId": "tech",
-      "category": "คณะเทคโนโลยี",
-      "image": null,
-      "topic": "activity",
       "imageSrc": null
     },
     {
@@ -3170,6 +3192,17 @@
       "imageSrc": null
     },
     {
+      "title": "สถาปัตย์ มข.เปิดรับสมัคร Short Course อบรมระยะสั้น หัวข้อ ลายเส้นดินสอ 1-2-Tree",
+      "link": "https://news.google.com/rss/articles/CBMixwJBVV95cUxQcmJLcGU1anZMX3dDakoxUThLNE5SMGR1QXRtajZsOFhXdjJ1TDJZT2tVcFJvY0dWTUIyektSYjVOcUtjelN5Qms5bUZ3STNSWVBacUxDcDVORnNKd09YN1FGN2t3UFZFcDNjNjFDRVVqWmpORHJBUE05MlFvb3l2LXpNT0Z4XzJQRDVvSmVPRHRxdXVqdDc2VUxhTFVoMzdJWWtvY0hDWmg1OXpoM2ktSS1mcHAtNzdHU01idmpQUFd4YXdjZnYtS3NmaUU1OWZzS0NETmJ5UllKUDdMSUVZT0hHYkJfOVRaUnZvVVVsaU1EY3pERmxad2hvUkxwWGFDdGx5cXZhV1R5ZEthU3hSRXVTXzZRemdia1ZYOENRTC1VdFFDZkF1MlBhbGZad0tzUEtad2EzTEd2eWkyTm42Y3NlNHhFcTA?oc=5",
+      "outlet": "มหาวิทยาลัยขอนแก่น (KKU)",
+      "publishedAt": "2026-08-22T07:00:00.000Z",
+      "sourceId": "arch",
+      "category": "คณะสถาปัตยกรรมศาสตร์",
+      "image": null,
+      "topic": "study",
+      "imageSrc": null
+    },
+    {
       "title": "หลักสูตรสถิติและวิทยาการข้อมูล คณะวิทยาศาสตร์ มข. คว้าผลประเมิน AUN-QA ระดับ 4",
       "link": "https://sc.kku.ac.th/program/121757/",
       "outlet": "เว็บไซต์คณะ",
@@ -3684,17 +3717,6 @@
       "category": "คณะศิลปกรรมศาสตร์",
       "image": null,
       "topic": "research",
-      "imageSrc": null
-    },
-    {
-      "title": "สถาปัตย์ มข.เปิดรับสมัคร Short Course อบรมระยะสั้น หัวข้อ ลายเส้นดินสอ 1-2-Tree",
-      "link": "https://news.google.com/rss/articles/CBMixwJBVV95cUxQcmJLcGU1anZMX3dDakoxUThLNE5SMGR1QXRtajZsOFhXdjJ1TDJZT2tVcFJvY0dWTUIyektSYjVOcUtjelN5Qms5bUZ3STNSWVBacUxDcDVORnNKd09YN1FGN2t3UFZFcDNjNjFDRVVqWmpORHJBUE05MlFvb3l2LXpNT0Z4XzJQRDVvSmVPRHRxdXVqdDc2VUxhTFVoMzdJWWtvY0hDWmg1OXpoM2ktSS1mcHAtNzdHU01idmpQUFd4YXdjZnYtS3NmaUU1OWZzS0NETmJ5UllKUDdMSUVZT0hHYkJfOVRaUnZvVVVsaU1EY3pERmxad2hvUkxwWGFDdGx5cXZhV1R5ZEthU3hSRXVTXzZRemdia1ZYOENRTC1VdFFDZkF1MlBhbGZad0tzUEtad2EzTEd2eWkyTm42Y3NlNHhFcTA?oc=5",
-      "outlet": "มหาวิทยาลัยขอนแก่น (KKU)",
-      "publishedAt": "2026-07-27T16:56:44.000Z",
-      "sourceId": "arch",
-      "category": "คณะสถาปัตยกรรมศาสตร์",
-      "image": null,
-      "topic": "study",
       "imageSrc": null
     },
     {
@@ -4641,28 +4663,6 @@
       "category": "คณะทันตแพทยศาสตร์",
       "image": null,
       "topic": "study",
-      "imageSrc": null
-    },
-    {
-      "title": "นักศึกษากายภาพบำบัด มข. คว้าเหรียญทองเวทีวิจัยระดับประเทศ ในการประชุมวิชาการ PTRS ครั้งที่ 15",
-      "link": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE9NZVh6b3VqS1dsRGJQZXY2X2JqdnpKSl84UGNzSWdvUnE1UExmd2lLeUVlT1k1bjc5OHY3RlBoTFR3VjBsOW93?oc=5",
-      "outlet": "มหาวิทยาลัยขอนแก่น (KKU)",
-      "publishedAt": "2026-06-01T13:18:50.000Z",
-      "sourceId": "ams",
-      "category": "คณะเทคนิคการแพทย์",
-      "image": null,
-      "topic": "research",
-      "imageSrc": null
-    },
-    {
-      "title": "อุทยานวิทยาศาสตร์ มข. เปิดเวที University Selection คัดเลือกสตาร์ทอัพนักศึกษา ผลักดันไอเดียนวัตกรรมสู่การแข่งขันเวทีนานาชาติระดับภูมิภาค - Khon Kaen University",
-      "link": "https://news.google.com/rss/articles/CBMiR0FVX3lxTFB6a2JPd3Zpa0JpblpUTno5NW96dUVudngyYVF2SGg4Y1lrVWZfdzViRnNGMDlxNC1pZ3gzV01pUGw1MjBkUUNV?oc=5",
-      "outlet": "มหาวิทยาลัยขอนแก่น (KKU)",
-      "publishedAt": "2026-05-29T09:07:52.000Z",
-      "sourceId": "ic",
-      "category": "วิทยาลัยนานาชาติ",
-      "image": null,
-      "topic": "research",
       "imageSrc": null
     }
   ]
