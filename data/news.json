@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-08T12:27:08.049Z",
+  "updatedAt": "2026-12-09T00:23:05.087Z",
   "sources": [
     {
       "id": "med",
@@ -265,6 +265,17 @@
     }
   ],
   "items": [
+    {
+      "title": "ประกาศรายชื่อผู้ผ่านสรรถนะเข้ารอบ 2 สาขาวิชาการแสดง",
+      "link": "https://fa.kku.ac.th/%e0%b8%9b%e0%b8%a3%e0%b8%b0%e0%b8%81%e0%b8%b2%e0%b8%a8%e0%b8%a3%e0%b8%b2%e0%b8%a2%e0%b8%8a%e0%b8%b7%e0%b9%88%e0%b8%ad%e0%b8%9c%e0%b8%b9%e0%b9%89%e0%b8%9c%e0%b9%88%e0%b8%b2%e0%b8%99%e0%b8%aa%e0%b8%a3/",
+      "outlet": "เว็บไซต์คณะ",
+      "publishedAt": "2026-12-08T12:38:17.000Z",
+      "sourceId": "fa",
+      "category": "คณะศิลปกรรมศาสตร์",
+      "image": null,
+      "topic": "study",
+      "imageSrc": null
+    },
     {
       "title": "คณะวิทยาศาสตร์ มข. เสริมทักษะคณาจารย์ รับฟังอย่างเข้าใจ สร้างพื้นที่ปลอดภัยดูแลใจนักศึกษา",
       "link": "https://sc.kku.ac.th/news/134181/",
@@ -4650,17 +4661,6 @@
       "publishedAt": "2026-06-03T21:19:57.000Z",
       "sourceId": "kku",
       "category": "มข.",
-      "image": null,
-      "topic": "study",
-      "imageSrc": null
-    },
-    {
-      "title": "คณะทันตแพทยศาสตร์ มข. จัด “ปฐมนิเทศและสอบก่อนขึ้นปฏิบัติงานคลินิก” เตรียมความพร้อมนักศึกษาสู่การดูแลผู้ป่วยอย่างมืออาชีพ - Khon Kaen University",
-      "link": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE9lWlYzN2JJQkZoczZQNlVpMThFN0VUbHBYUHZXVDFGZWZuOW02Q2NsbmFyOHZrMXlGb2tUWjU0elB6ejFiZHQ0?oc=5",
-      "outlet": "มหาวิทยาลัยขอนแก่น (KKU)",
-      "publishedAt": "2026-06-01T13:35:50.000Z",
-      "sourceId": "dent",
-      "category": "คณะทันตแพทยศาสตร์",
       "image": null,
       "topic": "study",
       "imageSrc": null
