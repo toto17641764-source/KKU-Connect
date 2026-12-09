@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-09T00:23:05.087Z",
+  "updatedAt": "2026-12-09T13:46:56.276Z",
   "sources": [
     {
       "id": "med",
@@ -266,6 +266,17 @@
   ],
   "items": [
     {
+      "title": "ศึกษาศาสตร์ มข. ร่วมกับสถาบันวิจัยและพัฒนาวิชาชีพครูสำหรับอาเซียนผนึกเครือข่ายไทย–รัสเซีย ประชุมเตรียมความพร้อมจัดเทศกาลคณิตศาสตร์ ประเทศไทย ครั้งที่ 8",
+      "link": "https://ednet.kku.ac.th/news/21862/",
+      "outlet": "เว็บไซต์คณะ",
+      "publishedAt": "2026-12-09T03:45:35.000Z",
+      "sourceId": "edu",
+      "category": "คณะศึกษาศาสตร์",
+      "image": "assets/news/16dced26b4b7a1fb.jpg",
+      "topic": "research",
+      "imageSrc": "https://ednet.kku.ac.th/wp-content/uploads/2026/12/P1268997-1024x683.jpg"
+    },
+    {
       "title": "ประกาศรายชื่อผู้ผ่านสรรถนะเข้ารอบ 2 สาขาวิชาการแสดง",
       "link": "https://fa.kku.ac.th/%e0%b8%9b%e0%b8%a3%e0%b8%b0%e0%b8%81%e0%b8%b2%e0%b8%a8%e0%b8%a3%e0%b8%b2%e0%b8%a2%e0%b8%8a%e0%b8%b7%e0%b9%88%e0%b8%ad%e0%b8%9c%e0%b8%b9%e0%b9%89%e0%b8%9c%e0%b9%88%e0%b8%b2%e0%b8%99%e0%b8%aa%e0%b8%a3/",
       "outlet": "เว็บไซต์คณะ",
@@ -316,6 +327,17 @@
       "publishedAt": "2026-12-05T16:41:49.000Z",
       "sourceId": "vet",
       "category": "คณะสัตวแพทยศาสตร์",
+      "image": null,
+      "topic": "activity",
+      "imageSrc": null
+    },
+    {
+      "title": "วงโปงลางสินไซ มข. คว้ารางวัลชนะเลิศ พร้อมถ้วยพระราชทานสมเด็จพระเจ้าลูกเธอ เจ้าฟ้าสิริวัณณวรี นารีรัตนราชกัญญา และรางวัลพิเศษการแต่งกายและการใช้ผ้าไทยยอดเยี่ยม \"เกล้าวิจิตร พิชิตแสงเวที\" จากการประกวดศิลปวัฒนธรรมภูมิปัญญาท้องถิ่นวงดนตรีพื้นบ้านโปงลาง ครั้งที่ 1 ประจำปี",
+      "link": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE53UTA3MXFNeF9KVksyZHBVUWtmb1hWeG93b3E2V0x2ekhEOGszYkQtTHNpS1hRd3ExZDFzNEoydEFJZTNOMnM4?oc=5",
+      "outlet": "มหาวิทยาลัยขอนแก่น (KKU)",
+      "publishedAt": "2026-12-05T08:00:00.000Z",
+      "sourceId": "kku",
+      "category": "มข.",
       "image": null,
       "topic": "activity",
       "imageSrc": null
@@ -4641,28 +4663,6 @@
       "category": "คณะมนุษยศาสตร์และสังคมศาสตร์",
       "image": null,
       "topic": "activity",
-      "imageSrc": null
-    },
-    {
-      "title": "คณะมนุษยศาสตร์ฯ มข. ร่วมจัดนิทรรศการการศึกษาไทยในงาน Thai Festival 2026 ณ กรุงปักกิ่ง สาธารณรัฐประชาชนจีน",
-      "link": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE1MMHg4cVJ2UUw0aHB1aDA2Vmc3T2ZTX0xWcE1jN0F2a2FfQTAyUDB3YUNKczMwcDRzVmpSQ0tpemkwa0s3WmlF?oc=5",
-      "outlet": "มหาวิทยาลัยขอนแก่น (KKU)",
-      "publishedAt": "2026-06-05T03:43:54.000Z",
-      "sourceId": "hs",
-      "category": "คณะมนุษยศาสตร์และสังคมศาสตร์",
-      "image": null,
-      "topic": "activity",
-      "imageSrc": null
-    },
-    {
-      "title": "มหาวิทยาลัยขอนแก่นให้การต้อนรับนักศึกษาจาก The Lao-American Institute สปป.ลาว ศึกษาดูงานด้านการจัดการเรียนการสอนสิ่งแวดล้อม",
-      "link": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE5qZUNINHhBYnRMajJPcENEd3RzRlBRdExXRkwtYlNobTJvYUxCUmZwcDhXZUV2Y19rLTZ2WjVWT1NsTzVPYUVJ?oc=5",
-      "outlet": "มหาวิทยาลัยขอนแก่น (KKU)",
-      "publishedAt": "2026-06-03T21:19:57.000Z",
-      "sourceId": "kku",
-      "category": "มข.",
-      "image": null,
-      "topic": "study",
       "imageSrc": null
     }
   ]
