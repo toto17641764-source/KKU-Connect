@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-09T13:46:56.276Z",
+  "updatedAt": "2026-12-10T04:43:39.284Z",
   "sources": [
     {
       "id": "med",
@@ -461,6 +461,17 @@
       "category": "มข.",
       "image": null,
       "topic": "research",
+      "imageSrc": null
+    },
+    {
+      "title": "MBA KKU เปิดรับสมัครนักศึกษาใหม่ปี 2553",
+      "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9TQ3lINU5Zdi1yREwxNjlmUG11OVZrRmp1bnNpTXJwb2lmcWNRTkNCZTBWZFRvQnVsbnRuWGVSZlRldW9RdDlxQkdUdjIxR01O?oc=5",
+      "outlet": "kapook.com",
+      "publishedAt": "2026-12-01T06:53:07.000Z",
+      "sourceId": "cbs",
+      "category": "วิทยาลัยบัณฑิตศึกษาการจัดการ",
+      "image": null,
+      "topic": "study",
       "imageSrc": null
     },
     {
@@ -4652,17 +4663,6 @@
       "category": "คณะศึกษาศาสตร์",
       "image": null,
       "topic": "study",
-      "imageSrc": null
-    },
-    {
-      "title": "ศิลปวัฒนธรรมไทยสู่สากล : คณะมนุษยศาสตร์ฯ มข. ร่วมกิจกรรมสืบสานประเพณีไทยสร้างความประทับใจในเทศกาลสงกรานต์เมืองลีดส์ สหราชอาณาจักร - Khon Kaen University",
-      "link": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE4wYVdOLU9YbkExNzNZVHk3bFlEbDlLb2luV3ZaMkI4OTZ6RktOcnc0bmhmZ3NKdnJ4SHg2Zk1QbElCWERtVVNv?oc=5",
-      "outlet": "มหาวิทยาลัยขอนแก่น (KKU)",
-      "publishedAt": "2026-06-05T03:44:03.000Z",
-      "sourceId": "hs",
-      "category": "คณะมนุษยศาสตร์และสังคมศาสตร์",
-      "image": null,
-      "topic": "activity",
       "imageSrc": null
     }
   ]
