@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-10T04:43:39.284Z",
+  "updatedAt": "2026-12-10T21:27:44.817Z",
   "sources": [
     {
       "id": "med",
@@ -265,6 +265,17 @@
     }
   ],
   "items": [
+    {
+      "title": "เตือนสายแซ่บ! พบสารหนูในน้ำปลาร้า แม้ผ่านเกณฑ์ อย. แต่กินทุกวันเสี่ยงสะสม | มุมข่าว",
+      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5OS2xkWFFvbjl1UkhYRlRXaG9lcm9vNFhKRTVGTDVXbWpaUDVjRUR0ek01eDZtSlQwN1dOcjREbGdHeXlKcmNNb3hkbzE1d3RGYkxLUEtR?oc=5",
+      "outlet": "LINE TODAY",
+      "publishedAt": "2026-12-10T09:55:39.000Z",
+      "sourceId": "med",
+      "category": "คณะแพทยศาสตร์",
+      "image": null,
+      "topic": "study",
+      "imageSrc": null
+    },
     {
       "title": "ศึกษาศาสตร์ มข. ร่วมกับสถาบันวิจัยและพัฒนาวิชาชีพครูสำหรับอาเซียนผนึกเครือข่ายไทย–รัสเซีย ประชุมเตรียมความพร้อมจัดเทศกาลคณิตศาสตร์ ประเทศไทย ครั้งที่ 8",
       "link": "https://ednet.kku.ac.th/news/21862/",
@@ -4653,17 +4664,6 @@
       "image": "assets/news/f41aba406dc50674.jpg",
       "topic": "study",
       "imageSrc": "https://apds.kku.ac.th/wp-content/uploads/2026/06/cover-1024x683.jpg"
-    },
-    {
-      "title": "คณะศึกษาศาสตร์ มข. ผนึกกำลังมหาวิทยาลัยครูซ่านซี ลงนามความร่วมมือยกระดับหลักสูตรต้นแบบ “AI, Robotics in STEAM Education for K–12” มุ่งเสริมสมรรถนะผู้เรียนรองรับอนาคต - Khon Kaen University",
-      "link": "https://news.google.com/rss/articles/CBMiR0FVX3lxTFBWMEluaFpsbG13d1FWdzNYNWxhOWFtX2U2cVhlc3RuYl9NTThjcWx6eExuRjJyQUs1c0ZUYjBnS1UwanRYNnM0?oc=5",
-      "outlet": "มหาวิทยาลัยขอนแก่น (KKU)",
-      "publishedAt": "2026-06-05T03:47:55.000Z",
-      "sourceId": "edu",
-      "category": "คณะศึกษาศาสตร์",
-      "image": null,
-      "topic": "study",
-      "imageSrc": null
     }
   ]
 }
