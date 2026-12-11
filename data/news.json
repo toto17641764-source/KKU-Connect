@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-10T21:27:44.817Z",
+  "updatedAt": "2026-12-11T11:12:29.922Z",
   "sources": [
     {
       "id": "med",
@@ -265,6 +265,28 @@
     }
   ],
   "items": [
+    {
+      "title": "โรงพยาบาลขอนแก่น ร่วมประชุมเตรียมความพร้อมรับเสด็จฯ ในโอกาสพระราชทานปริญญาบัตร มหาวิทยาลัยขอนแก่น ประจำปีการศึกษา 2568",
+      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5iUV9pU21vRjJENkNqWkVaRGxTQ1YtblY1bjNwUk5vZjZyX294MHgxVExIdW1TTnNZeGVYWU1BTUc2TlZXZHlEUXhIalBKTkZSTGdfTW1GWDJ0Zw?oc=5",
+      "outlet": "สำนัก สารนิเทศ",
+      "publishedAt": "2026-12-11T08:27:16.000Z",
+      "sourceId": "kku",
+      "category": "มข.",
+      "image": null,
+      "topic": "study",
+      "imageSrc": null
+    },
+    {
+      "title": "นักศึกษา KKBS คว้ารางวัลรองชนะเลิศอันดับ 3 ด้วยผลงาน “Fold & Dry” จากการประกวดออกแบบผลิตภัณฑ์ ZEEKR Design Lab 2026",
+      "link": "https://kkbs.kku.ac.th/insight-kkbs/34316/",
+      "outlet": "เว็บไซต์คณะ",
+      "publishedAt": "2026-12-11T07:25:30.000Z",
+      "sourceId": "kkbs",
+      "category": "คณะบริหารธุรกิจและการบัญชี",
+      "image": "assets/news/28c9f4a8676cd85c.jpg",
+      "topic": "activity",
+      "imageSrc": "https://kkbs.kku.ac.th/wp-content/uploads/2026/12/s--4194329-0-1024x682.jpg"
+    },
     {
       "title": "เตือนสายแซ่บ! พบสารหนูในน้ำปลาร้า แม้ผ่านเกณฑ์ อย. แต่กินทุกวันเสี่ยงสะสม | มุมข่าว",
       "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5OS2xkWFFvbjl1UkhYRlRXaG9lcm9vNFhKRTVGTDVXbWpaUDVjRUR0ek01eDZtSlQwN1dOcjREbGdHeXlKcmNNb3hkbzE1d3RGYkxLUEtR?oc=5",
@@ -618,6 +640,17 @@
       "imageSrc": null
     },
     {
+      "title": "ขอเชิญผู้มีจิตศรัทธาร่วมเป็นเจ้าภาพ ผ้าป่าสามัคคีคณะแพทยศาสตร์ มหาวิทยาลัยขอนแก่น ประจำปี 2569",
+      "link": "https://news.google.com/rss/articles/CBMizwJBVV95cUxOdEdWVVNzaXJOdWMtV2wzcExfVUlHVVFvQ2oyVlZwSE9YUm5RNzlWb25UOHQ2OVNRV2p1RldKOHFSX1B3ZnhPQlF1WnFab2xOMFh0djRuam9GbDBIWXNmOTJLNWl0NUZ5TzM0MUcyRENPa0E5LXhoVl90RWJBdlMxSHVxWEJoZ3luUk91bmx1Mk1wY0haeS1aa0pNeTdocTBoYkxhaFUtbDI5bGR1MjZ6cllYczhKWklPNVlkQ2FFM0RROVh4Q1cwcm9feTM5eEJqaXdPc2h1UW0zWlVSZnloM2hJM3R1SFZaSFVMUThZY29JM21BLW9yRjFaVnB1SXVZMEFrWWpNeWNWUjd2a1dMekxTb2R3VF9QSzRDWHpXWEh0cUZkaHlFYlp4YVlab1p2N2o2Rjg4aEtSRzVwQl91SnRkdnJ2NWEtbWctM1N1WQ?oc=5",
+      "outlet": "มหาวิทยาลัยขอนแก่น (KKU)",
+      "publishedAt": "2026-11-27T08:00:00.000Z",
+      "sourceId": "med",
+      "category": "คณะแพทยศาสตร์",
+      "image": null,
+      "topic": "other",
+      "imageSrc": null
+    },
+    {
       "title": "บัณฑิตวิทยาลัย มหาวิทยาลัยขอนแก่น จัดงานวันคล้ายวันสถาปนาครบรอบ 48 ปี ชูแนวคิด “สร้างคุณค่า และพัฒนาสู่ความเป็นเลิศ” พร้อมจัดพิธีเชิดชูเกียรติผู้สร้างสรรค์ผลงานสู่ความเป็นเลิศ ประจำปี 2569 - Khon Kaen University",
       "link": "https://news.google.com/rss/articles/CBMiR0FVX3lxTFBCb25BRHVGV0pxc24yNXNfVm9mcUp6aEluckxYZno1YjA2TTEzb2JOR19sd1p5OTY2dXh5VE9ETzhpQ19IWlJJ?oc=5",
       "outlet": "มหาวิทยาลัยขอนแก่น (KKU)",
@@ -668,6 +701,17 @@
       "publishedAt": "2026-11-25T11:28:18.000Z",
       "sourceId": "kku",
       "category": "มข.",
+      "image": null,
+      "topic": "activity",
+      "imageSrc": null
+    },
+    {
+      "title": "คณะเทคนิคการแพทย์ มข. รับอาจารย์กิจกรรมบำบัด 3 เลขตำแหน่ง เงินเดือน 37,900–41,000 บาท ปิด 29 ม.ค. 2570",
+      "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBoRjh5V2tsZmFSVTNmSWppMnloX0didVlWLUd1Y3JaSS1rcGllRzNrajZDZGlUbWVLSjhyYkZsWk5hNVBEQmFjYjFxazlzSk9zdlVuQkwxRGdPM21GUmxfRldSUy02TEZPNy15UFlvX1BzbVU?oc=5",
+      "outlet": "ขอนแก่นลิงก์ Khon Kaen Link",
+      "publishedAt": "2026-11-25T08:00:00.000Z",
+      "sourceId": "sci",
+      "category": "คณะวิทยาศาสตร์",
       "image": null,
       "topic": "activity",
       "imageSrc": null
@@ -2147,17 +2191,6 @@
       "imageSrc": null
     },
     {
-      "title": "ขอเชิญผู้มีจิตศรัทธาร่วมเป็นเจ้าภาพ ผ้าป่าสามัคคีคณะแพทยศาสตร์ มหาวิทยาลัยขอนแก่น ประจำปี 2569",
-      "link": "https://news.google.com/rss/articles/CBMizwJBVV95cUxOdEdWVVNzaXJOdWMtV2wzcExfVUlHVVFvQ2oyVlZwSE9YUm5RNzlWb25UOHQ2OVNRV2p1RldKOHFSX1B3ZnhPQlF1WnFab2xOMFh0djRuam9GbDBIWXNmOTJLNWl0NUZ5TzM0MUcyRENPa0E5LXhoVl90RWJBdlMxSHVxWEJoZ3luUk91bmx1Mk1wY0haeS1aa0pNeTdocTBoYkxhaFUtbDI5bGR1MjZ6cllYczhKWklPNVlkQ2FFM0RROVh4Q1cwcm9feTM5eEJqaXdPc2h1UW0zWlVSZnloM2hJM3R1SFZaSFVMUThZY29JM21BLW9yRjFaVnB1SXVZMEFrWWpNeWNWUjd2a1dMekxTb2R3VF9QSzRDWHpXWEh0cUZkaHlFYlp4YVlab1p2N2o2Rjg4aEtSRzVwQl91SnRkdnJ2NWEtbWctM1N1WQ?oc=5",
-      "outlet": "มหาวิทยาลัยขอนแก่น (KKU)",
-      "publishedAt": "2026-10-13T02:59:02.000Z",
-      "sourceId": "med",
-      "category": "คณะแพทยศาสตร์",
-      "image": null,
-      "topic": "other",
-      "imageSrc": null
-    },
-    {
       "title": "ศูนย์วิจัยการพัฒนากำลังคนด้านโค้ดดิ้งและพลเมืองดิจิทัล คณะศึกษาศาสตร์ มข. จัดเวที KKU Cybersecurity Clinic รอบชิงชนะเลิศ เชื่อมโยงทักษะไซเบอร์สู่ผู้ประกอบการ SME",
       "link": "https://ednet.kku.ac.th/news/21332/",
       "outlet": "เว็บไซต์คณะ",
@@ -2221,6 +2254,17 @@
       "category": "คณะบริหารธุรกิจและการบัญชี",
       "image": null,
       "topic": "research",
+      "imageSrc": null
+    },
+    {
+      "title": "KKBS ร่วมกับ คณะนิติศาสตร์ มข. จัดเวที MarTech × IP Challenge เปิดโจทย์ธุรกิจจริงให้นักศึกษา พัฒนาแผนการตลาดภายใต้กรอบกฎหมาย",
+      "link": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE9aQ0JWWWpuaTVxSGtoQjhaN2VuVlA1WkNDd2FFWGE2eFdZS0RvOUpXU05MN0x1Vll5OWdKcXJoUmxIb1BEbE13?oc=5",
+      "outlet": "มหาวิทยาลัยขอนแก่น (KKU)",
+      "publishedAt": "2026-10-08T07:55:25.000Z",
+      "sourceId": "law",
+      "category": "คณะนิติศาสตร์",
+      "image": null,
+      "topic": "other",
       "imageSrc": null
     },
     {
@@ -2320,17 +2364,6 @@
       "category": "คณะนิติศาสตร์",
       "image": null,
       "topic": "activity",
-      "imageSrc": null
-    },
-    {
-      "title": "KKBS ร่วมกับ คณะนิติศาสตร์ มข. จัดเวที MarTech × IP Challenge เปิดโจทย์ธุรกิจจริงให้นักศึกษา พัฒนาแผนการตลาดภายใต้กรอบกฎหมาย",
-      "link": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE9aQ0JWWWpuaTVxSGtoQjhaN2VuVlA1WkNDd2FFWGE2eFdZS0RvOUpXU05MN0x1Vll5OWdKcXJoUmxIb1BEbE13?oc=5",
-      "outlet": "มหาวิทยาลัยขอนแก่น (KKU)",
-      "publishedAt": "2026-10-05T07:00:00.000Z",
-      "sourceId": "law",
-      "category": "คณะนิติศาสตร์",
-      "image": null,
-      "topic": "other",
       "imageSrc": null
     },
     {
@@ -3316,7 +3349,7 @@
       "title": "มข.จัดใหญ่ \"สัปดาห์วิทยาศาสตร์ 2569\" โชว์นวัตกรรมสู่อนาคตที่ยั่งยืน",
       "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE41WFN6aGFPVld3eDVrUk1zcmtVTVM1RElqVWE5RG5mMTQ1MVFmUGlzbnR5S3ZhU1V2aUFlMV8tLTFBNkUxUDhYRmdvU3E3RHFSYkZROEdUT3U?oc=5",
       "outlet": "banmuang.co.th",
-      "publishedAt": "2026-08-18T08:32:00.000Z",
+      "publishedAt": "2026-08-18T07:00:00.000Z",
       "sourceId": "sci",
       "category": "คณะวิทยาศาสตร์",
       "image": null,
@@ -4052,7 +4085,7 @@
     {
       "title": "สโมสรน.ศ.คณะวิทย์ ม.ขอนแก่น แจงดราม่า ปมใช้เครื่องมือ AI สร้างงานส่งประกวดภาพวาด ขออภัยสื่อสารไม่ชัด",
       "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9xSFljR0NnWU54eDJZZXNfN2tqaVNvYlVDb2g3dWdHWXRtbnRkTi03QnRGR0FOTEpEY2RkRmFJZ243Q0ZxWnJCdXJ6bnFLVmFBUno0YkVNZ2dBNjNRRVQ5WFBPUGt6Zw?oc=5",
-      "outlet": "มติชนออนไลน์",
+      "outlet": "Matichon Online",
       "publishedAt": "2026-07-16T07:00:00.000Z",
       "sourceId": "sci",
       "category": "คณะวิทยาศาสตร์",
@@ -4582,8 +4615,8 @@
       "link": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE1JRHN4ck4zQkhFTVBUX0FhZU9GQ2x5clN1NmFmSEEtazNOWWtvZkNkTjFtUDZpYTBWVThHbW1kcnRGV3dPckdV?oc=5",
       "outlet": "มหาวิทยาลัยขอนแก่น (KKU)",
       "publishedAt": "2026-06-10T07:00:00.000Z",
-      "sourceId": "arch",
-      "category": "คณะสถาปัตยกรรมศาสตร์",
+      "sourceId": "kku",
+      "category": "มข.",
       "image": null,
       "topic": "research",
       "imageSrc": null
@@ -4631,39 +4664,6 @@
       "image": null,
       "topic": "activity",
       "imageSrc": null
-    },
-    {
-      "title": "MBA มข. จับมือ GFGL เปิดหลักสูตร WVP 2026 ปั้นผู้นำธุรกิจเวลเนส ขับเคลื่อนเศรษฐกิจสุขภาพด้วย AI และนวัตกรรม",
-      "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5OODRIWWtCU3ZYSG05V3NoM0hRd21uOEh3a0d2QzhTUHdtbHMzQmstUW14SkJxWk56RkdUYjdEZjlDMzF6M1U1dWVuYlBtWTkzTHpQUQ?oc=5",
-      "outlet": "ขอนแก่นลิงก์ Khon Kaen Link",
-      "publishedAt": "2026-06-06T07:00:00.000Z",
-      "sourceId": "cbs",
-      "category": "วิทยาลัยบัณฑิตศึกษาการจัดการ",
-      "image": null,
-      "topic": "research",
-      "imageSrc": null
-    },
-    {
-      "title": "MBA KKU จับมือ GFGL เปิดหลักสูตร “WVP 2026” ปั้นผู้นำธุรกิจเวลเนสรุ่นใหม่",
-      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9CZkEwcHBpUnlPNVdFMWhRMFJYdzNOaHJQZUQ0Vk5WMGd5WUtaVFBkM3JFU1VndW5JSVdyVHZNd1V1VU1UOXpaa2dCdHltdU16YnhRemxyUUdnZw?oc=5",
-      "outlet": "Matichon Online",
-      "publishedAt": "2026-06-06T07:00:00.000Z",
-      "sourceId": "cbs",
-      "category": "วิทยาลัยบัณฑิตศึกษาการจัดการ",
-      "image": null,
-      "topic": "study",
-      "imageSrc": null
-    },
-    {
-      "title": "นักศึกษา ป.โท ผังเมือง มข. คว้าทุน สสส. พัฒนาพื้นที่สุขภาวะ สีชมพูโมเดล",
-      "link": "https://apds.kku.ac.th/post/master-student-khon-kaen-urban-planning-scholarship-develop-wellbeing/",
-      "outlet": "เว็บไซต์คณะ",
-      "publishedAt": "2026-06-05T04:04:21.000Z",
-      "sourceId": "arch",
-      "category": "คณะสถาปัตยกรรมศาสตร์",
-      "image": "assets/news/f41aba406dc50674.jpg",
-      "topic": "study",
-      "imageSrc": "https://apds.kku.ac.th/wp-content/uploads/2026/06/cover-1024x683.jpg"
     }
   ]
 }
