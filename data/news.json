@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-12T04:36:33.640Z",
+  "updatedAt": "2026-12-12T21:07:32.779Z",
   "sources": [
     {
       "id": "med",
@@ -266,6 +266,17 @@
   ],
   "items": [
     {
+      "title": "สมาคมกีฬาวอลเลย์บอลแห่งประเทศไทย – นักตบหนุ่มประเสริฐนิกรกุล-บึงกาฬ พร้อมด้วย วิทยาลัยนครราชสีมา คิวมินซี ขามทะเลสอ และ นักตบสาว มหาวิทยาลัยขอนแก่น ขอนแก่นสตาร์ คว้าชัยในศึก วอลเลย์บอลไทยแลนด์ ลีก 2027",
+      "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9IcU53YjhmaXFGRDc1OUhFRk9scl9qZzJQa1NZVXVoRG41T3d2WFpQbTE0ZGpNUEdObFhrcnJMRWR6NXJ1b0NONHZOSmhEZw?oc=5",
+      "outlet": "volleyball.or.th",
+      "publishedAt": "2026-12-12T07:03:38.000Z",
+      "sourceId": "kku",
+      "category": "มข.",
+      "image": null,
+      "topic": "activity",
+      "imageSrc": null
+    },
+    {
       "title": "โรงพยาบาลขอนแก่น ร่วมประชุมเตรียมความพร้อมรับเสด็จฯ ในโอกาสพระราชทานปริญญาบัตร มหาวิทยาลัยขอนแก่น ประจำปีการศึกษา 2568",
       "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5iUV9pU21vRjJENkNqWkVaRGxTQ1YtblY1bjNwUk5vZjZyX294MHgxVExIdW1TTnNZeGVYWU1BTUc2TlZXZHlEUXhIalBKTkZSTGdfTW1GWDJ0Zw?oc=5",
       "outlet": "สำนัก สารนิเทศ",
@@ -286,6 +297,17 @@
       "image": "assets/news/28c9f4a8676cd85c.jpg",
       "topic": "activity",
       "imageSrc": "https://kkbs.kku.ac.th/wp-content/uploads/2026/12/s--4194329-0-1024x682.jpg"
+    },
+    {
+      "title": "นักวิจัย มข.ย้ำปริมาณสารหนูในปลาร้า 10 ยี่ห้อไม่เกินเกณฑ์มาตรฐาน",
+      "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE4yOUUyaGtoVzJ4VjMydEowMHZQSWk2S09iTWFpOFNVaUg0NVRoeEYxNVJFUGE2ZWh6bnJaR0g1WTlYSjZYenc1MUZuaDBaZXBSQ3ZvWWl6c2c?oc=5",
+      "outlet": "Thai PBS",
+      "publishedAt": "2026-12-11T00:01:26.000Z",
+      "sourceId": "med",
+      "category": "คณะแพทยศาสตร์",
+      "image": null,
+      "topic": "research",
+      "imageSrc": null
     },
     {
       "title": "เตือนสายแซ่บ! พบสารหนูในน้ำปลาร้า แม้ผ่านเกณฑ์ อย. แต่กินทุกวันเสี่ยงสะสม | มุมข่าว",
@@ -4639,28 +4661,6 @@
       "publishedAt": "2026-06-09T07:00:00.000Z",
       "sourceId": "kku",
       "category": "มข.",
-      "image": null,
-      "topic": "activity",
-      "imageSrc": null
-    },
-    {
-      "title": "มหาวิทยาลัยขอนแก่นคว้ารางวัล CWIE ระดับชาติ 2569 สะท้อนศักยภาพนักศึกษาสู่เวทีนานาชาติ",
-      "link": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE9BTVN2NTFhSmphYm5UWkNnc2tVemYtbWpNYWM1TDdXMGZFWk5rX2VnRjlqR2lmSURyUXhGSHRZRVAxdVd0Z25J?oc=5",
-      "outlet": "มหาวิทยาลัยขอนแก่น (KKU)",
-      "publishedAt": "2026-06-09T03:30:59.000Z",
-      "sourceId": "kku",
-      "category": "มข.",
-      "image": null,
-      "topic": "activity",
-      "imageSrc": null
-    },
-    {
-      "title": "คณะเศรษฐศาสตร์ มข. ขับเคลื่อนบริการวิชาการเพื่อ SME ไทย เปิดตัวกิจกรรม Business Matching จังหวัดขอนแก่น ภายใต้โครงการ \"Adaptive SME ปรับไว ไปต่อ ด้วยเทคโนโลยีดิจิทัล\" ประจำปีงบประมาณ 2569 - Khon Kaen University",
-      "link": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE1uVW5tZFl0ZVQyUW1xck5Kamx3TF9WVnJ5WUxJNXRtTlUwNUU3d2tCLWNKR0N2TmVEc050SnlfS3c5ODRxbUY4?oc=5",
-      "outlet": "มหาวิทยาลัยขอนแก่น (KKU)",
-      "publishedAt": "2026-06-08T07:20:00.000Z",
-      "sourceId": "econ",
-      "category": "คณะเศรษฐศาสตร์",
       "image": null,
       "topic": "activity",
       "imageSrc": null
