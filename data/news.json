@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-12T21:07:32.779Z",
+  "updatedAt": "2026-12-13T09:18:54.569Z",
   "sources": [
     {
       "id": "med",
@@ -265,6 +265,17 @@
     }
   ],
   "items": [
+    {
+      "title": "คณะวิทยาศาสตร์ มข. เปิดห้อง LAB ต้อนรับนักเรียน 4 โรงเรียน 357 คน เสริมทักษะวิทยาศาสตร์ผ่านการลงมือปฏิบัติจริง",
+      "link": "https://sc.kku.ac.th/trainingnews/stdlab/134596/",
+      "outlet": "เว็บไซต์คณะ",
+      "publishedAt": "2026-12-13T09:07:20.000Z",
+      "sourceId": "sci",
+      "category": "คณะวิทยาศาสตร์",
+      "image": null,
+      "topic": "activity",
+      "imageSrc": null
+    },
     {
       "title": "สมาคมกีฬาวอลเลย์บอลแห่งประเทศไทย – นักตบหนุ่มประเสริฐนิกรกุล-บึงกาฬ พร้อมด้วย วิทยาลัยนครราชสีมา คิวมินซี ขามทะเลสอ และ นักตบสาว มหาวิทยาลัยขอนแก่น ขอนแก่นสตาร์ คว้าชัยในศึก วอลเลย์บอลไทยแลนด์ ลีก 2027",
       "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9IcU53YjhmaXFGRDc1OUhFRk9scl9qZzJQa1NZVXVoRG41T3d2WFpQbTE0ZGpNUEdObFhrcnJMRWR6NXJ1b0NONHZOSmhEZw?oc=5",
@@ -4652,17 +4663,6 @@
       "category": "วิทยาลัยบัณฑิตศึกษาการจัดการ",
       "image": null,
       "topic": "study",
-      "imageSrc": null
-    },
-    {
-      "title": "มหาวิทยาลัยขอนแก่นเปิดบ้านต้อนรับสื่อมวลชน เยี่ยมชมโครงการสำคัญ ขับเคลื่อนองค์ความรู้สู่สังคม",
-      "link": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE15Q3pWMXI3V0hvV1RXYjNuUE1DbV9zT3dVNGlsSHQ0dlFadVpiY0E2ekdiLS02aXM3emh6LVpsc01KVHhnVFZz?oc=5",
-      "outlet": "มหาวิทยาลัยขอนแก่น (KKU)",
-      "publishedAt": "2026-06-09T07:00:00.000Z",
-      "sourceId": "kku",
-      "category": "มข.",
-      "image": null,
-      "topic": "activity",
       "imageSrc": null
     }
   ]
