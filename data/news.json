@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-14T01:25:07.363Z",
+  "updatedAt": "2026-12-14T16:25:53.283Z",
   "sources": [
     {
       "id": "med",
@@ -266,6 +266,28 @@
   ],
   "items": [
     {
+      "title": "ม.ขอนแก่น ผนึกเครือข่ายไทย–รัสเซีย จัดเทศกาลคณิตศาสตร์ ประเทศไทย ครั้งที่ 8 เปิดโลกการเรียนรู้คณิตศาสตร์ไร้พรมแดน พัฒนาศักยภาพเยาวชนสู่ระดับสากล",
+      "link": "https://ednet.kku.ac.th/news/21876/",
+      "outlet": "เว็บไซต์คณะ",
+      "publishedAt": "2026-12-14T09:35:16.000Z",
+      "sourceId": "edu",
+      "category": "คณะศึกษาศาสตร์",
+      "image": "assets/news/586f57218168cf7b.jpg",
+      "topic": "activity",
+      "imageSrc": "https://ednet.kku.ac.th/wp-content/uploads/2026/12/Z6X7681-1024x681.jpg"
+    },
+    {
+      "title": "มหาวิทยาลัยขอนแก่น เชิญชวนบัณฑิตรุ่นที่ 59 ร่วมตอบแบบสำรวจ “การจัดเก็บข้อมูลการมีงานทำของบัณฑิต ประจำปี พ.ศ. 2569”",
+      "link": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE5pQzRSbTRuMXZxZkFIV19mWEYzb2stM3VhQ09iSzhVM1F1cGtJa1JqS19aTUU2cW5WYTNlaFBPQThjMWRQV280?oc=5",
+      "outlet": "มหาวิทยาลัยขอนแก่น (KKU)",
+      "publishedAt": "2026-12-14T05:23:19.000Z",
+      "sourceId": "kku",
+      "category": "มข.",
+      "image": null,
+      "topic": "other",
+      "imageSrc": null
+    },
+    {
       "title": "คณะวิทยาศาสตร์ มข. เปิดห้อง LAB ต้อนรับนักเรียน 4 โรงเรียน 357 คน เสริมทักษะวิทยาศาสตร์ผ่านการลงมือปฏิบัติจริง",
       "link": "https://sc.kku.ac.th/trainingnews/stdlab/134596/",
       "outlet": "เว็บไซต์คณะ",
@@ -431,7 +453,7 @@
       "imageSrc": null
     },
     {
-      "title": "นักศึกษา KKBS คว้ารางวัลชนะเลิศและรองชนะเลิศอันดับสอง จากการแข่งขัน PEAK Digital Accounting Championship 2026",
+      "title": "นักศึกษา KKBS คว้ารางวัลชนะเลิศและรองชนะเลิศอันดับ 2 จากการแข่งขัน PEAK Digital Accounting Championship 2026",
       "link": "https://kkbs.kku.ac.th/insight-kkbs/34257/",
       "outlet": "เว็บไซต์คณะ",
       "publishedAt": "2026-12-03T09:10:38.000Z",
@@ -3379,17 +3401,6 @@
       "imageSrc": null
     },
     {
-      "title": "วิทยาลัยการคอมพิวเตอร์ มข. จัดงาน \"Computing Fair & CPKKU Open House ครั้งที่ 4\" เปิดเวทีเยาวชนประลองทักษะดิจิทัล พร้อมให้ความรู้หลักสูตรแห่งอนาคต - Khon Kaen University",
-      "link": "https://news.google.com/rss/articles/CBMiR0FVX3lxTFBpVlYwclJabHJzZnFOSTJFNFVuMUZWTm9qek5YbDVPb2xpU3lxeElJaU1FaFdub0JxV1JEYnF3WFhaSTBwRDRJ?oc=5",
-      "outlet": "มหาวิทยาลัยขอนแก่น (KKU)",
-      "publishedAt": "2026-08-18T07:00:00.000Z",
-      "sourceId": "cp",
-      "category": "วิทยาลัยการคอมพิวเตอร์",
-      "image": null,
-      "topic": "study",
-      "imageSrc": null
-    },
-    {
       "title": "มข.จัดใหญ่ \"สัปดาห์วิทยาศาสตร์ 2569\" โชว์นวัตกรรมสู่อนาคตที่ยั่งยืน",
       "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE41WFN6aGFPVld3eDVrUk1zcmtVTVM1RElqVWE5RG5mMTQ1MVFmUGlzbnR5S3ZhU1V2aUFlMV8tLTFBNkUxUDhYRmdvU3E3RHFSYkZROEdUT3U?oc=5",
       "outlet": "banmuang.co.th",
@@ -3398,6 +3409,17 @@
       "category": "คณะวิทยาศาสตร์",
       "image": null,
       "topic": "research",
+      "imageSrc": null
+    },
+    {
+      "title": "วิทยาลัยการคอมพิวเตอร์ มข. จัดงาน \"Computing Fair & CPKKU Open House ครั้งที่ 4\" เปิดเวทีเยาวชนประลองทักษะดิจิทัล พร้อมให้ความรู้หลักสูตรแห่งอนาคต - Khon Kaen University",
+      "link": "https://news.google.com/rss/articles/CBMiR0FVX3lxTFBpVlYwclJabHJzZnFOSTJFNFVuMUZWTm9qek5YbDVPb2xpU3lxeElJaU1FaFdub0JxV1JEYnF3WFhaSTBwRDRJ?oc=5",
+      "outlet": "มหาวิทยาลัยขอนแก่น (KKU)",
+      "publishedAt": "2026-08-18T07:00:00.000Z",
+      "sourceId": "cp",
+      "category": "วิทยาลัยการคอมพิวเตอร์",
+      "image": null,
+      "topic": "study",
       "imageSrc": null
     },
     {
@@ -4641,28 +4663,6 @@
       "category": "คณะศึกษาศาสตร์",
       "image": null,
       "topic": "activity",
-      "imageSrc": null
-    },
-    {
-      "title": "มหาวิทยาลัยขอนแก่น จัดอบรมเชิงปฏิบัติการพัฒนาและต่อยอดผลิตภัณฑ์ชุมชน สร้างสรรค์นวัตกรรมต่อยอดผลิตภัณฑ์ชุมชนสู่เศรษฐกิจสร้างสรรค์ - Khon Kaen University",
-      "link": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE1JRHN4ck4zQkhFTVBUX0FhZU9GQ2x5clN1NmFmSEEtazNOWWtvZkNkTjFtUDZpYTBWVThHbW1kcnRGV3dPckdV?oc=5",
-      "outlet": "มหาวิทยาลัยขอนแก่น (KKU)",
-      "publishedAt": "2026-06-10T07:00:00.000Z",
-      "sourceId": "kku",
-      "category": "มข.",
-      "image": null,
-      "topic": "research",
-      "imageSrc": null
-    },
-    {
-      "title": "เปิดรับสมัครแล้ว! MBA มข. ชวนอบรม “พลิกมุมมอง เปลี่ยนวิธีคิด เรื่องคุณภาพ”",
-      "link": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE91ZUhzd3Y5TExJM051N1dXRVNDN0ZrUXhZQ3JubVFZQmYwWkJSUzJLXzI1eTJpOW5Uc05XSXBHNkFpMERDaENv?oc=5",
-      "outlet": "มหาวิทยาลัยขอนแก่น",
-      "publishedAt": "2026-06-10T03:52:47.000Z",
-      "sourceId": "cbs",
-      "category": "วิทยาลัยบัณฑิตศึกษาการจัดการ",
-      "image": null,
-      "topic": "study",
       "imageSrc": null
     }
   ]
