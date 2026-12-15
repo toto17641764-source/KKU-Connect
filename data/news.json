@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-14T16:25:53.283Z",
+  "updatedAt": "2026-12-15T13:30:15.360Z",
   "sources": [
     {
       "id": "med",
@@ -265,6 +265,50 @@
     }
   ],
   "items": [
+    {
+      "title": "คณะเกษตรศาสตร์ มข. ร่วมขับเคลื่อนงานพืชสวนโลกอุดรธานี 2569 จัดประกวดไม้ดอกกระถางและสวนไม้ดอก พร้อมเชิดชูผลงานยอดเยี่ยมด้วยถ้วยรางวัลพระราชทาน (Queen’s Cup) ถ้วยแรกของงาน - Khon Kaen University",
+      "link": "https://news.google.com/rss/articles/CBMiR0FVX3lxTFAzTkZaYTZ2alFQejlHZmtTLVdycldrbDJIRDBYbThKZE50ZHBzV0xuNWhuWlNnbzQ1RTlwUEZaMFE0RG10TmV3?oc=5",
+      "outlet": "มหาวิทยาลัยขอนแก่น (KKU)",
+      "publishedAt": "2026-12-15T10:59:09.000Z",
+      "sourceId": "agri",
+      "category": "คณะเกษตรศาสตร์",
+      "image": null,
+      "topic": "activity",
+      "imageSrc": null
+    },
+    {
+      "title": "มหาวิทยาลัยขอนแก่น ประกาศรายชื่อนักศึกษาโครงการแลกเปลี่ยนวัฒนธรรม",
+      "link": "https://news.google.com/rss/articles/CBMiqAJBVV95cUxOd2lodGZRbUhXbWh1dnp2NHpsdWtjM1VqWFU4V1BFYWVoMXg3a0EzMTFna2FsYXVYT0I5b1l6bDdsTDFBdWxWWERMQnBWRm43QkNsdnhiaHYybmlEdmt4eTV0cHNlaEItQmx6cnZzMWdJRlBDZW5KSzVGdzl0amFwSzF6OFlWWm5fM2E0VVNUSFM2Yi1tdUI0UWY0TTFxcGhsZ3FUbXgweXhJSzBqVVl1Wm1lT3FyaE1lamctdjdrdzUtemJ6WEUzWEgzdDVTOTBieUJSSllCUkNQbHBnU0huVGk3b1lzbkxnWXo0bldSMERDeWtGc2VRajJrVWRFOEFqUjlaTmo3aDdwZGpuV200NjExYzAzY0FzNElacy0tdkoxUzQ1TzFUUg?oc=5",
+      "outlet": "ศูนย์ต่อต้านข่าวปลอม ประเทศไทย",
+      "publishedAt": "2026-12-15T09:00:30.000Z",
+      "sourceId": "cp",
+      "category": "วิทยาลัยการคอมพิวเตอร์",
+      "image": null,
+      "topic": "announce",
+      "imageSrc": null
+    },
+    {
+      "title": "คณะเทคโนโลยี มข. หารือแนวทางความร่วมมือกับ ยูนิค เอ็นจิเนียริ่ง แอนด์ คอนสตรัคชั่น เชื่อมนักศึกษาสู่โอกาสการทำงานจริง - Khon Kaen University",
+      "link": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE1HQTBpMDRxRzhkSERDN2M0NE84bXhxVTQ5SmJNR1R3SGthVEpLMFZ5OXhQamRHY1hxbkFvbTdfMjN0MTEwYWI0?oc=5",
+      "outlet": "มหาวิทยาลัยขอนแก่น (KKU)",
+      "publishedAt": "2026-12-15T07:41:15.000Z",
+      "sourceId": "tech",
+      "category": "คณะเทคโนโลยี",
+      "image": null,
+      "topic": "activity",
+      "imageSrc": null
+    },
+    {
+      "title": "คณะวิทยาศาสตร์ มข. แนะแนวศึกษาต่อโรงเรียนแก่นนครวิทยาลัย เปิดเส้นทางการเรียนรู้และอาชีพด้านวิทยาศาสตร์",
+      "link": "https://sc.kku.ac.th/news/135104/",
+      "outlet": "เว็บไซต์คณะ",
+      "publishedAt": "2026-12-15T03:42:22.000Z",
+      "sourceId": "sci",
+      "category": "คณะวิทยาศาสตร์",
+      "image": null,
+      "topic": "other",
+      "imageSrc": null
+    },
     {
       "title": "ม.ขอนแก่น ผนึกเครือข่ายไทย–รัสเซีย จัดเทศกาลคณิตศาสตร์ ประเทศไทย ครั้งที่ 8 เปิดโลกการเรียนรู้คณิตศาสตร์ไร้พรมแดน พัฒนาศักยภาพเยาวชนสู่ระดับสากล",
       "link": "https://ednet.kku.ac.th/news/21876/",
@@ -3401,17 +3445,6 @@
       "imageSrc": null
     },
     {
-      "title": "มข.จัดใหญ่ \"สัปดาห์วิทยาศาสตร์ 2569\" โชว์นวัตกรรมสู่อนาคตที่ยั่งยืน",
-      "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE41WFN6aGFPVld3eDVrUk1zcmtVTVM1RElqVWE5RG5mMTQ1MVFmUGlzbnR5S3ZhU1V2aUFlMV8tLTFBNkUxUDhYRmdvU3E3RHFSYkZROEdUT3U?oc=5",
-      "outlet": "banmuang.co.th",
-      "publishedAt": "2026-08-18T07:00:00.000Z",
-      "sourceId": "sci",
-      "category": "คณะวิทยาศาสตร์",
-      "image": null,
-      "topic": "research",
-      "imageSrc": null
-    },
-    {
       "title": "วิทยาลัยการคอมพิวเตอร์ มข. จัดงาน \"Computing Fair & CPKKU Open House ครั้งที่ 4\" เปิดเวทีเยาวชนประลองทักษะดิจิทัล พร้อมให้ความรู้หลักสูตรแห่งอนาคต - Khon Kaen University",
       "link": "https://news.google.com/rss/articles/CBMiR0FVX3lxTFBpVlYwclJabHJzZnFOSTJFNFVuMUZWTm9qek5YbDVPb2xpU3lxeElJaU1FaFdub0JxV1JEYnF3WFhaSTBwRDRJ?oc=5",
       "outlet": "มหาวิทยาลัยขอนแก่น (KKU)",
@@ -3420,6 +3453,17 @@
       "category": "วิทยาลัยการคอมพิวเตอร์",
       "image": null,
       "topic": "study",
+      "imageSrc": null
+    },
+    {
+      "title": "มข.จัดใหญ่ \"สัปดาห์วิทยาศาสตร์ 2569\" โชว์นวัตกรรมสู่อนาคตที่ยั่งยืน",
+      "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE41WFN6aGFPVld3eDVrUk1zcmtVTVM1RElqVWE5RG5mMTQ1MVFmUGlzbnR5S3ZhU1V2aUFlMV8tLTFBNkUxUDhYRmdvU3E3RHFSYkZROEdUT3U?oc=5",
+      "outlet": "banmuang.co.th",
+      "publishedAt": "2026-08-18T07:00:00.000Z",
+      "sourceId": "sci",
+      "category": "คณะวิทยาศาสตร์",
+      "image": null,
+      "topic": "research",
       "imageSrc": null
     },
     {
@@ -4619,50 +4663,6 @@
       "category": "คณะสหวิทยาการ (หนองคาย)",
       "image": null,
       "topic": "study",
-      "imageSrc": null
-    },
-    {
-      "title": "คณะศิลปกรรมศาสตร์ มหาวิทยาลัยขอนแก่น จัดปฐมนิเทศนักศึกษาระดับบัณฑิตศึกษา ประจำปีการศึกษา 2569",
-      "link": "https://fa.kku.ac.th/%e0%b8%84%e0%b8%93%e0%b8%b0%e0%b8%a8%e0%b8%b4%e0%b8%a5%e0%b8%9b%e0%b8%81%e0%b8%a3%e0%b8%a3%e0%b8%a1%e0%b8%a8%e0%b8%b2%e0%b8%aa%e0%b8%95%e0%b8%a3%e0%b9%8c-%e0%b8%a1%e0%b8%ab%e0%b8%b2%e0%b8%a7-17/",
-      "outlet": "เว็บไซต์คณะ",
-      "publishedAt": "2026-06-16T01:49:34.000Z",
-      "sourceId": "fa",
-      "category": "คณะศิลปกรรมศาสตร์",
-      "image": "assets/news/52e8e4bc79381763.jpg",
-      "topic": "other",
-      "imageSrc": "https://fa.kku.ac.th/wp-content/uploads/2026/06/IMGL0751-1024x575.jpg"
-    },
-    {
-      "title": "งาน KKU Education Landscape: Curriculum Intelligence and Quality Assurance “จุดพลังก่อนเปิดเทอม”",
-      "link": "https://news.google.com/rss/articles/CBMivAJBVV95cUxObElUUTVoLTBBd0dxbWdOTGF4TEVCWkdlNF80OGVhbi1MazdmQ3AwbjhjNmFmUW9RZWlKMHhjdS1FczFLT1d5Y292RXhGV0xoejY4M3M4RjBYa0lDbG1uR2tYY0FWa0JFSlNJcDNxY013bTIza1ozRFdwbXNlTzhGOUZhWHIydGlKRE5mVnRYV1BLRThYallXZThEeTI2bXRaNS1VN3pBb3k0S3F2TUxDVlNaMmFBeGlIM1JEdlpOQzVnc1NQZWpKTXdNSHgtTHd6Wmc0Z2pjT0RUdU1RT0hadFFIRWFqcGoyUDh5b1FXNm1uRElyVTJXZVJLT016djgweno2UEpNX2lPNjB3LWxMOW1RNVhuclJUNTJKSmlyZU5ucnE0ZFdRZUNpMS1lMDJJaVVXNXRDMks2cGhh?oc=5",
-      "outlet": "มหาวิทยาลัยขอนแก่น (KKU)",
-      "publishedAt": "2026-06-15T07:00:00.000Z",
-      "sourceId": "kku",
-      "category": "มข.",
-      "image": null,
-      "topic": "study",
-      "imageSrc": null
-    },
-    {
-      "title": "คณะสถาปัตยกรรมศาสตร์ มข. ร่วมงานแถลงข่าว “เทศกาลอีสานสร้างสรรค์ 2569” ยกระดับเศรษฐกิจสร้างสรรค์ภูมิภาค",
-      "link": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE9DUGlHRGFPUG45WkxheUdMT0hvaXdpZ0t1YXlGcWwwQUtRa180YzJhbU1IQ2VLTXpfOVEwYmw0LVExeC1FbVVj?oc=5",
-      "outlet": "มหาวิทยาลัยขอนแก่น (KKU)",
-      "publishedAt": "2026-06-15T04:36:14.000Z",
-      "sourceId": "arch",
-      "category": "คณะสถาปัตยกรรมศาสตร์",
-      "image": null,
-      "topic": "activity",
-      "imageSrc": null
-    },
-    {
-      "title": "คณะศึกษาศาสตร์ มข. จัดกิจกรรมทำสัญญาทุน “ครูรัก(ษ์)ถิ่น” รุ่นที่ 6 สร้างโอกาสทางการศึกษาสู่การพัฒนาชุมชน",
-      "link": "https://news.google.com/rss/articles/CBMiR0FVX3lxTFA5T0xtQlJGUmJVZnZqTWRnQzFGNnVJRlRXaUxTdGFya2FEYkUxdU1RUTFSdmpSZ3VkaEpQUUI4WlEwU2E5OTVF?oc=5",
-      "outlet": "มหาวิทยาลัยขอนแก่น (KKU)",
-      "publishedAt": "2026-06-14T07:00:00.000Z",
-      "sourceId": "edu",
-      "category": "คณะศึกษาศาสตร์",
-      "image": null,
-      "topic": "activity",
       "imageSrc": null
     }
   ]
