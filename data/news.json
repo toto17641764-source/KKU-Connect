@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-15T13:30:15.360Z",
+  "updatedAt": "2026-12-16T06:49:08.430Z",
   "sources": [
     {
       "id": "med",
@@ -265,6 +265,17 @@
     }
   ],
   "items": [
+    {
+      "title": "นิทรรศการศิลปกรรม แรงบันดาลใจ (Inspiration) โดย เนติกร ชินโย ที่หอศิลป์ มข.",
+      "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1zUGJqZGlCbjhrUGdfSkItclJBbjdoWmN4bEhnMFJnVTAxMWVCVHY4NVkteXhrNHNzNm0zQWhXRk1aSUd6OGxzenlIczVjbUZlNGRzLWV2SVpRQ0xwTnEtQVlfc3l6eGttX1hXX1dxNDJCRXJULXhsaEpyMi15QQ?oc=5",
+      "outlet": "ขอนแก่นลิงก์ Khon Kaen Link",
+      "publishedAt": "2026-12-16T01:55:24.000Z",
+      "sourceId": "kku",
+      "category": "มข.",
+      "image": null,
+      "topic": "activity",
+      "imageSrc": null
+    },
     {
       "title": "คณะเกษตรศาสตร์ มข. ร่วมขับเคลื่อนงานพืชสวนโลกอุดรธานี 2569 จัดประกวดไม้ดอกกระถางและสวนไม้ดอก พร้อมเชิดชูผลงานยอดเยี่ยมด้วยถ้วยรางวัลพระราชทาน (Queen’s Cup) ถ้วยแรกของงาน - Khon Kaen University",
       "link": "https://news.google.com/rss/articles/CBMiR0FVX3lxTFAzTkZaYTZ2alFQejlHZmtTLVdycldrbDJIRDBYbThKZE50ZHBzV0xuNWhuWlNnbzQ1RTlwUEZaMFE0RG10TmV3?oc=5",
@@ -4652,17 +4663,6 @@
       "category": "คณะเศรษฐศาสตร์",
       "image": null,
       "topic": "job",
-      "imageSrc": null
-    },
-    {
-      "title": "คณะสหวิทยาการ มข.จัดพิธีทำบุญสำนักงานคณะ เตรียมความพร้อมรองรับการจัดการเรียนการสอนรูปแบบ 1+3 ในปีการศึกษา 2569",
-      "link": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE9kY1ZRM0w0NjE3eTgtLTMwNVFXQ0lSdDFxM1E3UmVKa19BOFg5VzNveDNUVE5jNE91T0k5YzR6MHpBS1p4Q1Br?oc=5",
-      "outlet": "มหาวิทยาลัยขอนแก่น (KKU)",
-      "publishedAt": "2026-06-16T05:16:14.000Z",
-      "sourceId": "is",
-      "category": "คณะสหวิทยาการ (หนองคาย)",
-      "image": null,
-      "topic": "study",
       "imageSrc": null
     }
   ]
