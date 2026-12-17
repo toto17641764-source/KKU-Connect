@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-16T18:28:02.364Z",
+  "updatedAt": "2026-12-17T01:09:14.590Z",
   "sources": [
     {
       "id": "med",
@@ -373,6 +373,17 @@
       "category": "มข.",
       "image": null,
       "topic": "study",
+      "imageSrc": null
+    },
+    {
+      "title": "ช่างคึด ครั้งที่ 18 กลับมาแล้ว! ยกเสน่ห์อีสานบ้านนามาเติมสีสันให้เทศกาลอาร์ตสุดม่วนของชาวสถาปัตย์ มข.",
+      "link": "https://news.google.com/rss/articles/CBMiygJBVV95cUxQTnlTanF4OTRqbjhobGVHVVlSRXhmNW9lOUhhamlLcnBGZ1BocURLTkRRY1R3aVJkTHRYNzM3b19ia2NZN3BtV1NYUmZWT3BTUG1KQVBFb2pvMVVkdUJ3N040Z05xZHR3M0o5ajdKR2gtYzBkVU9zbjhEZDBjRGlyeGdfS1dSdDRvN1EzdHhrbFdQM3NHeExCU1ZiM2pnRlIwWXlUdTh2R2dLM3o5cHF1U3FtVnVVQ0NrLTZWaHhHZmh1b1NwdGVhSjBFZ1hka3dJSFNHWXhrR19JZl9fYTlQeS1VTWZZeC1Oa0FtU1p5VE1heTg2MTAtWlExd29HajZycEtLWjgyVGU0QlBTdWgwVzRhMUtPSEw5UEE5ZHRCa20zbjdxa0YwVDZheEpldlcyNkl1Z0ZYcC13ZWRDUFFqOHV4cnp4ZmFmU2c?oc=5",
+      "outlet": "มหาวิทยาลัยขอนแก่น (KKU)",
+      "publishedAt": "2026-12-11T08:00:00.000Z",
+      "sourceId": "arch",
+      "category": "คณะสถาปัตยกรรมศาสตร์",
+      "image": null,
+      "topic": "activity",
       "imageSrc": null
     },
     {
@@ -1089,17 +1100,6 @@
       "image": "assets/news/f693945932c5f273.jpg",
       "topic": "activity",
       "imageSrc": "https://kkbs.kku.ac.th/wp-content/uploads/2026/11/-6-1024x1024.jpeg"
-    },
-    {
-      "title": "ช่างคึด ครั้งที่ 18 กลับมาแล้ว! ยกเสน่ห์อีสานบ้านนามาเติมสีสันให้เทศกาลอาร์ตสุดม่วนของชาวสถาปัตย์ มข.",
-      "link": "https://news.google.com/rss/articles/CBMiygJBVV95cUxQTnlTanF4OTRqbjhobGVHVVlSRXhmNW9lOUhhamlLcnBGZ1BocURLTkRRY1R3aVJkTHRYNzM3b19ia2NZN3BtV1NYUmZWT3BTUG1KQVBFb2pvMVVkdUJ3N040Z05xZHR3M0o5ajdKR2gtYzBkVU9zbjhEZDBjRGlyeGdfS1dSdDRvN1EzdHhrbFdQM3NHeExCU1ZiM2pnRlIwWXlUdTh2R2dLM3o5cHF1U3FtVnVVQ0NrLTZWaHhHZmh1b1NwdGVhSjBFZ1hka3dJSFNHWXhrR19JZl9fYTlQeS1VTWZZeC1Oa0FtU1p5VE1heTg2MTAtWlExd29HajZycEtLWjgyVGU0QlBTdWgwVzRhMUtPSEw5UEE5ZHRCa20zbjdxa0YwVDZheEpldlcyNkl1Z0ZYcC13ZWRDUFFqOHV4cnp4ZmFmU2c?oc=5",
-      "outlet": "มหาวิทยาลัยขอนแก่น (KKU)",
-      "publishedAt": "2026-11-19T10:06:06.000Z",
-      "sourceId": "arch",
-      "category": "คณะสถาปัตยกรรมศาสตร์",
-      "image": null,
-      "topic": "activity",
-      "imageSrc": null
     },
     {
       "title": "“ชุมชนคือครู หมู่บ้านคือห้องเรียน” นศ. 6 คณะวิทย์ฯ สุขภาพ มข. เรียนรู้วิชาชีวิตในโครงการฝึกภาคสนามร่วมฯ ครั้งที่ 44 คืนข้อมูลพัฒนาสุขภาวะชาวบ้านฝาง - Khon Kaen University",
