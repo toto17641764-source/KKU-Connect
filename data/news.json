@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-17T01:09:14.590Z",
+  "updatedAt": "2026-12-17T07:50:24.627Z",
   "sources": [
     {
       "id": "med",
@@ -265,6 +265,28 @@
     }
   ],
   "items": [
+    {
+      "title": "BG-VAD Zero Waste กิจกรรมส่งมอบวัสดุเหลือใช้สู่ผลงานคราฟต์นวัตกรรมศิลปะร่วมสมัย",
+      "link": "https://fa.kku.ac.th/bg-vad-zero-waste-%e0%b8%81%e0%b8%b4%e0%b8%88%e0%b8%81%e0%b8%a3%e0%b8%a3%e0%b8%a1%e0%b8%aa%e0%b9%88%e0%b8%87%e0%b8%a1%e0%b8%ad%e0%b8%9a%e0%b8%a7%e0%b8%b1%e0%b8%aa%e0%b8%94%e0%b8%b8%e0%b9%80%e0%b8%ab/",
+      "outlet": "เว็บไซต์คณะ",
+      "publishedAt": "2026-12-17T03:40:20.000Z",
+      "sourceId": "fa",
+      "category": "คณะศิลปกรรมศาสตร์",
+      "image": "assets/news/1375b09a054fb8fe.jpg",
+      "topic": "research",
+      "imageSrc": "https://fa.kku.ac.th/wp-content/uploads/2026/12/S__240664640_0-1024x683.jpg"
+    },
+    {
+      "title": "การนำเสนอผลสัมฤทธิ์การปฏิบัติสหกิจศึกษา ประจำปีการศึกษา 2569",
+      "link": "https://fa.kku.ac.th/%e0%b8%81%e0%b8%b2%e0%b8%a3%e0%b8%99%e0%b8%b3%e0%b9%80%e0%b8%aa%e0%b8%99%e0%b8%ad%e0%b8%9c%e0%b8%a5%e0%b8%aa%e0%b8%b1%e0%b8%a1%e0%b8%a4%e0%b8%97%e0%b8%98%e0%b8%b4%e0%b9%8c%e0%b8%81%e0%b8%b2%e0%b8%a3-2/",
+      "outlet": "เว็บไซต์คณะ",
+      "publishedAt": "2026-12-17T03:34:41.000Z",
+      "sourceId": "fa",
+      "category": "คณะศิลปกรรมศาสตร์",
+      "image": "assets/news/f6dca508afd7bf58.jpg",
+      "topic": "job",
+      "imageSrc": "https://fa.kku.ac.th/wp-content/uploads/2026/12/S__240664589_0-1024x699.jpg"
+    },
     {
       "title": "นิทรรศการศิลปกรรม แรงบันดาลใจ (Inspiration) โดย เนติกร ชินโย ที่หอศิลป์ มข.",
       "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1zUGJqZGlCbjhrUGdfSkItclJBbjdoWmN4bEhnMFJnVTAxMWVCVHY4NVkteXhrNHNzNm0zQWhXRk1aSUd6OGxzenlIczVjbUZlNGRzLWV2SVpRQ0xwTnEtQVlfc3l6eGttX1hXX1dxNDJCRXJULXhsaEpyMi15QQ?oc=5",
@@ -1784,6 +1806,17 @@
       "imageSrc": null
     },
     {
+      "title": "บัณฑิตวิทยาลัย มข. จัดงานปฐมนิเทศนักศึกษาใหม่ หลักสูตรสาขาวิชาร่วม ประจำภาคปลาย ปีการศึกษา 2569 เตรียมความพร้อมสู่ก้าวใหม่แห่งการเรียนรู้ - Khon Kaen University",
+      "link": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE5teEc2Rk9wMng1NVhsMkx6d3l5RXNyQnkwdU1CdktDQk0tdDdkQ3dvSVptRnBzdEduaTlTTXhsdlpOVXVBNmww?oc=5",
+      "outlet": "มหาวิทยาลัยขอนแก่น (KKU)",
+      "publishedAt": "2026-11-09T09:44:27.000Z",
+      "sourceId": "gs",
+      "category": "บัณฑิตวิทยาลัย",
+      "image": null,
+      "topic": "study",
+      "imageSrc": null
+    },
+    {
       "title": "คณะเภสัชศาสตร์ มข. ร่วมจัด APOPA Workshop เสริมบทบาทเภสัชกรด้านการดูแลผู้ป่วยมะเร็งที่บ้าน การดูแลตนเอง และการป้องกันภาวะแทรกซ้อน - Khon Kaen University",
       "link": "https://news.google.com/rss/articles/CBMiR0FVX3lxTFBRb2xpbm54ckw3ZHVhNXJaeDJhdWsyTFJTMDVSeEJkQjlrdWo3NDlZbmZCVS11MkNVMDJyM3hMY3RweXNkZ2NN?oc=5",
       "outlet": "มหาวิทยาลัยขอนแก่น (KKU)",
@@ -1869,17 +1902,6 @@
       "category": "มข.",
       "image": null,
       "topic": "other",
-      "imageSrc": null
-    },
-    {
-      "title": "บัณฑิตวิทยาลัย มข. จัดงานปฐมนิเทศนักศึกษาใหม่ หลักสูตรสาขาวิชาร่วม ประจำภาคปลาย ปีการศึกษา 2569 เตรียมความพร้อมสู่ก้าวใหม่แห่งการเรียนรู้ - Khon Kaen University",
-      "link": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE5teEc2Rk9wMng1NVhsMkx6d3l5RXNyQnkwdU1CdktDQk0tdDdkQ3dvSVptRnBzdEduaTlTTXhsdlpOVXVBNmww?oc=5",
-      "outlet": "มหาวิทยาลัยขอนแก่น (KKU)",
-      "publishedAt": "2026-11-06T08:00:00.000Z",
-      "sourceId": "gs",
-      "category": "บัณฑิตวิทยาลัย",
-      "image": null,
-      "topic": "study",
       "imageSrc": null
     },
     {
@@ -4641,28 +4663,6 @@
       "category": "คณะศิลปกรรมศาสตร์",
       "image": null,
       "topic": "study",
-      "imageSrc": null
-    },
-    {
-      "title": "วิริยะประกันภัย สนับสนุน “ค่ายผู้นำ 4 จอบอาสาพัฒนา” ครั้งที่ 21 สานพลังเครือข่ายผู้นำนักศึกษาเกษตรศาสตร์ ยกระดับเกษตรท้องถิ่นไทย | สวพ.FM91",
-      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9sSGI2QVdmMUQyNzE2c1N5Vmg2ME9HSlpuT010aG9vdXlrWmhTdmZDUmphODYyRDlJeFpPNmYxc29NbHhSTWZzVm1FLWp2MmZGaXFBZnh3?oc=5",
-      "outlet": "LINE TODAY",
-      "publishedAt": "2026-06-17T07:00:00.000Z",
-      "sourceId": "agri",
-      "category": "คณะเกษตรศาสตร์",
-      "image": null,
-      "topic": "activity",
-      "imageSrc": null
-    },
-    {
-      "title": "คณะเศรษฐศาสตร์ มข. เดินหน้าความร่วมมือ SWUFE เมืองเฉิงตู เปิดเส้นทางนักศึกษาเรียนต่อปริญญาโท AI in Business พร้อมโอกาส Global Academy Summer Camp และสหกิจศึกษาด้าน AI in Finance and Economics - Khon Kaen University",
-      "link": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE9yaC1rWXFyUFRTeHVqUDAwUnZYaFRtcExORmRhZHQxT3phTmUxMmNkb3laVS1XVm1DSGdyYWJIZE9Oa0g0OEtF?oc=5",
-      "outlet": "มหาวิทยาลัยขอนแก่น (KKU)",
-      "publishedAt": "2026-06-16T22:41:47.000Z",
-      "sourceId": "econ",
-      "category": "คณะเศรษฐศาสตร์",
-      "image": null,
-      "topic": "job",
       "imageSrc": null
     }
   ]
