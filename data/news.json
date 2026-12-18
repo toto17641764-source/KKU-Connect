@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-17T20:04:12.384Z",
+  "updatedAt": "2026-12-18T01:02:55.948Z",
   "sources": [
     {
       "id": "med",
@@ -618,6 +618,17 @@
       "imageSrc": null
     },
     {
+      "title": "คณะพยาบาลศาสตร์ มข. รับอาจารย์ เลข 31706 วุฒิ ป.เอก เงินเดือน 37,90…",
+      "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1NXzljNGtqcGRmcVl0Mk9URWVtUFF6ZGFBbWdJNjh2V29EVF8zWVlrbHk2RnFpQ01SMkZ2OWFseDRwdzJqMUdhVkdfeXJRTm9vNDlLbi02U2c1QklvRFhoUGM4Yw?oc=5",
+      "outlet": "ขอนแก่นลิงก์ Khon Kaen Link",
+      "publishedAt": "2026-12-02T01:39:38.000Z",
+      "sourceId": "nurse",
+      "category": "คณะพยาบาลศาสตร์",
+      "image": null,
+      "topic": "study",
+      "imageSrc": null
+    },
+    {
       "title": "โครงการ Presentation for International CWIE KKU ประจำภาคการศึกษาต้น ปีการศึกษา 2569",
       "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1IdERDeVR3RzdTTi1hS19fcWJkeXhMUVh5VTVYYzBleUxXa0gtMGJGSzg4MEtaUnNTQjh1czloajhqMnc3aGF1OVphYngtM0k?oc=5",
       "outlet": "มหาวิทยาลัยขอนแก่น (KKU)",
@@ -670,17 +681,6 @@
       "category": "มข.",
       "image": null,
       "topic": "other",
-      "imageSrc": null
-    },
-    {
-      "title": "คณะพยาบาลศาสตร์ มข. รับอาจารย์ เลข 31706 วุฒิ ป.เอก เงินเดือน 37,90…",
-      "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1NXzljNGtqcGRmcVl0Mk9URWVtUFF6ZGFBbWdJNjh2V29EVF8zWVlrbHk2RnFpQ01SMkZ2OWFseDRwdzJqMUdhVkdfeXJRTm9vNDlLbi02U2c1QklvRFhoUGM4Yw?oc=5",
-      "outlet": "ขอนแก่นลิงก์ Khon Kaen Link",
-      "publishedAt": "2026-11-30T08:00:00.000Z",
-      "sourceId": "nurse",
-      "category": "คณะพยาบาลศาสตร์",
-      "image": null,
-      "topic": "study",
       "imageSrc": null
     },
     {
