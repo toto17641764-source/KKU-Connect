@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-18T07:24:06.894Z",
+  "updatedAt": "2026-12-18T14:28:02.484Z",
   "sources": [
     {
       "id": "med",
@@ -265,6 +265,17 @@
     }
   ],
   "items": [
+    {
+      "title": "มหาวิทยาลัยขอนแก่น ประกาศรายชื่อนักศึกษาผู้มีสิทธิ์ได้เข้าร่วมโครงการ ทุนการศึกษาแลกเปลี่ยนวัฒนธรรม ณ ประเทศออสเตรเลีย ผ่านไลน์",
+      "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBhanRGQlFqb1lHcmliYnBJWC1VOHQ4YmFhLU1TalJnWEdyWjE1WXVKSTV0cVNqQlFld0Y0SWxzRGcxalJwX0tpYktPTUtUcHQ4Y3BGb1YxMUlkdVZoanV3a0NZV2RmRzVDQk03Q1ZGM0RXT1A3blE?oc=5",
+      "outlet": "กรมประชาสัมพันธ์",
+      "publishedAt": "2026-12-18T08:46:51.000Z",
+      "sourceId": "kku",
+      "category": "มข.",
+      "image": null,
+      "topic": "scholarship",
+      "imageSrc": null
+    },
     {
       "title": "คณะศึกษาศาสตร์ มข. เปิดรับคำขอจัดสรรที่พักอาศัยสำหรับบุคลากรโควตาคณะศึกษาศาสตร์",
       "link": "https://ednet.kku.ac.th/news/21898/",
@@ -4652,17 +4663,6 @@
       "category": "คณะศึกษาศาสตร์",
       "image": null,
       "topic": "research",
-      "imageSrc": null
-    },
-    {
-      "title": "คณะศิลปกรรมศาสตร์ มหาวิทยาลัยขอนแก่น เชิญชวนครูมัธยมศึกษาภาคอีสานเข้าร่วมอบรม “อีสานคราฟต์” ยกระดับงานศิลป์สู่ Soft Power ระดับสากล - Khon Kaen University",
-      "link": "https://news.google.com/rss/articles/CBMiR0FVX3lxTFBDQzlCYXNSRTNsd24yaUU3Y0IxWlVLVjRrY2RQaVpibmV6MFhGWWVJNXNWNmJwUWE0MUlIVjRUNVVmWnJpMHdN?oc=5",
-      "outlet": "มหาวิทยาลัยขอนแก่น (KKU)",
-      "publishedAt": "2026-06-18T10:51:11.000Z",
-      "sourceId": "fa",
-      "category": "คณะศิลปกรรมศาสตร์",
-      "image": null,
-      "topic": "activity",
       "imageSrc": null
     }
   ]
