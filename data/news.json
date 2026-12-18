@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-18T01:02:55.948Z",
+  "updatedAt": "2026-12-18T07:24:06.894Z",
   "sources": [
     {
       "id": "med",
@@ -266,6 +266,28 @@
   ],
   "items": [
     {
+      "title": "คณะศึกษาศาสตร์ มข. เปิดรับคำขอจัดสรรที่พักอาศัยสำหรับบุคลากรโควตาคณะศึกษาศาสตร์",
+      "link": "https://ednet.kku.ac.th/news/21898/",
+      "outlet": "เว็บไซต์คณะ",
+      "publishedAt": "2026-12-18T06:49:02.000Z",
+      "sourceId": "edu",
+      "category": "คณะศึกษาศาสตร์",
+      "image": null,
+      "topic": "study",
+      "imageSrc": null
+    },
+    {
+      "title": "ประกาศ รายชื่อผู้สอบผ่านข้อเขียนมีสิทธิ์เข้าสอบภาคความเหมาะสมกับตำแหน่ง (สัมภาษณ์) เพื่อคัดเลือกบุคคลเป็นพนักงานมหาวิทยาลัยโดยใช้เงินรายได้ ตำแหน่งนักทรัพยากรบุคคล",
+      "link": "https://dentistry.kku.ac.th/31141?utm_source=rss&utm_medium=rss&utm_campaign=%25e0%25b8%259b%25e0%25b8%25a3%25e0%25b8%25b0%25e0%25b8%2581%25e0%25b8%25b2%25e0%25b8%25a8%25e0%25b8%25a3%25e0%25b8%25b1%25e0%25b8%259a%25e0%25b8%25aa%25e0%25b8%25a1%25e0%25b8%25b1%25e0%25b8%2584%25e0%25b8%25a3%25e0%25b8%2599%25e0%25b8%25b1%25e0%25b8%2581%25e0%25b8%25a8%25e0%25b8%25b6%25e0%25b8%2581%25e0%25b8%25a9%25e0%25b8%25b2-5",
+      "outlet": "เว็บไซต์คณะ",
+      "publishedAt": "2026-12-18T06:01:48.000Z",
+      "sourceId": "dent",
+      "category": "คณะทันตแพทยศาสตร์",
+      "image": null,
+      "topic": "study",
+      "imageSrc": null
+    },
+    {
       "title": "BG-VAD Zero Waste กิจกรรมส่งมอบวัสดุเหลือใช้สู่ผลงานคราฟต์นวัตกรรมศิลปะร่วมสมัย",
       "link": "https://fa.kku.ac.th/bg-vad-zero-waste-%e0%b8%81%e0%b8%b4%e0%b8%88%e0%b8%81%e0%b8%a3%e0%b8%a3%e0%b8%a1%e0%b8%aa%e0%b9%88%e0%b8%87%e0%b8%a1%e0%b8%ad%e0%b8%9a%e0%b8%a7%e0%b8%b1%e0%b8%aa%e0%b8%94%e0%b8%b8%e0%b9%80%e0%b8%ab/",
       "outlet": "เว็บไซต์คณะ",
@@ -499,7 +521,7 @@
     {
       "title": "Night to Remember | 40YEARS VET KKU : Charity Concert คอนเสิร์ตการกุศล คณะสัตวแพทยศาสตร์ ม.ขอนแก่น",
       "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5Mc1BBYVpiVlh2dlFCVFBkVTd4VVhiVmltWVA3ZkxSOFZmNzVGZmlrc0d3XzV3dFdCSzN2N0k3bTcxRzZadDZydGpPajhXanBIR1E?oc=5",
-      "outlet": "CH3Plus.com",
+      "outlet": "ช่อง3",
       "publishedAt": "2026-12-05T16:41:49.000Z",
       "sourceId": "vet",
       "category": "คณะสัตวแพทยศาสตร์",
@@ -2884,17 +2906,6 @@
       "imageSrc": null
     },
     {
-      "title": "ประกาศรายชื่อผู้สอบผ่านข้อเขียนมีสิทธิ์เข้าสอบภาคความเหมาะสมกับตำแหน่ง (สัมภาษณ์) ตำแหน่งพนักงานธุรการ เลขประจำตำแหน่ง 50229",
-      "link": "https://dentistry.kku.ac.th/30339?utm_source=rss&utm_medium=rss&utm_campaign=%25e0%25b8%259b%25e0%25b8%25a3%25e0%25b8%25b0%25e0%25b8%2581%25e0%25b8%25b2%25e0%25b8%25a8%25e0%25b8%25a3%25e0%25b8%25b2%25e0%25b8%25a2%25e0%25b8%258a%25e0%25b8%25b7%25e0%25b9%2588%25e0%25b8%25ad%25e0%25b8%259c%25e0%25b8%25b9%25e0%25b9%2589%25e0%25b8%25aa%25e0%25b8%25ad%25e0%25b8%259a%25e0%25b8%259c%25e0%25b9%2588%25e0%25b8%25b2-3",
-      "outlet": "เว็บไซต์คณะ",
-      "publishedAt": "2026-09-16T06:16:38.000Z",
-      "sourceId": "dent",
-      "category": "คณะทันตแพทยศาสตร์",
-      "image": null,
-      "topic": "study",
-      "imageSrc": null
-    },
-    {
       "title": "รับสมัครนักศึกษารอบ Portfolio 70",
       "link": "https://fa.kku.ac.th/portfolio70/",
       "outlet": "เว็บไซต์คณะ",
@@ -4652,17 +4663,6 @@
       "category": "คณะศิลปกรรมศาสตร์",
       "image": null,
       "topic": "activity",
-      "imageSrc": null
-    },
-    {
-      "title": "ศิลปกรรมศาสตร์ มข. ผนึก สพม.ขอนแก่น อบรมครูหลักสูตร “ละครแก่นอีสานวัฒน์” ครั้งที่ 1",
-      "link": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE95WVl2aVVBYS00UnIycEtrbXZIckhHMHhoUURiNjBMSGJvRWM5X2xjN0dLNUFLU2ZBN1JTX3pVYnEyU2gzS0Zv?oc=5",
-      "outlet": "มหาวิทยาลัยขอนแก่น (KKU)",
-      "publishedAt": "2026-06-18T03:40:14.000Z",
-      "sourceId": "fa",
-      "category": "คณะศิลปกรรมศาสตร์",
-      "image": null,
-      "topic": "study",
       "imageSrc": null
     }
   ]
