@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-18T20:10:45.650Z",
+  "updatedAt": "2026-12-19T00:55:48.170Z",
   "sources": [
     {
       "id": "med",
@@ -453,17 +453,6 @@
       "imageSrc": "https://kkbs.kku.ac.th/wp-content/uploads/2026/12/s--4194329-0-1024x682.jpg"
     },
     {
-      "title": "นักวิจัย มข.ย้ำปริมาณสารหนูในปลาร้า 10 ยี่ห้อไม่เกินเกณฑ์มาตรฐาน",
-      "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE4yOUUyaGtoVzJ4VjMydEowMHZQSWk2S09iTWFpOFNVaUg0NVRoeEYxNVJFUGE2ZWh6bnJaR0g1WTlYSjZYenc1MUZuaDBaZXBSQ3ZvWWl6c2c?oc=5",
-      "outlet": "Thai PBS",
-      "publishedAt": "2026-12-11T00:01:26.000Z",
-      "sourceId": "med",
-      "category": "คณะแพทยศาสตร์",
-      "image": null,
-      "topic": "research",
-      "imageSrc": null
-    },
-    {
       "title": "เตือนสายแซ่บ! พบสารหนูในน้ำปลาร้า แม้ผ่านเกณฑ์ อย. แต่กินทุกวันเสี่ยงสะสม | มุมข่าว",
       "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5OS2xkWFFvbjl1UkhYRlRXaG9lcm9vNFhKRTVGTDVXbWpaUDVjRUR0ek01eDZtSlQwN1dOcjREbGdHeXlKcmNNb3hkbzE1d3RGYkxLUEtR?oc=5",
       "outlet": "LINE TODAY",
@@ -472,6 +461,17 @@
       "category": "คณะแพทยศาสตร์",
       "image": null,
       "topic": "study",
+      "imageSrc": null
+    },
+    {
+      "title": "นักวิจัย มข.ย้ำปริมาณสารหนูในปลาร้า 10 ยี่ห้อไม่เกินเกณฑ์มาตรฐาน",
+      "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE4yOUUyaGtoVzJ4VjMydEowMHZQSWk2S09iTWFpOFNVaUg0NVRoeEYxNVJFUGE2ZWh6bnJaR0g1WTlYSjZYenc1MUZuaDBaZXBSQ3ZvWWl6c2c?oc=5",
+      "outlet": "Thai PBS",
+      "publishedAt": "2026-12-10T08:00:00.000Z",
+      "sourceId": "med",
+      "category": "คณะแพทยศาสตร์",
+      "image": null,
+      "topic": "research",
       "imageSrc": null
     },
     {
@@ -695,6 +695,17 @@
       "imageSrc": null
     },
     {
+      "title": "บัณฑิตวิทยาลัย มหาวิทยาลัยขอนแก่น จัดงานวันคล้ายวันสถาปนาครบรอบ 48 ปี ชูแนวคิด “สร้างคุณค่า และพัฒนาสู่ความเป็นเลิศ” พร้อมจัดพิธีเชิดชูเกียรติผู้สร้างสรรค์ผลงานสู่ความเป็นเลิศ ประจำปี 2569 - Khon Kaen University",
+      "link": "https://news.google.com/rss/articles/CBMiR0FVX3lxTFBCb25BRHVGV0pxc24yNXNfVm9mcUp6aEluckxYZno1YjA2TTEzb2JOR19sd1p5OTY2dXh5VE9ETzhpQ19IWlJJ?oc=5",
+      "outlet": "มหาวิทยาลัยขอนแก่น (KKU)",
+      "publishedAt": "2026-11-30T08:00:00.000Z",
+      "sourceId": "gs",
+      "category": "บัณฑิตวิทยาลัย",
+      "image": null,
+      "topic": "study",
+      "imageSrc": null
+    },
+    {
       "title": "รพ.ศรีนครินทร์ มข. ร่วมภาคีเครือข่าย จัดหน่วยแพทย์พระราชทาน ออกตรวจรักษาประชาชนและนักเรียน อ.เซกา จ.บึงกาฬ",
       "link": "https://news.google.com/rss/articles/CBMiR0FVX3lxTFBZbmhwTV9KcG9SdkV0cUI0WnJOb0FfVFhFaEdCTWMtT3dLWFBDTFBLZ05NdFR4RTlVYWpWUzd3NzhfZzZHZTFN?oc=5",
       "outlet": "มหาวิทยาลัยขอนแก่น (KKU)",
@@ -813,17 +824,6 @@
       "category": "คณะแพทยศาสตร์",
       "image": null,
       "topic": "other",
-      "imageSrc": null
-    },
-    {
-      "title": "บัณฑิตวิทยาลัย มหาวิทยาลัยขอนแก่น จัดงานวันคล้ายวันสถาปนาครบรอบ 48 ปี ชูแนวคิด “สร้างคุณค่า และพัฒนาสู่ความเป็นเลิศ” พร้อมจัดพิธีเชิดชูเกียรติผู้สร้างสรรค์ผลงานสู่ความเป็นเลิศ ประจำปี 2569 - Khon Kaen University",
-      "link": "https://news.google.com/rss/articles/CBMiR0FVX3lxTFBCb25BRHVGV0pxc24yNXNfVm9mcUp6aEluckxYZno1YjA2TTEzb2JOR19sd1p5OTY2dXh5VE9ETzhpQ19IWlJJ?oc=5",
-      "outlet": "มหาวิทยาลัยขอนแก่น (KKU)",
-      "publishedAt": "2026-11-27T08:00:00.000Z",
-      "sourceId": "gs",
-      "category": "บัณฑิตวิทยาลัย",
-      "image": null,
-      "topic": "study",
       "imageSrc": null
     },
     {
@@ -2675,6 +2675,17 @@
       "imageSrc": null
     },
     {
+      "title": "คณะเกษตรศาสตร์ มข. ร่วมกับ สสก.4 ขอนแก่น จัด Open House เปิดบ้านวิชาการงานส่งเสริมการเกษตร ประจำปี 2569 ขับเคลื่อนความร่วมมือด้านการเรียนการสอน วิจัย และส่งเสริมการเกษตร - Khon Kaen University",
+      "link": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE9pOU9KbGpVU2xyYkUzdmRiMHc5bzFhMGRCQUIxM2tKSThRU2dJSE5CVzR3WUFOSTdiSVhuYnBWMG9KSUdrYnow?oc=5",
+      "outlet": "มหาวิทยาลัยขอนแก่น (KKU)",
+      "publishedAt": "2026-09-29T07:00:00.000Z",
+      "sourceId": "agri",
+      "category": "คณะเกษตรศาสตร์",
+      "image": null,
+      "topic": "research",
+      "imageSrc": null
+    },
+    {
       "title": "ศ.ดร.ทพ.จรินทร์ ปภังกรกิจ คว้ารางวัล “หม่อมงามจิตต์ บุรฉัตร บุคคลสำคัญของโลก” ด้านการส่งเสริมคุณธรรมและจริยธรรมนักศึกษา",
       "link": "https://dentistry.kku.ac.th/30481?utm_source=rss&utm_medium=rss&utm_campaign=%25e0%25b8%2599%25e0%25b8%2597%25e0%25b8%259e-%25e0%25b8%25ad%25e0%25b8%25b4%25e0%25b8%25aa%25e0%25b8%25a3%25e0%25b8%25b2%25e0%25b8%25a0%25e0%25b8%25a3%25e0%25b8%2593%25e0%25b9%258c-%25e0%25b8%25a8%25e0%25b8%25b8%25e0%25b8%25a0%25e0%25b8%25ad%25e0%25b8%25b1%25e0%25b8%2581%25e0%25b8%25a9%25e0%25b8%25a3-%25e0%25b8%2599-2",
       "outlet": "เว็บไซต์คณะ",
@@ -2727,17 +2738,6 @@
       "category": "คณะวิศวกรรมศาสตร์",
       "image": null,
       "topic": "activity",
-      "imageSrc": null
-    },
-    {
-      "title": "คณะเกษตรศาสตร์ มข. ร่วมกับ สสก.4 ขอนแก่น จัด Open House เปิดบ้านวิชาการงานส่งเสริมการเกษตร ประจำปี 2569 ขับเคลื่อนความร่วมมือด้านการเรียนการสอน วิจัย และส่งเสริมการเกษตร - Khon Kaen University",
-      "link": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE9pOU9KbGpVU2xyYkUzdmRiMHc5bzFhMGRCQUIxM2tKSThRU2dJSE5CVzR3WUFOSTdiSVhuYnBWMG9KSUdrYnow?oc=5",
-      "outlet": "มหาวิทยาลัยขอนแก่น (KKU)",
-      "publishedAt": "2026-09-28T07:00:00.000Z",
-      "sourceId": "agri",
-      "category": "คณะเกษตรศาสตร์",
-      "image": null,
-      "topic": "research",
       "imageSrc": null
     },
     {
@@ -4523,6 +4523,17 @@
       "imageSrc": null
     },
     {
+      "title": "คณะเทคโนโลยี มข. แสดงความยินดี อาจารย์และนักศึกษาสาขาวิชาเทคโนโลยีการอาหาร คว้าสิทธิ์ผลิตและจำหน่ายนวัตกรรม \"สูตรน้ำสลัดที่มีส่วนผสมของซินไบโอติก (SYNBIOTIC)\" - Khon Kaen University",
+      "link": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE1WbktKYWxJcWhKLXktd255MEgxZ0c1bTlaeFJwYUd5ZFNQSW5rODJWR05fTmtYMkZWdDNmTzFsUWRyaTZzcFdr?oc=5",
+      "outlet": "มหาวิทยาลัยขอนแก่น (KKU)",
+      "publishedAt": "2026-06-29T07:00:00.000Z",
+      "sourceId": "tech",
+      "category": "คณะเทคโนโลยี",
+      "image": null,
+      "topic": "research",
+      "imageSrc": null
+    },
+    {
       "title": "COPA KKU รับสมัครทุนผู้ช่วยสอน ประจำภาคการศึกษาต้น 2569",
       "link": "https://copa.kku.ac.th/3215/",
       "outlet": "เว็บไซต์คณะ",
@@ -4542,17 +4553,6 @@
       "category": "วิทยาลัยการคอมพิวเตอร์",
       "image": null,
       "topic": "activity",
-      "imageSrc": null
-    },
-    {
-      "title": "คณะเทคโนโลยี มข. แสดงความยินดี อาจารย์และนักศึกษาสาขาวิชาเทคโนโลยีการอาหาร คว้าสิทธิ์ผลิตและจำหน่ายนวัตกรรม \"สูตรน้ำสลัดที่มีส่วนผสมของซินไบโอติก (SYNBIOTIC)\" - Khon Kaen University",
-      "link": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE1WbktKYWxJcWhKLXktd255MEgxZ0c1bTlaeFJwYUd5ZFNQSW5rODJWR05fTmtYMkZWdDNmTzFsUWRyaTZzcFdr?oc=5",
-      "outlet": "มหาวิทยาลัยขอนแก่น (KKU)",
-      "publishedAt": "2026-06-29T02:25:58.000Z",
-      "sourceId": "tech",
-      "category": "คณะเทคโนโลยี",
-      "image": null,
-      "topic": "research",
       "imageSrc": null
     },
     {
