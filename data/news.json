@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-20T13:51:21.232Z",
+  "updatedAt": "2026-12-20T17:59:29.899Z",
   "sources": [
     {
       "id": "med",
@@ -464,17 +464,6 @@
       "imageSrc": null
     },
     {
-      "title": "ประกาศมหาวิทยาลัยขอนแก่น เรื่อง กำหนดระบบจราจรพิธีพระราชทานปริญญาบัตร ประจำปี พ.ศ. 2569",
-      "link": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE1TTGt4VVU3ekd3aHltRlVPZVlDRzBMbU9SZFhIVExwelFIUkdHbmdCR0ZxR2thbEZPOW5Fc3RSQzFsakpFVmFV?oc=5",
-      "outlet": "มหาวิทยาลัยขอนแก่น (KKU)",
-      "publishedAt": "2026-12-11T08:51:00.000Z",
-      "sourceId": "kku",
-      "category": "มข.",
-      "image": null,
-      "topic": "study",
-      "imageSrc": null
-    },
-    {
       "title": "โรงพยาบาลขอนแก่น ร่วมประชุมเตรียมความพร้อมรับเสด็จฯ ในโอกาสพระราชทานปริญญาบัตร มหาวิทยาลัยขอนแก่น ประจำปีการศึกษา 2568",
       "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5iUV9pU21vRjJENkNqWkVaRGxTQ1YtblY1bjNwUk5vZjZyX294MHgxVExIdW1TTnNZeGVYWU1BTUc2TlZXZHlEUXhIalBKTkZSTGdfTW1GWDJ0Zw?oc=5",
       "outlet": "สำนัก สารนิเทศ",
@@ -494,6 +483,17 @@
       "category": "คณะสถาปัตยกรรมศาสตร์",
       "image": null,
       "topic": "activity",
+      "imageSrc": null
+    },
+    {
+      "title": "ประกาศมหาวิทยาลัยขอนแก่น เรื่อง กำหนดระบบจราจรพิธีพระราชทานปริญญาบัตร ประจำปี พ.ศ. 2569",
+      "link": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE1TTGt4VVU3ekd3aHltRlVPZVlDRzBMbU9SZFhIVExwelFIUkdHbmdCR0ZxR2thbEZPOW5Fc3RSQzFsakpFVmFV?oc=5",
+      "outlet": "มหาวิทยาลัยขอนแก่น (KKU)",
+      "publishedAt": "2026-12-11T08:00:00.000Z",
+      "sourceId": "kku",
+      "category": "มข.",
+      "image": null,
+      "topic": "study",
       "imageSrc": null
     },
     {
@@ -3093,6 +3093,17 @@
       "imageSrc": null
     },
     {
+      "title": "มนุษยศาสตร์ฯ มข. จัดแข่งขันวิชาการและศิลปวัฒนธรรมภาษาตะวันออก ครั้งที่ 4 เปิดพื้นที่เยาวชนอีสานกว่า 1000 คน ส่งเสริมทักษะภาษาจีน-ญี่ปุ่น-เกาหลี - Khon Kaen University",
+      "link": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE5lVHhVdDFhaUR6aGdtUGtyOE1JTUJMZjZfV2dSNUFCU3RRREhuUFBnbEVBcWlWcFpLdU9rcjZhTFhkcjk5SUkw?oc=5",
+      "outlet": "มหาวิทยาลัยขอนแก่น (KKU)",
+      "publishedAt": "2026-09-12T07:00:00.000Z",
+      "sourceId": "hs",
+      "category": "คณะมนุษยศาสตร์และสังคมศาสตร์",
+      "image": null,
+      "topic": "activity",
+      "imageSrc": null
+    },
+    {
       "title": "จับตารับปริญญา มข.–ม.กาฬสินธุ์ ปลายปี 2569 ประกาศช่วงวันที่ทับซ้อน 22–23 ธ.ค.",
       "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFB6UHNvWnZ3S3hjc0oxMm02aHo2Mkt4UFpOVHpCbk5xSERYY1FYaGhGLW5ORGtUMjA5alI3dDdoNGNMaEpmTkNoMUszMTlvYmQyNkVNUA?oc=5",
       "outlet": "ขอนแก่นลิงก์ Khon Kaen Link",
@@ -3101,17 +3112,6 @@
       "category": "มข.",
       "image": null,
       "topic": "study",
-      "imageSrc": null
-    },
-    {
-      "title": "มนุษยศาสตร์ฯ มข. จัดแข่งขันวิชาการและศิลปวัฒนธรรมภาษาตะวันออก ครั้งที่ 4 เปิดพื้นที่เยาวชนอีสานกว่า 1000 คน ส่งเสริมทักษะภาษาจีน-ญี่ปุ่น-เกาหลี - Khon Kaen University",
-      "link": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE5lVHhVdDFhaUR6aGdtUGtyOE1JTUJMZjZfV2dSNUFCU3RRREhuUFBnbEVBcWlWcFpLdU9rcjZhTFhkcjk5SUkw?oc=5",
-      "outlet": "มหาวิทยาลัยขอนแก่น (KKU)",
-      "publishedAt": "2026-09-11T07:00:00.000Z",
-      "sourceId": "hs",
-      "category": "คณะมนุษยศาสตร์และสังคมศาสตร์",
-      "image": null,
-      "topic": "activity",
       "imageSrc": null
     },
     {
@@ -4526,7 +4526,7 @@
       "title": "สหภาพยุโรปจับมือ คณะมนุษยศาสตร์ฯ ม.ขอนแก่น เปิดเวที “คาราวานเสวนาเยาวชน 2569” ขับเคลื่อนความเท่าเทียมทางเพศและสิทธิ LGBTQIA+ สู่ระบบท้องถิ่น - Khon Kaen University",
       "link": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE1JUy1YMUs5RlN6QW9BNERGdGxwM3hnZ2tZWlVfU0V4cnNfNDRETm0xM0VoX1g5MFUzMDRHZm5WWWJiM2xPTnJv?oc=5",
       "outlet": "มหาวิทยาลัยขอนแก่น (KKU)",
-      "publishedAt": "2026-07-01T07:00:00.000Z",
+      "publishedAt": "2026-07-01T10:26:35.000Z",
       "sourceId": "hs",
       "category": "คณะมนุษยศาสตร์และสังคมศาสตร์",
       "image": null,
