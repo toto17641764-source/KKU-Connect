@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-20T17:59:29.899Z",
+  "updatedAt": "2026-12-20T21:05:19.304Z",
   "sources": [
     {
       "id": "med",
@@ -736,6 +736,17 @@
       "category": "วิทยาลัยบัณฑิตศึกษาการจัดการ",
       "image": null,
       "topic": "study",
+      "imageSrc": null
+    },
+    {
+      "title": "เกษตร มข. ขับเคลื่อนการประกวดไม้ดอกสู่มาตรฐานสากล พร้อมสนับสนุนนวัตกรรมการผลิตปทุมมาและกระเจียวนอกฤดู ร่วมสร้างสีสันบนเวที พืชสวนโลกอุดรธานี 2026 - Khon Kaen University",
+      "link": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE93eEtCVWZXY29vbU1qTjhrdkFMdzVjcjhLdzhOQWtmVDU3eVBTMjhkSUlNOWNsNTBVdWQtYUJxbm8yOEl3QTlB?oc=5",
+      "outlet": "มหาวิทยาลัยขอนแก่น (KKU)",
+      "publishedAt": "2026-12-01T02:16:42.000Z",
+      "sourceId": "agri",
+      "category": "คณะเกษตรศาสตร์",
+      "image": null,
+      "topic": "research",
       "imageSrc": null
     },
     {
@@ -4526,7 +4537,7 @@
       "title": "สหภาพยุโรปจับมือ คณะมนุษยศาสตร์ฯ ม.ขอนแก่น เปิดเวที “คาราวานเสวนาเยาวชน 2569” ขับเคลื่อนความเท่าเทียมทางเพศและสิทธิ LGBTQIA+ สู่ระบบท้องถิ่น - Khon Kaen University",
       "link": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE1JUy1YMUs5RlN6QW9BNERGdGxwM3hnZ2tZWlVfU0V4cnNfNDRETm0xM0VoX1g5MFUzMDRHZm5WWWJiM2xPTnJv?oc=5",
       "outlet": "มหาวิทยาลัยขอนแก่น (KKU)",
-      "publishedAt": "2026-07-01T10:26:35.000Z",
+      "publishedAt": "2026-07-01T07:00:00.000Z",
       "sourceId": "hs",
       "category": "คณะมนุษยศาสตร์และสังคมศาสตร์",
       "image": null,
@@ -4570,7 +4581,7 @@
       "title": "ต้อนรับเฟรชชี่ คณะสหวิทยาการ มข. “รับน้องรถไฟ ปี 69” นั่งชิลขอนแก่น-หนองคาย ผสานวิถีอีสานสุดอบอุ่น",
       "link": "https://news.google.com/rss/articles/CBMiR0FVX3lxTFBhejlPQVNPWG9tUFluRm9odV9VQVVhSFkza2hGRHRRU3VOT3k2Q25yNmlfQWc0dmJMbkdDR1Z6dEM2YTZuYjRB?oc=5",
       "outlet": "มหาวิทยาลัยขอนแก่น (KKU)",
-      "publishedAt": "2026-06-30T08:44:27.000Z",
+      "publishedAt": "2026-06-30T07:00:00.000Z",
       "sourceId": "is",
       "category": "คณะสหวิทยาการ (หนองคาย)",
       "image": null,
@@ -4653,17 +4664,6 @@
       "image": null,
       "topic": "activity",
       "imageSrc": null
-    },
-    {
-      "title": "นักศึกษาและอาจารย์สาขาวิชาการแสดง มหาวิทยาลัยขอนแก่น ร่วมแสดงการเต้นร่วมสมัยและเข้าร่วม CAMPING Bordeaux 2026 ณ สาธารณรัฐฝรั่งเศส",
-      "link": "https://fa.kku.ac.th/%e0%b8%99%e0%b8%b1%e0%b8%81%e0%b8%a8%e0%b8%b6%e0%b8%81%e0%b8%a9%e0%b8%b2%e0%b9%81%e0%b8%a5%e0%b8%b0%e0%b8%ad%e0%b8%b2%e0%b8%88%e0%b8%b2%e0%b8%a3%e0%b8%a2%e0%b9%8c%e0%b8%aa%e0%b8%b2%e0%b8%82%e0%b8%b2/",
-      "outlet": "เว็บไซต์คณะ",
-      "publishedAt": "2026-06-25T07:37:17.000Z",
-      "sourceId": "fa",
-      "category": "คณะศิลปกรรมศาสตร์",
-      "image": "assets/news/fe0e11740d0a1edd.jpg",
-      "topic": "other",
-      "imageSrc": "https://fa.kku.ac.th/wp-content/uploads/2026/06/S__22495266_0-1024x768.jpg"
     }
   ]
 }
