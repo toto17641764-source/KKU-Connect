@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-21T07:58:19.121Z",
+  "updatedAt": "2026-12-21T17:29:08.032Z",
   "sources": [
     {
       "id": "med",
@@ -265,6 +265,17 @@
     }
   ],
   "items": [
+    {
+      "title": "มหาวิทยาลัยขอนแก่น มีรถบัสไฟฟ้าขนส่งมวลชน ให้บริการรับส่งบัณฑิตและญาติบัณฑิต",
+      "link": "https://news.google.com/rss/articles/CBMi0AJBVV95cUxOdm43b3VBYXRnZzB5TkkwajNZWHdpOWgzbURjMVRXQlJtOFhBc25EQk1WN3BsQ3ZnRXZTTElNX1JXSmtVb0xMR0UwLVdNMXJsOGcwdXA0WEg5cVZ2bGFENWFHVmZZdFdVU1l3dTdndlZTVS1sNnRhM3h0V2xJOHlHbWp3VjBUdExPMnp3TjJTXzIxS2E1Qkp3N3ROYV9aQjNNVmxFYjlidGQzak1OTlhqcXVXRmc3SUpIcURCWVVOMnFwZEhKMzkxVS1WVXdLX1g3dlFrWHlHSEpidzV1Qjl0LVAtX0FJUUdkaTVBMkhOaDlVRkktRnRuMnM5bHJiYy1XUHRTSFlTOThFd3JwTTEzT0Q4ZTdVMExoMUcxYTF5enQtdVFzYlN0UERmcHI4M3ZWMS02aVFkUm41RWtLMTc3WkwwMnAzdkkwTkdYTWltb1c?oc=5",
+      "outlet": "มหาวิทยาลัยขอนแก่น (KKU)",
+      "publishedAt": "2026-12-21T14:52:58.000Z",
+      "sourceId": "kku",
+      "category": "มข.",
+      "image": null,
+      "topic": "other",
+      "imageSrc": null
+    },
     {
       "title": "กายภาพบำบัด มข. คว้า 2 รางวัลระดับประเทศ ชูศักยภาพนักศึกษาด้านนวัตกรรมสุขภาพ พร้อมรับธงเจ้าภาพกายภาพบำบัดสัมพันธ์ ครั้งที่ 30 - Khon Kaen University",
       "link": "https://news.google.com/rss/articles/CBMiR0FVX3lxTFBwdHEwYzBGdnk3clhaQzNrY3c1TFFycFlFSG5nX0dIM0h1OHZ4dVlIUnpGMGUtZ1FtV0kwRWItVHRuYzFKT2dJ?oc=5",
@@ -783,6 +794,17 @@
       "imageSrc": null
     },
     {
+      "title": "บัณฑิตวิทยาลัย มหาวิทยาลัยขอนแก่น จัดงานวันคล้ายวันสถาปนาครบรอบ 48 ปี ชูแนวคิด “สร้างคุณค่า และพัฒนาสู่ความเป็นเลิศ” พร้อมจัดพิธีเชิดชูเกียรติผู้สร้างสรรค์ผลงานสู่ความเป็นเลิศ ประจำปี 2569 - Khon Kaen University",
+      "link": "https://news.google.com/rss/articles/CBMiR0FVX3lxTFBCb25BRHVGV0pxc24yNXNfVm9mcUp6aEluckxYZno1YjA2TTEzb2JOR19sd1p5OTY2dXh5VE9ETzhpQ19IWlJJ?oc=5",
+      "outlet": "มหาวิทยาลัยขอนแก่น (KKU)",
+      "publishedAt": "2026-11-30T08:00:00.000Z",
+      "sourceId": "gs",
+      "category": "บัณฑิตวิทยาลัย",
+      "image": null,
+      "topic": "study",
+      "imageSrc": null
+    },
+    {
       "title": "คณะพยาบาลศาสตร์ มข. รับอาจารย์ เลข 31706 วุฒิ ป.เอก เงินเดือน 37,90…",
       "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1NXzljNGtqcGRmcVl0Mk9URWVtUFF6ZGFBbWdJNjh2V29EVF8zWVlrbHk2RnFpQ01SMkZ2OWFseDRwdzJqMUdhVkdfeXJRTm9vNDlLbi02U2c1QklvRFhoUGM4Yw?oc=5",
       "outlet": "ขอนแก่นลิงก์ Khon Kaen Link",
@@ -800,17 +822,6 @@
       "publishedAt": "2026-11-30T08:00:00.000Z",
       "sourceId": "nurse",
       "category": "คณะพยาบาลศาสตร์",
-      "image": null,
-      "topic": "study",
-      "imageSrc": null
-    },
-    {
-      "title": "บัณฑิตวิทยาลัย มหาวิทยาลัยขอนแก่น จัดงานวันคล้ายวันสถาปนาครบรอบ 48 ปี ชูแนวคิด “สร้างคุณค่า และพัฒนาสู่ความเป็นเลิศ” พร้อมจัดพิธีเชิดชูเกียรติผู้สร้างสรรค์ผลงานสู่ความเป็นเลิศ ประจำปี 2569 - Khon Kaen University",
-      "link": "https://news.google.com/rss/articles/CBMiR0FVX3lxTFBCb25BRHVGV0pxc24yNXNfVm9mcUp6aEluckxYZno1YjA2TTEzb2JOR19sd1p5OTY2dXh5VE9ETzhpQ19IWlJJ?oc=5",
-      "outlet": "มหาวิทยาลัยขอนแก่น (KKU)",
-      "publishedAt": "2026-11-30T08:00:00.000Z",
-      "sourceId": "gs",
-      "category": "บัณฑิตวิทยาลัย",
       "image": null,
       "topic": "study",
       "imageSrc": null
@@ -929,7 +940,7 @@
       "title": "🎓 มหาวิทยาลัยขอนแก่น ประกาศกำหนดวันและลำดับการเข้ารับพระราชทานปริญญาบัตร ประจำปี พ.ศ. 2569",
       "link": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE9maGJQczF0dkhydlg2VGwtamQ5Tzh5WGFiYVRPWGh2NDY3WjBIdlpsWDg4d3dQbkNtbGszTXEwUHd2MEUzbkFR?oc=5",
       "outlet": "มหาวิทยาลัยขอนแก่น (KKU)",
-      "publishedAt": "2026-11-27T05:04:48.000Z",
+      "publishedAt": "2026-11-27T08:00:00.000Z",
       "sourceId": "kku",
       "category": "มข.",
       "image": null,
@@ -2873,17 +2884,6 @@
       "imageSrc": "https://copa.kku.ac.th/wp-content/uploads/2026/09/ขยายรับสมัครอาจารย์-1-819x1024.webp"
     },
     {
-      "title": "คณะเศรษฐศาสตร์ มข. เปิดรับสมัครนักศึกษาระดับปริญญาตรี รอบที่ 1 Portfolio ประจำปีการศึกษา 2570",
-      "link": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE1VSWc4bm5naENmRF9WVTVKbERONmt0OVlrQTlCSjJwcGdQdVJINzVZaUJ1THZlVmJHenBFMzNHbmREVnFmc1NZ?oc=5",
-      "outlet": "มหาวิทยาลัยขอนแก่น (KKU)",
-      "publishedAt": "2026-09-24T21:03:36.000Z",
-      "sourceId": "econ",
-      "category": "คณะเศรษฐศาสตร์",
-      "image": null,
-      "topic": "study",
-      "imageSrc": null
-    },
-    {
       "title": "รับสมัครคัดเลือกผู้ประกอบการประเภทร้านค้า ครั้งที่ 2/2569 ภายใน Science Square คณะวิทยาศาสตร์ มหาวิทยาลัยขอนแก่น",
       "link": "https://kku.world/7phv23#new_tab",
       "outlet": "เว็บไซต์คณะ",
@@ -2903,6 +2903,17 @@
       "category": "คณะทันตแพทยศาสตร์",
       "image": null,
       "topic": "other",
+      "imageSrc": null
+    },
+    {
+      "title": "คณะเศรษฐศาสตร์ มข. เปิดรับสมัครนักศึกษาระดับปริญญาตรี รอบที่ 1 Portfolio ประจำปีการศึกษา 2570",
+      "link": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE1VSWc4bm5naENmRF9WVTVKbERONmt0OVlrQTlCSjJwcGdQdVJINzVZaUJ1THZlVmJHenBFMzNHbmREVnFmc1NZ?oc=5",
+      "outlet": "มหาวิทยาลัยขอนแก่น (KKU)",
+      "publishedAt": "2026-09-23T07:00:00.000Z",
+      "sourceId": "econ",
+      "category": "คณะเศรษฐศาสตร์",
+      "image": null,
+      "topic": "study",
       "imageSrc": null
     },
     {
@@ -3599,6 +3610,17 @@
       "imageSrc": null
     },
     {
+      "title": "มหาวิทยาลัยขอนแก่นร่วมพิธีถวายราชสักการะ ‘พระบิดาแห่งวิทยาศาสตร์ไทย’ เนื่องในสัปดาห์วิทยาศาสตร์แห่งชาติ ประจำปี 2569 - Khon Kaen University",
+      "link": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE5PT2pwRU9iaXlydGZNT3ltbXN0WXQ4VnowVmRMSWw2NVdhVzVOVXFXdEUtTWRKdnQtOXFsbmUwRVpiVzZ5a3I4?oc=5",
+      "outlet": "มหาวิทยาลัยขอนแก่น (KKU)",
+      "publishedAt": "2026-08-18T07:00:00.000Z",
+      "sourceId": "sci",
+      "category": "คณะวิทยาศาสตร์",
+      "image": null,
+      "topic": "activity",
+      "imageSrc": null
+    },
+    {
       "title": "วิทยาลัยการคอมพิวเตอร์ มข. จัดงาน \"Computing Fair & CPKKU Open House ครั้งที่ 4\" เปิดเวทีเยาวชนประลองทักษะดิจิทัล พร้อมให้ความรู้หลักสูตรแห่งอนาคต - Khon Kaen University",
       "link": "https://news.google.com/rss/articles/CBMiR0FVX3lxTFBpVlYwclJabHJzZnFOSTJFNFVuMUZWTm9qek5YbDVPb2xpU3lxeElJaU1FaFdub0JxV1JEYnF3WFhaSTBwRDRJ?oc=5",
       "outlet": "มหาวิทยาลัยขอนแก่น (KKU)",
@@ -3618,17 +3640,6 @@
       "category": "คณะวิทยาศาสตร์",
       "image": null,
       "topic": "research",
-      "imageSrc": null
-    },
-    {
-      "title": "มหาวิทยาลัยขอนแก่นร่วมพิธีถวายราชสักการะ ‘พระบิดาแห่งวิทยาศาสตร์ไทย’ เนื่องในสัปดาห์วิทยาศาสตร์แห่งชาติ ประจำปี 2569 - Khon Kaen University",
-      "link": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE5PT2pwRU9iaXlydGZNT3ltbXN0WXQ4VnowVmRMSWw2NVdhVzVOVXFXdEUtTWRKdnQtOXFsbmUwRVpiVzZ5a3I4?oc=5",
-      "outlet": "มหาวิทยาลัยขอนแก่น (KKU)",
-      "publishedAt": "2026-08-18T07:00:00.000Z",
-      "sourceId": "sci",
-      "category": "คณะวิทยาศาสตร์",
-      "image": null,
-      "topic": "activity",
       "imageSrc": null
     },
     {
@@ -4251,7 +4262,7 @@
       "title": "บัณฑิตวิทยาลัย มข. จัดสัมมนาเชิงปฏิบัติการขับเคลื่อนงานวิจัยสาขาวิชาร่วม ประจำปี 2569",
       "link": "https://news.google.com/rss/articles/CBMiR0FVX3lxTFB0VHZLZkZIX000X2h1OHlnNFlURGtNYVdGVzhaR0NsZjRyNVl0eUNJZjU4TFdUampFWm9mc3MwbDZacVBYSzNV?oc=5",
       "outlet": "มหาวิทยาลัยขอนแก่น (KKU)",
-      "publishedAt": "2026-07-21T08:00:21.000Z",
+      "publishedAt": "2026-07-21T07:00:00.000Z",
       "sourceId": "gs",
       "category": "บัณฑิตวิทยาลัย",
       "image": null,
@@ -4650,17 +4661,6 @@
       "publishedAt": "2026-06-29T02:30:09.000Z",
       "sourceId": "cp",
       "category": "วิทยาลัยการคอมพิวเตอร์",
-      "image": null,
-      "topic": "activity",
-      "imageSrc": null
-    },
-    {
-      "title": "นักศึกษาคณะเศรษฐศาสตร์ มข. ร่วมแข่งขัน Research to Market ครั้งที่ 14 ระดับภูมิภาค ณ จังหวัดอุบลราชธานี",
-      "link": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE1uQzVJMDE1ZzVwUXNPOVNjQ2I3R040RHp2MEV6MzlNLWx2cVpYWjBwSlJwckRwZ0ZRUERpT05vLWtCaDJQMFFv?oc=5",
-      "outlet": "มหาวิทยาลัยขอนแก่น (KKU)",
-      "publishedAt": "2026-06-27T07:09:23.000Z",
-      "sourceId": "econ",
-      "category": "คณะเศรษฐศาสตร์",
       "image": null,
       "topic": "activity",
       "imageSrc": null
