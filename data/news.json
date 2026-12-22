@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-22T13:01:19.319Z",
+  "updatedAt": "2026-12-22T20:03:22.100Z",
   "sources": [
     {
       "id": "med",
@@ -272,6 +272,17 @@
       "publishedAt": "2026-12-22T10:20:02.000Z",
       "sourceId": "dent",
       "category": "คณะทันตแพทยศาสตร์",
+      "image": null,
+      "topic": "other",
+      "imageSrc": null
+    },
+    {
+      "title": "วิทยาลัยนานาชาติ และ KKU Academy ชูเทคโนโลยีการศึกษาสร้างรายได้ เชื่อมเครือข่ายกระทรวงยุติธรรมและ depa เปิดโอกาสอาชีพวิถีใหม่ - Khon Kaen University",
+      "link": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE1vVGFSbkhIblI3dE5yLWNuUEF5UVRYS2hDVW9Oc05zMS1JanRUcF9iMkNzYlQ4anpaU1ZORjQyeks4OGU2QjNr?oc=5",
+      "outlet": "มหาวิทยาลัยขอนแก่น (KKU)",
+      "publishedAt": "2026-12-22T07:29:00.000Z",
+      "sourceId": "ic",
+      "category": "วิทยาลัยนานาชาติ",
       "image": null,
       "topic": "other",
       "imageSrc": null
@@ -926,6 +937,17 @@
       "imageSrc": null
     },
     {
+      "title": "ขอเชิญผู้มีจิตศรัทธาร่วมเป็นเจ้าภาพ ผ้าป่าสามัคคีคณะแพทยศาสตร์ มหาวิทยาลัยขอนแก่น ประจำปี 2569",
+      "link": "https://news.google.com/rss/articles/CBMizwJBVV95cUxOdEdWVVNzaXJOdWMtV2wzcExfVUlHVVFvQ2oyVlZwSE9YUm5RNzlWb25UOHQ2OVNRV2p1RldKOHFSX1B3ZnhPQlF1WnFab2xOMFh0djRuam9GbDBIWXNmOTJLNWl0NUZ5TzM0MUcyRENPa0E5LXhoVl90RWJBdlMxSHVxWEJoZ3luUk91bmx1Mk1wY0haeS1aa0pNeTdocTBoYkxhaFUtbDI5bGR1MjZ6cllYczhKWklPNVlkQ2FFM0RROVh4Q1cwcm9feTM5eEJqaXdPc2h1UW0zWlVSZnloM2hJM3R1SFZaSFVMUThZY29JM21BLW9yRjFaVnB1SXVZMEFrWWpNeWNWUjd2a1dMekxTb2R3VF9QSzRDWHpXWEh0cUZkaHlFYlp4YVlab1p2N2o2Rjg4aEtSRzVwQl91SnRkdnJ2NWEtbWctM1N1WQ?oc=5",
+      "outlet": "มหาวิทยาลัยขอนแก่น (KKU)",
+      "publishedAt": "2026-11-27T08:00:00.000Z",
+      "sourceId": "med",
+      "category": "คณะแพทยศาสตร์",
+      "image": null,
+      "topic": "other",
+      "imageSrc": null
+    },
+    {
       "title": "มข. ร่วมทำบุญตักบาตร เนื่องในโอกาสครบรอบ 48 ปี บัณฑิตวิทยาลัย สืบสานประเพณีอันดีงาม เสริมสิริมงคล",
       "link": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE54aTJMWTV3RFpka0t1Yk5fZmtLZU41VTE1VFJhYkZyczZhdG1lNjFKNTR6ZW1KbG4xbl9nanB3WE83WEZNZ2tZ?oc=5",
       "outlet": "มหาวิทยาลัยขอนแก่น (KKU)",
@@ -945,17 +967,6 @@
       "category": "มข.",
       "image": null,
       "topic": "study",
-      "imageSrc": null
-    },
-    {
-      "title": "ขอเชิญผู้มีจิตศรัทธาร่วมเป็นเจ้าภาพ ผ้าป่าสามัคคีคณะแพทยศาสตร์ มหาวิทยาลัยขอนแก่น ประจำปี 2569",
-      "link": "https://news.google.com/rss/articles/CBMizwJBVV95cUxOdEdWVVNzaXJOdWMtV2wzcExfVUlHVVFvQ2oyVlZwSE9YUm5RNzlWb25UOHQ2OVNRV2p1RldKOHFSX1B3ZnhPQlF1WnFab2xOMFh0djRuam9GbDBIWXNmOTJLNWl0NUZ5TzM0MUcyRENPa0E5LXhoVl90RWJBdlMxSHVxWEJoZ3luUk91bmx1Mk1wY0haeS1aa0pNeTdocTBoYkxhaFUtbDI5bGR1MjZ6cllYczhKWklPNVlkQ2FFM0RROVh4Q1cwcm9feTM5eEJqaXdPc2h1UW0zWlVSZnloM2hJM3R1SFZaSFVMUThZY29JM21BLW9yRjFaVnB1SXVZMEFrWWpNeWNWUjd2a1dMekxTb2R3VF9QSzRDWHpXWEh0cUZkaHlFYlp4YVlab1p2N2o2Rjg4aEtSRzVwQl91SnRkdnJ2NWEtbWctM1N1WQ?oc=5",
-      "outlet": "มหาวิทยาลัยขอนแก่น (KKU)",
-      "publishedAt": "2026-11-27T08:00:00.000Z",
-      "sourceId": "med",
-      "category": "คณะแพทยศาสตร์",
-      "image": null,
-      "topic": "other",
       "imageSrc": null
     },
     {
@@ -1168,17 +1179,6 @@
       "imageSrc": null
     },
     {
-      "title": "อาจารย์ทันตแพทย์ มข เจ๋ง พานักเรียน ม. ปลายโครงการพิเศษคว้ารางวัลเหรียญทอง ในการประชุมนานาชาติทางด้านวิทยาศาสตร์และเทคโนโลยี - Khon Kaen University",
-      "link": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE1QMDktVDhZd29rdms1UGhYSE5paHVqdnhVdEY0WHREbXptNEpuN3ZOUVg5ZnoxM0RQUDUxaEIwdXNBU3dVd1Bz?oc=5",
-      "outlet": "มหาวิทยาลัยขอนแก่น (KKU)",
-      "publishedAt": "2026-11-20T09:29:08.000Z",
-      "sourceId": "dent",
-      "category": "คณะทันตแพทยศาสตร์",
-      "image": null,
-      "topic": "activity",
-      "imageSrc": null
-    },
-    {
       "title": "International Collaborative Symposium on Development of Human Resources in Practical Oral Health and Treatment 2027",
       "link": "https://dentistry.kku.ac.th/30912?utm_source=rss&utm_medium=rss&utm_campaign=international-collaborative-symposium-on-development-of-human-resources-in-practical-oral-health-and-treatment-2027",
       "outlet": "เว็บไซต์คณะ",
@@ -1225,6 +1225,17 @@
     {
       "title": "คณะทันตแพทยศาสตร์ มข. ให้การต้อนรับคณะครูและนักเรียนโรงเรียนเบ็ญจะมะมหาราช จังหวัดอุบลราชธานี เยี่ยมชมและเรียนรู้ด้านทันตแพทยศาสตร์ - Khon Kaen University",
       "link": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE9SdklZX2M5NmFPUERpaUxlWGVOWTktMThQWHBHRWd6djJ3ZHRGMjNaMnJSeHlIRGFjaFN6UzhUcHdNTzRDOUsw?oc=5",
+      "outlet": "มหาวิทยาลัยขอนแก่น (KKU)",
+      "publishedAt": "2026-11-20T08:00:00.000Z",
+      "sourceId": "dent",
+      "category": "คณะทันตแพทยศาสตร์",
+      "image": null,
+      "topic": "activity",
+      "imageSrc": null
+    },
+    {
+      "title": "อาจารย์ทันตแพทย์ มข เจ๋ง พานักเรียน ม. ปลายโครงการพิเศษคว้ารางวัลเหรียญทอง ในการประชุมนานาชาติทางด้านวิทยาศาสตร์และเทคโนโลยี - Khon Kaen University",
+      "link": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE1QMDktVDhZd29rdms1UGhYSE5paHVqdnhVdEY0WHREbXptNEpuN3ZOUVg5ZnoxM0RQUDUxaEIwdXNBU3dVd1Bz?oc=5",
       "outlet": "มหาวิทยาลัยขอนแก่น (KKU)",
       "publishedAt": "2026-11-20T08:00:00.000Z",
       "sourceId": "dent",
@@ -1414,8 +1425,8 @@
       "link": "https://news.google.com/rss/articles/CBMihwdBVV95cUxOaHJLZ2taTmZXampKc25ObGZfNF9GRVlxeXBGdEFVd2RWaGViRjdmN2ttNWd5RFJwWklGNHN6UFJnNTU2UTRYbTVvOElxRTJURklEYlJLcGY0Yl80dkoxTTRjUUNYZ29nVF91aDcwazlYUWYyQmdwYXNWUVlOcjZXSS1ReGRSNGxkZE1USFpERm90dHg1Z0Y5Zm5UMjUzekpfRF9QNHpoVndPS25TOFBrU0NKa2JRdlJGR0MwSXZrNzZrRFJuem1SUVY1amV1ME1FOFpSQVZCUTJjUjFJQkJ0TEpLc1g1bGY2TC1TTHdMOWcwY0RZczBuaFQ3SUkyRWxaVWdvVHE3WDFEV0dtSzhHN3lTWWpCeWVZQmlqR1VMWGFIeFdGZkF5Mk8zS3JiMXV1emtFSU9walczUklSbjQ3bEF0T0NUUTNRTFlwemU1Z1BsTmhLM29ZczVERDF2Ti12RzNYTGZDQ2toMXNzazNtY0k0cW9ZaThiZ2s4N3A0T2V1Unp3UERtTkxHYkwtcC1UMmNUanMwd1M0U0ZwVnJHUlRISWZWbDhlQkFkUlIzb200SDNaYXJQc0hxT0RsRUpyM3FwZGtNTmZwUVMwUDl3VXNreGdrenR6S0hYbWl6TER1cm1DYWNYVUpXNkw4d3AxZzRfQzhRdVJpTE5sa3ozY1B5bE5CUVdPejdybENqVlNjVnRNTlRtZlhZMVhIemlNVTZzQXQwdEcxRS1PcUtfakNFdzVXdE81bXk4TGVSSDB0MzR0Y05BUkpBWk04VEJMNnYwMkFuc0xmRHBEMThFTHZ0XzRpaUp2X0c4MnFSdXViWm5CZmkwSzBkNWtVRXR1aHlCdThOX1cwU3VRa3Q4LXAxZjM5NnpwUFVXSTIydEZPcjIyanJNRFhjSzBIN1lUM2FsUG15OWUwbUx1a0hWYkFjUjBTTkE5MjEtUnhZQ1BwSjNOR3NtWU5uTFdManpYQjRUdDdQRnlNa193eEhPdlFyT0NUd0cyX2FZUlRFX1B4TGNrNUNwRnVRaGxLdklpcy00VWJYems1RTNrQkFkREFTNjY4YWxTVTd3U1NtdmxEbW90YjBRMGJrb2JUbGh3djBtRVZwYXBtS3JuelhWc1ZRYjFERFFacnk1X25BeXNjSFQ1WWlRbnQ1QnpiTU90d0R1ZXlLb0pqTEw2T0lkUUlPTEVFdm8?oc=5",
       "outlet": "Facebook",
       "publishedAt": "2026-11-16T08:00:00.000Z",
-      "sourceId": "nurse",
-      "category": "คณะพยาบาลศาสตร์",
+      "sourceId": "med",
+      "category": "คณะแพทยศาสตร์",
       "image": null,
       "topic": "other",
       "imageSrc": null
@@ -1854,8 +1865,8 @@
       "link": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE4tM3NnUEQ1OXZRSDVUZ21uTVZBU0g3djI5elNKcHZwRUgzUmdwQzdNRnNQT0hOcTV6SG03VEZwd19VR196UFZ3?oc=5",
       "outlet": "มหาวิทยาลัยขอนแก่น (KKU)",
       "publishedAt": "2026-11-10T08:00:00.000Z",
-      "sourceId": "kku",
-      "category": "มข.",
+      "sourceId": "cp",
+      "category": "วิทยาลัยการคอมพิวเตอร์",
       "image": null,
       "topic": "announce",
       "imageSrc": null
@@ -2411,17 +2422,6 @@
       "imageSrc": null
     },
     {
-      "title": "มข. ขอเชิญร่วมเป็นเจ้าภาพทอดถวายกฐินมหาวิทยาลัยขอนแก่น ประจำปี ๒๕๖๙ เพื่อทำนุบำรุงพระพุทธศาสนาและสืบสานประเพณี - Khon Kaen University",
-      "link": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE00aGd4U1VQOTAyeEw3S3hJb25VaHN1QWNwODVaNmVjUU9qSko2U3F3N2hBN3lJRENWbkVlRnRaVTdsM0JpTy00?oc=5",
-      "outlet": "มหาวิทยาลัยขอนแก่น (KKU)",
-      "publishedAt": "2026-10-15T09:27:04.000Z",
-      "sourceId": "kku",
-      "category": "มข.",
-      "image": null,
-      "topic": "activity",
-      "imageSrc": null
-    },
-    {
       "title": "คณะเภสัชศาสตร์ มข. เปิดสวนสมุนไพรเป็น \"ห้องเรียนมีชีวิต\" ต้อนรับนักศึกษาสาธารณสุขชุมชน วิทยาลัยการสาธารณสุขสิรินธร ขอนแก่น เรียนรู้สมุนไพรจากของจริง เชื่อมความรู้สู่การดูแลสุขภาพชุมชน - Khon Kaen University",
       "link": "https://news.google.com/rss/articles/CBMiR0FVX3lxTFBqRXRNNmZqVDFyN25oZXMydFhqRWlNNUNqT3ZabGZkTFlUeXdjZ1lpM2RDQVZCZVJWdGp4RHB2bUxtYzJxOGNv?oc=5",
       "outlet": "มหาวิทยาลัยขอนแก่น (KKU)",
@@ -2472,6 +2472,17 @@
       "publishedAt": "2026-10-14T07:00:00.000Z",
       "sourceId": "econ",
       "category": "คณะเศรษฐศาสตร์",
+      "image": null,
+      "topic": "activity",
+      "imageSrc": null
+    },
+    {
+      "title": "มข. ขอเชิญร่วมเป็นเจ้าภาพทอดถวายกฐินมหาวิทยาลัยขอนแก่น ประจำปี ๒๕๖๙ เพื่อทำนุบำรุงพระพุทธศาสนาและสืบสานประเพณี - Khon Kaen University",
+      "link": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE00aGd4U1VQOTAyeEw3S3hJb25VaHN1QWNwODVaNmVjUU9qSko2U3F3N2hBN3lJRENWbkVlRnRaVTdsM0JpTy00?oc=5",
+      "outlet": "มหาวิทยาลัยขอนแก่น (KKU)",
+      "publishedAt": "2026-10-14T07:00:00.000Z",
+      "sourceId": "kku",
+      "category": "มข.",
       "image": null,
       "topic": "activity",
       "imageSrc": null
@@ -2865,7 +2876,7 @@
       "title": "คณะวิศวกรรมศาสตร์ มหาวิทยาลัยขอนแก่น ร่วมกับ กลุ่มมิตรผล จัดกิจกรรมศึกษาดูงาน เสริมประสบการณ์จริงด้านวิศวกรรมอุตสาหการ - Khon Kaen University",
       "link": "https://news.google.com/rss/articles/CBMiR0FVX3lxTFA5ZXdWU19OY3ltRVhIT3lkbFFzbDRTNVFsZDlfc01haFNORWU2MWZRV2RnbV9Ecloyb01iNWpRWmFZYW0zUG8w?oc=5",
       "outlet": "มหาวิทยาลัยขอนแก่น (KKU)",
-      "publishedAt": "2026-09-28T07:45:25.000Z",
+      "publishedAt": "2026-09-28T07:00:00.000Z",
       "sourceId": "eng",
       "category": "คณะวิศวกรรมศาสตร์",
       "image": null,
@@ -2917,17 +2928,6 @@
       "imageSrc": null
     },
     {
-      "title": "คณะเศรษฐศาสตร์ มข. เปิดรับสมัครนักศึกษาระดับปริญญาตรี รอบที่ 1 Portfolio ประจำปีการศึกษา 2570",
-      "link": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE1VSWc4bm5naENmRF9WVTVKbERONmt0OVlrQTlCSjJwcGdQdVJINzVZaUJ1THZlVmJHenBFMzNHbmREVnFmc1NZ?oc=5",
-      "outlet": "มหาวิทยาลัยขอนแก่น (KKU)",
-      "publishedAt": "2026-09-23T07:00:00.000Z",
-      "sourceId": "econ",
-      "category": "คณะเศรษฐศาสตร์",
-      "image": null,
-      "topic": "study",
-      "imageSrc": null
-    },
-    {
       "title": "อาจารย์คณะทันตแพทยศาสตร์ มข. ร่วมบรรยายในการประชุม International Cleft Mastery Summit, Ha Noi 2026",
       "link": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE8zeGdEcF9JSU5Pd1o0QUl5cUhUS0s5VWplUWlVNkxSdDdVbGRrLUM2X2pWS2JRTWZwZUJpcHdtMXlHYTNNSUxV?oc=5",
       "outlet": "มหาวิทยาลัยขอนแก่น (KKU)",
@@ -2936,6 +2936,17 @@
       "category": "คณะทันตแพทยศาสตร์",
       "image": null,
       "topic": "other",
+      "imageSrc": null
+    },
+    {
+      "title": "คณะเศรษฐศาสตร์ มข. เปิดรับสมัครนักศึกษาระดับปริญญาตรี รอบที่ 1 Portfolio ประจำปีการศึกษา 2570",
+      "link": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE1VSWc4bm5naENmRF9WVTVKbERONmt0OVlrQTlCSjJwcGdQdVJINzVZaUJ1THZlVmJHenBFMzNHbmREVnFmc1NZ?oc=5",
+      "outlet": "มหาวิทยาลัยขอนแก่น (KKU)",
+      "publishedAt": "2026-09-23T07:00:00.000Z",
+      "sourceId": "econ",
+      "category": "คณะเศรษฐศาสตร์",
+      "image": null,
+      "topic": "study",
       "imageSrc": null
     },
     {
@@ -3041,7 +3052,7 @@
       "title": "คณะเภสัชศาสตร์ มข. จัดการแข่งขันตอบปัญหาวิชาการทางเภสัชศาสตร์ PharmQuiz KKU 2026 เปิดเวทีน้อง ๆ มัธยมปลายประลองความรู้และสร้างแรงบันดาลใจสู่รั้วเภสัชศาสตร์ - Khon Kaen University",
       "link": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE9Mb3FHUXlxc0E5THNWeExQd1h4bm4wVV8tZXBQMWhfd09TLVVBNWZvaU5aYXpNamw1ZnpadGVSZDBlbjYwS3Rj?oc=5",
       "outlet": "มหาวิทยาลัยขอนแก่น (KKU)",
-      "publishedAt": "2026-09-16T09:50:14.000Z",
+      "publishedAt": "2026-09-16T07:00:00.000Z",
       "sourceId": "pharm",
       "category": "คณะเภสัชศาสตร์",
       "image": null,
@@ -3272,7 +3283,7 @@
       "title": "คณะเกษตรศาสตร์ มข. ให้การต้อนรับคณาจารย์และนักศึกษาจาก University of the Ryukyus ประเทศญี่ปุ่น",
       "link": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE1ycVZ0VzBqR1BOWUUtYXJDSGtlTHExRGgzOFVBZmhiLXJPSEIzNjNqc0ZWVHNZTzNsbjR0cmlPbXFEeV9oWDdB?oc=5",
       "outlet": "มหาวิทยาลัยขอนแก่น (KKU)",
-      "publishedAt": "2026-09-08T02:59:37.000Z",
+      "publishedAt": "2026-09-08T07:00:00.000Z",
       "sourceId": "agri",
       "category": "คณะเกษตรศาสตร์",
       "image": null,
@@ -3800,7 +3811,7 @@
       "title": "คณะทันตแพทยศาสตร์ มข. ต้อนรับนักเรียนและครูจากโรงเรียนลำปลายมาศ เยี่ยมชมคณะ เปิดโลกการศึกษาสู่เส้นทางวิชาชีพทันตแพทย์ - Khon Kaen University",
       "link": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE43X0I0akZoT3VnaFdNVC00NUpuYmV2dEdJQ3hpWTdJemtzcEpLaC05aVlYUEJ1VGhqTk1HTThTUGQ3VENiWGJJ?oc=5",
       "outlet": "มหาวิทยาลัยขอนแก่น (KKU)",
-      "publishedAt": "2026-08-11T07:56:18.000Z",
+      "publishedAt": "2026-08-11T07:00:00.000Z",
       "sourceId": "dent",
       "category": "คณะทันตแพทยศาสตร์",
       "image": null,
@@ -4652,17 +4663,6 @@
       "category": "คณะเกษตรศาสตร์",
       "image": null,
       "topic": "study",
-      "imageSrc": null
-    },
-    {
-      "title": "คณะเทคโนโลยี มข. แสดงความยินดี อาจารย์และนักศึกษาสาขาวิชาเทคโนโลยีการอาหาร คว้าสิทธิ์ผลิตและจำหน่ายนวัตกรรม \"สูตรน้ำสลัดที่มีส่วนผสมของซินไบโอติก (SYNBIOTIC)\" - Khon Kaen University",
-      "link": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE1WbktKYWxJcWhKLXktd255MEgxZ0c1bTlaeFJwYUd5ZFNQSW5rODJWR05fTmtYMkZWdDNmTzFsUWRyaTZzcFdr?oc=5",
-      "outlet": "มหาวิทยาลัยขอนแก่น (KKU)",
-      "publishedAt": "2026-06-29T07:00:00.000Z",
-      "sourceId": "tech",
-      "category": "คณะเทคโนโลยี",
-      "image": null,
-      "topic": "research",
       "imageSrc": null
     }
   ]
