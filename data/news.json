@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-23T15:22:30.195Z",
+  "updatedAt": "2026-12-23T20:57:02.031Z",
   "sources": [
     {
       "id": "med",
@@ -285,6 +285,17 @@
       "category": "คณะวิทยาศาสตร์",
       "image": null,
       "topic": "activity",
+      "imageSrc": null
+    },
+    {
+      "title": "“บรรจบ หลอมรวม งอกงาม” มข. ผสานศิลปะรัตนโกสินทร์–อีสาน ตกแต่งสถานที่พิธีพระราชทานปริญญาบัตร 2569",
+      "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1uYV9fU09LdFRHbU5mdmZGOFpWeUgtQnZmY2ZyT2JTRzYwWTB1c2R4UjJSRUN0d3prdHlyZEcxbmpXZVZzQ0pXZ192VS13T0FZQWtEYw?oc=5",
+      "outlet": "ขอนแก่นลิงก์ Khon Kaen Link",
+      "publishedAt": "2026-12-23T07:15:46.000Z",
+      "sourceId": "kku",
+      "category": "มข.",
+      "image": null,
+      "topic": "study",
       "imageSrc": null
     },
     {
@@ -607,17 +618,6 @@
       "imageSrc": null
     },
     {
-      "title": "ประกาศมหาวิทยาลัยขอนแก่น เรื่อง กำหนดระบบจราจรพิธีพระราชทานปริญญาบัตร ประจำปี พ.ศ. 2569",
-      "link": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE1TTGt4VVU3ekd3aHltRlVPZVlDRzBMbU9SZFhIVExwelFIUkdHbmdCR0ZxR2thbEZPOW5Fc3RSQzFsakpFVmFV?oc=5",
-      "outlet": "มหาวิทยาลัยขอนแก่น (KKU)",
-      "publishedAt": "2026-12-11T08:00:00.000Z",
-      "sourceId": "kku",
-      "category": "มข.",
-      "image": null,
-      "topic": "study",
-      "imageSrc": null
-    },
-    {
       "title": "ช่างคึด ครั้งที่ 18 เทศกาลอาร์ตอีสานบ้านนา 11–13 ธ.ค. ที่สถาปัตย์ มข.",
       "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1pX1ZtMTN4TXdTTVd5NGpTY1VKem9rNXpoNkJ4cE9pTUlLZDdpNEc2emNaTHZ4OE9kd19YemMxTTdleTlkdW9yLVJXWHF3ZzBDU0VSX1NqNzdzMjdYMjM2R1VEVTFzUE5f?oc=5",
       "outlet": "ขอนแก่นลิงก์ Khon Kaen Link",
@@ -626,6 +626,17 @@
       "category": "คณะสถาปัตยกรรมศาสตร์",
       "image": null,
       "topic": "activity",
+      "imageSrc": null
+    },
+    {
+      "title": "ประกาศมหาวิทยาลัยขอนแก่น เรื่อง กำหนดระบบจราจรพิธีพระราชทานปริญญาบัตร ประจำปี พ.ศ. 2569",
+      "link": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE1TTGt4VVU3ekd3aHltRlVPZVlDRzBMbU9SZFhIVExwelFIUkdHbmdCR0ZxR2thbEZPOW5Fc3RSQzFsakpFVmFV?oc=5",
+      "outlet": "มหาวิทยาลัยขอนแก่น (KKU)",
+      "publishedAt": "2026-12-11T08:00:00.000Z",
+      "sourceId": "kku",
+      "category": "มข.",
+      "image": null,
+      "topic": "study",
       "imageSrc": null
     },
     {
@@ -731,7 +742,7 @@
       "title": "KKBS ผนึกกำลัง อบจ.ขอนแก่น ลงนาม MOU ยกระดับองค์ความรู้ด้านบริหารธุรกิจและบัญชี พร้อมเสริมทักษะผู้ประกอบการยุคดิจิทัลสู่โรงเรียนในสังกัด - Khon Kaen University",
       "link": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE9ybG5EUnZhek1Gajl0bVVad1ZvMnNza2JLWXU2MGVyWGdoN0V1VTBoUG5iT25Od0FUS0NCQU00bDBGUzZfNVVj?oc=5",
       "outlet": "มหาวิทยาลัยขอนแก่น (KKU)",
-      "publishedAt": "2026-12-04T09:07:00.000Z",
+      "publishedAt": "2026-12-04T09:16:14.000Z",
       "sourceId": "kkbs",
       "category": "คณะบริหารธุรกิจและการบัญชี",
       "image": null,
@@ -882,17 +893,6 @@
       "imageSrc": null
     },
     {
-      "title": "บัณฑิตวิทยาลัย มหาวิทยาลัยขอนแก่น จัดงานวันคล้ายวันสถาปนาครบรอบ 48 ปี ชูแนวคิด “สร้างคุณค่า และพัฒนาสู่ความเป็นเลิศ” พร้อมจัดพิธีเชิดชูเกียรติผู้สร้างสรรค์ผลงานสู่ความเป็นเลิศ ประจำปี 2569 - Khon Kaen University",
-      "link": "https://news.google.com/rss/articles/CBMiR0FVX3lxTFBCb25BRHVGV0pxc24yNXNfVm9mcUp6aEluckxYZno1YjA2TTEzb2JOR19sd1p5OTY2dXh5VE9ETzhpQ19IWlJJ?oc=5",
-      "outlet": "มหาวิทยาลัยขอนแก่น (KKU)",
-      "publishedAt": "2026-11-30T08:00:00.000Z",
-      "sourceId": "gs",
-      "category": "บัณฑิตวิทยาลัย",
-      "image": null,
-      "topic": "study",
-      "imageSrc": null
-    },
-    {
       "title": "คณะพยาบาลศาสตร์ มข. รับอาจารย์ เลข 31706 วุฒิ ป.เอก เงินเดือน 37,90…",
       "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1NXzljNGtqcGRmcVl0Mk9URWVtUFF6ZGFBbWdJNjh2V29EVF8zWVlrbHk2RnFpQ01SMkZ2OWFseDRwdzJqMUdhVkdfeXJRTm9vNDlLbi02U2c1QklvRFhoUGM4Yw?oc=5",
       "outlet": "ขอนแก่นลิงก์ Khon Kaen Link",
@@ -910,6 +910,17 @@
       "publishedAt": "2026-11-30T08:00:00.000Z",
       "sourceId": "nurse",
       "category": "คณะพยาบาลศาสตร์",
+      "image": null,
+      "topic": "study",
+      "imageSrc": null
+    },
+    {
+      "title": "บัณฑิตวิทยาลัย มหาวิทยาลัยขอนแก่น จัดงานวันคล้ายวันสถาปนาครบรอบ 48 ปี ชูแนวคิด “สร้างคุณค่า และพัฒนาสู่ความเป็นเลิศ” พร้อมจัดพิธีเชิดชูเกียรติผู้สร้างสรรค์ผลงานสู่ความเป็นเลิศ ประจำปี 2569 - Khon Kaen University",
+      "link": "https://news.google.com/rss/articles/CBMiR0FVX3lxTFBCb25BRHVGV0pxc24yNXNfVm9mcUp6aEluckxYZno1YjA2TTEzb2JOR19sd1p5OTY2dXh5VE9ETzhpQ19IWlJJ?oc=5",
+      "outlet": "มหาวิทยาลัยขอนแก่น (KKU)",
+      "publishedAt": "2026-11-30T08:00:00.000Z",
+      "sourceId": "gs",
+      "category": "บัณฑิตวิทยาลัย",
       "image": null,
       "topic": "study",
       "imageSrc": null
@@ -2279,6 +2290,17 @@
       "imageSrc": null
     },
     {
+      "title": "สุดภาคภูมิใจ! คณะวิศวกรรมศาสตร์ มข. นำ 4 หลักสูตรคว้ามาตรฐานสากล ABET (จากเพียง 27 หลักสูตรทั่วประเทศ)",
+      "link": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE1PUnpJVmp3RFo1VlBZSnZiV0dJdzdPdEk0QTRHZ0tFZnprOTVCZnNnWVJmNEU4LUdQZTlia18xMWFCRjRfNm93?oc=5",
+      "outlet": "มหาวิทยาลัยขอนแก่น (KKU)",
+      "publishedAt": "2026-10-30T07:00:00.000Z",
+      "sourceId": "eng",
+      "category": "คณะวิศวกรรมศาสตร์",
+      "image": null,
+      "topic": "study",
+      "imageSrc": null
+    },
+    {
       "title": "คณะวิศวกรรมศาสตร์ มข. เชิดชูเกียรตินักศึกษาต้นแบบ มอบรางวัล “ศรีเกียร์มอดินแดง” และ “เกียร์มอดินแดง” ประจำปีการศึกษา 2569 - Khon Kaen University",
       "link": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE8xNFZZeEhpY1A3TEVpbXBtSVZUQTNTOUJzcFVGSFhJQmViOWVwdXlObXdpTGhOdS13dEd4VElMMzgyVFlQejRv?oc=5",
       "outlet": "มหาวิทยาลัยขอนแก่น (KKU)",
@@ -2287,17 +2309,6 @@
       "category": "คณะวิศวกรรมศาสตร์",
       "image": null,
       "topic": "activity",
-      "imageSrc": null
-    },
-    {
-      "title": "สุดภาคภูมิใจ! คณะวิศวกรรมศาสตร์ มข. นำ 4 หลักสูตรคว้ามาตรฐานสากล ABET (จากเพียง 27 หลักสูตรทั่วประเทศ)",
-      "link": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE1PUnpJVmp3RFo1VlBZSnZiV0dJdzdPdEk0QTRHZ0tFZnprOTVCZnNnWVJmNEU4LUdQZTlia18xMWFCRjRfNm93?oc=5",
-      "outlet": "มหาวิทยาลัยขอนแก่น (KKU)",
-      "publishedAt": "2026-10-30T04:54:15.000Z",
-      "sourceId": "eng",
-      "category": "คณะวิศวกรรมศาสตร์",
-      "image": null,
-      "topic": "study",
       "imageSrc": null
     },
     {
@@ -3525,7 +3536,7 @@
       "title": "คณะศึกษาศาสตร์ มข. จัดอบรมเชิงปฏิบัติการ “AI กับการออกแบบการเรียนรู้: สร้างโครงงาน STEM และบูรณาการการเรียนรู้สำหรับครูแห่งอนาคต” มุ่งเสริมทักษะนวัตกรรมสู่ศตวรรษที่ 21 - Khon Kaen University",
       "link": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE5RR0FaRk1mQWp0YjROaU9JUzY4ejA2STJYb3F5VldXendyZ01qQjh0Y01zU0F3clpGZGtnbE50dm9mdlpMWkx3?oc=5",
       "outlet": "มหาวิทยาลัยขอนแก่น (KKU)",
-      "publishedAt": "2026-08-31T09:19:45.000Z",
+      "publishedAt": "2026-08-31T07:00:00.000Z",
       "sourceId": "edu",
       "category": "คณะศึกษาศาสตร์",
       "image": null,
@@ -4556,23 +4567,23 @@
       "imageSrc": null
     },
     {
-      "title": "คณะศึกษาศาสตร์ มข. ร่วมพัฒนาคุณภาพชีวิตผู้สูงอายุ ผ่านกิจกรรม “ศิลปะเพื่อชีวิตยืนยาว”",
-      "link": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE9sa2hXSDJydTN2T2s1YnZhLTJFU2xsMnZvRFI2NlNncWstTE5IbnBRZmE1YURtSjF5VXM5c0ptY2QtOGRVSzNz?oc=5",
-      "outlet": "มหาวิทยาลัยขอนแก่น (KKU)",
-      "publishedAt": "2026-07-06T07:00:00.000Z",
-      "sourceId": "edu",
-      "category": "คณะศึกษาศาสตร์",
-      "image": null,
-      "topic": "activity",
-      "imageSrc": null
-    },
-    {
       "title": "สมาคมสหประชาชาติแห่งประเทศไทย เยือนวิทยาลัยนานาชาติ มข. ให้ความรู้เรื่องสหประชาชาติแก่นักศึกษา ฉลองโอกาสครบ 80 ปี การเป็นสมาชิกสหประชาชาติของประเทศไทย - Khon Kaen University",
       "link": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE0zMmNuUmdsRDJUeUx5RjdhblB6RzlzS2M0c0lUSmNGR3Zpd0Q1M3BrTjFyNTJnQnBhbWktWFZaRWYzTXJmRzkw?oc=5",
       "outlet": "มหาวิทยาลัยขอนแก่น (KKU)",
       "publishedAt": "2026-07-06T07:00:00.000Z",
       "sourceId": "ic",
       "category": "วิทยาลัยนานาชาติ",
+      "image": null,
+      "topic": "activity",
+      "imageSrc": null
+    },
+    {
+      "title": "คณะศึกษาศาสตร์ มข. ร่วมพัฒนาคุณภาพชีวิตผู้สูงอายุ ผ่านกิจกรรม “ศิลปะเพื่อชีวิตยืนยาว”",
+      "link": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE9sa2hXSDJydTN2T2s1YnZhLTJFU2xsMnZvRFI2NlNncWstTE5IbnBRZmE1YURtSjF5VXM5c0ptY2QtOGRVSzNz?oc=5",
+      "outlet": "มหาวิทยาลัยขอนแก่น (KKU)",
+      "publishedAt": "2026-07-06T07:00:00.000Z",
+      "sourceId": "edu",
+      "category": "คณะศึกษาศาสตร์",
       "image": null,
       "topic": "activity",
       "imageSrc": null
@@ -4652,17 +4663,6 @@
       "category": "คณะมนุษยศาสตร์และสังคมศาสตร์",
       "image": null,
       "topic": "activity",
-      "imageSrc": null
-    },
-    {
-      "title": "\"แทน ไท\" ตื่นเต้นเปิดเทอมวันแรก สู่รั้วสถาปัตย์ ม.ขอนแก่น ไม่ลืมดูแล \"ถ้วยฟู\" แมวสุดรัก",
-      "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE50a0ZnZE91dEg0ZkRZRWFmWURlUVl1YWxJcnd3R0FjanJkbHZMaHg4NDFuUlplMm5ydVM0VldSSW9za25rN1FydklqVnAwSVZwQ0gtbUZiX2NNbzRkRE95a19B?oc=5",
-      "outlet": "TrueID",
-      "publishedAt": "2026-07-01T07:00:00.000Z",
-      "sourceId": "arch",
-      "category": "คณะสถาปัตยกรรมศาสตร์",
-      "image": null,
-      "topic": "study",
       "imageSrc": null
     }
   ]
