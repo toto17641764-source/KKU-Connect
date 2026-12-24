@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-24T01:59:59.400Z",
+  "updatedAt": "2026-12-24T08:20:00.171Z",
   "sources": [
     {
       "id": "med",
@@ -266,10 +266,43 @@
   ],
   "items": [
     {
-      "title": "สมเด็จพระกนิษฐาธิราชเจ้า กรมสมเด็จพระเทพรัตนราชสุดา ฯ สยามบรมราชกุมารี เสด็จฯ แทนพระองค์ พระราชทานปริญญาบัตร แก่ผู้สำเร็จการศึกษาจากมหาวิทยาลัยขอนแก่น ประจำปีพุทธศักราช ๒๕๖๙ (วันแรก) - Khon Kaen University",
-      "link": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE55Z2EyZDZKWUo0dUN4RHVwUXB5MTFUT2ZqZ0RwWHRlVUZsZlEtZC1ZeVhBa3RuWUQ4ejFnTDNNeGd6aHdsczRz?oc=5",
+      "title": "น้องหงส์ น้องสาว ณเดชน์ รับปริญญานิติศาสตร์ ม.ขอนแก่น ดีกรีเกียรตินิยมอันดับ 1",
+      "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE12ZWpfS2xxbnE0WU13VEdHSDVKeTBjSmc5WV9yZmI3WUczb3c1bUVhamcxaG5XbHFYMFQ0aFI3YnF5NVRfUTJURWoyWnd2T3Zt?oc=5",
+      "outlet": "Thaiger",
+      "publishedAt": "2026-12-24T07:41:00.000Z",
+      "sourceId": "law",
+      "category": "คณะนิติศาสตร์",
+      "image": null,
+      "topic": "study",
+      "imageSrc": null
+    },
+    {
+      "title": "มข.เชิดชูเกียรติผู้รับพระราชทานปริญญาดุษฎีบัณฑิตกิตติมศักดิ์ และรางวัลเกียรติยศ ประจำปี 2569",
+      "link": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE1ZVFUzY1dqMGJUVmJWZC0yM3QwV05WV2tGU3RyY1N4NTNIMkhLWU5nakpfMmxCNC13empfZi1hU3l4dWJweUZj?oc=5",
       "outlet": "มหาวิทยาลัยขอนแก่น (KKU)",
-      "publishedAt": "2026-12-23T07:46:00.000Z",
+      "publishedAt": "2026-12-24T05:02:00.000Z",
+      "sourceId": "kku",
+      "category": "มข.",
+      "image": null,
+      "topic": "study",
+      "imageSrc": null
+    },
+    {
+      "title": "คณะศึกษาศาสตร์ มข. แสดงความยินดี “ธนกฤต ใจแน่น” นักศึกษาคณิตศาสตรศึกษา เข้ารับพระราชทานรางวัลศรีกาลพฤกษ์ ประจำปี 2569",
+      "link": "https://ednet.kku.ac.th/news/21906/",
+      "outlet": "เว็บไซต์คณะ",
+      "publishedAt": "2026-12-24T04:57:03.000Z",
+      "sourceId": "edu",
+      "category": "คณะศึกษาศาสตร์",
+      "image": "assets/news/55c6ca73f93bf7b6.jpg",
+      "topic": "activity",
+      "imageSrc": "https://ednet.kku.ac.th/wp-content/uploads/2026/12/Z6X1591-1024x681.jpg"
+    },
+    {
+      "title": "สมเด็จพระกนิษฐาธิราชเจ้า กรมสมเด็จพระเทพรัตนราชสุดา ฯ สยามบรมราชกุมารี พระราชทานปริญญาบัตรแก่ผู้สำเร็จการศึกษาจากมหาวิทยาลัยขอนแก่น ประจำปีการศึกษา 2568 เป็นวันแรก | CH7ON ช่อง 7HD",
+      "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9DRlhYZ2hsYlNtSXU4Qi1YVEIyZy1mYmtSdjdxa3J6YjJVN0Zjd2R3ZGgzR2NvRkhEWHFQbG9VOFBkd3QxeWFlOXZSWQ?oc=5",
+      "outlet": "ch7.com",
+      "publishedAt": "2026-12-23T13:55:53.000Z",
       "sourceId": "kku",
       "category": "มข.",
       "image": null,
@@ -904,23 +937,23 @@
       "imageSrc": null
     },
     {
-      "title": "คณะพยาบาลศาสตร์ มข. รับอาจารย์ เลข 44924 วุฒิ ป.ตรีเกียรตินิยม–ป.เอก เงินเดือน 23,000–41,000 บาท ปิด 29 ธ.ค. 2569",
-      "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5KSTJnenhoakNxVW5YeXhEU0lsS2Nqb2JkaTg2Z1dZQ3laTjk2SWxfS2E1eHpZS2RUdUk5Q2lMc0xnWFNFVGpkQk1obXNjRE5Kb1ktRlB4dDNreG5OdVpYUV9hNDRWdHdhWU5VS0xWajFqdTFfZTBMUnVR?oc=5",
-      "outlet": "ขอนแก่นลิงก์ Khon Kaen Link",
-      "publishedAt": "2026-11-30T08:00:00.000Z",
-      "sourceId": "nurse",
-      "category": "คณะพยาบาลศาสตร์",
-      "image": null,
-      "topic": "study",
-      "imageSrc": null
-    },
-    {
       "title": "บัณฑิตวิทยาลัย มหาวิทยาลัยขอนแก่น จัดงานวันคล้ายวันสถาปนาครบรอบ 48 ปี ชูแนวคิด “สร้างคุณค่า และพัฒนาสู่ความเป็นเลิศ” พร้อมจัดพิธีเชิดชูเกียรติผู้สร้างสรรค์ผลงานสู่ความเป็นเลิศ ประจำปี 2569 - Khon Kaen University",
       "link": "https://news.google.com/rss/articles/CBMiR0FVX3lxTFBCb25BRHVGV0pxc24yNXNfVm9mcUp6aEluckxYZno1YjA2TTEzb2JOR19sd1p5OTY2dXh5VE9ETzhpQ19IWlJJ?oc=5",
       "outlet": "มหาวิทยาลัยขอนแก่น (KKU)",
       "publishedAt": "2026-11-30T08:00:00.000Z",
       "sourceId": "gs",
       "category": "บัณฑิตวิทยาลัย",
+      "image": null,
+      "topic": "study",
+      "imageSrc": null
+    },
+    {
+      "title": "คณะพยาบาลศาสตร์ มข. รับอาจารย์ เลข 44924 วุฒิ ป.ตรีเกียรตินิยม–ป.เอก เงินเดือน 23,000–41,000 บาท ปิด 29 ธ.ค. 2569",
+      "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5KSTJnenhoakNxVW5YeXhEU0lsS2Nqb2JkaTg2Z1dZQ3laTjk2SWxfS2E1eHpZS2RUdUk5Q2lMc0xnWFNFVGpkQk1obXNjRE5Kb1ktRlB4dDNreG5OdVpYUV9hNDRWdHdhWU5VS0xWajFqdTFfZTBMUnVR?oc=5",
+      "outlet": "ขอนแก่นลิงก์ Khon Kaen Link",
+      "publishedAt": "2026-11-30T08:00:00.000Z",
+      "sourceId": "nurse",
+      "category": "คณะพยาบาลศาสตร์",
       "image": null,
       "topic": "study",
       "imageSrc": null
@@ -2433,6 +2466,17 @@
       "imageSrc": null
     },
     {
+      "title": "สมเด็จพระกนิษฐาธิราชเจ้า กรมสมเด็จพระเทพรัตนราชสุดาฯ เสด็จฯ ทอดพระเนตรศักยภาพทางการแพทย์ มข. และนิทรรศการ “บริการสุขภาพสู่ชุมชน” - Khon Kaen University",
+      "link": "https://news.google.com/rss/articles/CBMiR0FVX3lxTFBzU1M4cGFPMk9GNWw2dEdFVnJVckN0aXVHTUZ4cmZfMXZYR1ZxbHQtVHo3V3ZrZ1dRX1VBaGQzUm1reWo5SUhN?oc=5",
+      "outlet": "มหาวิทยาลัยขอนแก่น (KKU)",
+      "publishedAt": "2026-10-20T07:00:00.000Z",
+      "sourceId": "med",
+      "category": "คณะแพทยศาสตร์",
+      "image": null,
+      "topic": "activity",
+      "imageSrc": null
+    },
+    {
       "title": "โรงเรียนเตรียมอุดมศึกษา คว้าแชมป์! การแข่งขันตอบปัญหาทางเศรษฐศาสตร์ นานาชาติ ประจำปี 2569 (Economics International Quiz Competition 2026)",
       "link": "https://news.google.com/rss/articles/CBMiR0FVX3lxTFBXLXhyd2E1ZkdEUl83NnNDVjk1SVBnYVZrdXBGOWpZLW02d1VKUU5IMEVCQnFkR0wzRWFILVF0RFlfNnFQY3FV?oc=5",
       "outlet": "มหาวิทยาลัยขอนแก่น (KKU)",
@@ -3709,17 +3753,6 @@
       "imageSrc": null
     },
     {
-      "title": "คณะเศรษฐศาสตร์ มข. ลงนาม MOU กับสมาคมบริษัทจัดการลงทุน ยกระดับนักศึกษาสู่วิชาชีพการเงิน",
-      "link": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE1MV3U0ZHQ2enpjQUlDckg0a0FUUS1kM1Q3TDlUYzlMY0RjMm10QlhlbllpUk44Tkx6cmxpYlI5MmJLVmxkTWww?oc=5",
-      "outlet": "มหาวิทยาลัยขอนแก่น (KKU)",
-      "publishedAt": "2026-08-19T07:00:00.000Z",
-      "sourceId": "econ",
-      "category": "คณะเศรษฐศาสตร์",
-      "image": null,
-      "topic": "activity",
-      "imageSrc": null
-    },
-    {
       "title": "วิทยาลัยการคอมพิวเตอร์ มข. จัดงาน \"Computing Fair & CPKKU Open House ครั้งที่ 4\" เปิดเวทีเยาวชนประลองทักษะดิจิทัล พร้อมให้ความรู้หลักสูตรแห่งอนาคต - Khon Kaen University",
       "link": "https://news.google.com/rss/articles/CBMiR0FVX3lxTFBpVlYwclJabHJzZnFOSTJFNFVuMUZWTm9qek5YbDVPb2xpU3lxeElJaU1FaFdub0JxV1JEYnF3WFhaSTBwRDRJ?oc=5",
       "outlet": "มหาวิทยาลัยขอนแก่น (KKU)",
@@ -3783,6 +3816,17 @@
       "category": "คณะวิทยาศาสตร์",
       "image": null,
       "topic": "research",
+      "imageSrc": null
+    },
+    {
+      "title": "คณะเศรษฐศาสตร์ มข. ลงนาม MOU กับสมาคมบริษัทจัดการลงทุน ยกระดับนักศึกษาสู่วิชาชีพการเงิน",
+      "link": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE1MV3U0ZHQ2enpjQUlDckg0a0FUUS1kM1Q3TDlUYzlMY0RjMm10QlhlbllpUk44Tkx6cmxpYlI5MmJLVmxkTWww?oc=5",
+      "outlet": "มหาวิทยาลัยขอนแก่น (KKU)",
+      "publishedAt": "2026-08-17T07:00:00.000Z",
+      "sourceId": "econ",
+      "category": "คณะเศรษฐศาสตร์",
+      "image": null,
+      "topic": "activity",
       "imageSrc": null
     },
     {
@@ -4617,50 +4661,6 @@
       "publishedAt": "2026-07-02T07:46:05.000Z",
       "sourceId": "sci",
       "category": "คณะวิทยาศาสตร์",
-      "image": null,
-      "topic": "activity",
-      "imageSrc": null
-    },
-    {
-      "title": "คณะเทคนิคการแพทย์ มข. เดินหน้าขยายความร่วมมือทางวิชาการและการวิจัย ณ สาธารณรัฐประชาชนจีน มุ่งพัฒนาหลักสูตร Movement Science and Human Performance และความร่วมมือด้าน Precision Medicine - Khon Kaen University",
-      "link": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE4yOGNFTFBNS2psZjhrVTVIbFROSzdkdWtxUFRzRHJRZGNyNXBsQjVHNXN4ZkJBZGpILWlQMkVOUVhPUGxBWnQ4?oc=5",
-      "outlet": "มหาวิทยาลัยขอนแก่น (KKU)",
-      "publishedAt": "2026-07-02T07:00:00.000Z",
-      "sourceId": "ams",
-      "category": "คณะเทคนิคการแพทย์",
-      "image": null,
-      "topic": "research",
-      "imageSrc": null
-    },
-    {
-      "title": "การประชุมวิชาการระดับชาติของนักเศรษฐศาสตร์และระดับบัณฑิตศึกษาด้านเศรษฐศาสตร์ ครั้งที่ 19",
-      "link": "https://news.google.com/rss/articles/CBMi0gJBVV95cUxQX2lraW5TbVAtSEhDR0N0N0dYa1ZYaUZPa2w3TmZqeTBvR2huek1HcHhLOXR2dW9OQWtqS180VDFHMnkwUnVTczdMMjJFZExXRHM3Yk1LTGVTQTdwX1FmUmZUaUU1UEltdXFjekl1TXY3cHVyUUpJbEhRMzQzeG9FMkdiTEk4N05FbVFGN0tpSm4xR1FSeTlTNmE1YXVEZUtkNUozZzFwN1VzanVvenQ2a3JiZk1LdVFMN0JYZ284a3hxVWg4OVRXMFlDWGVyNE9PVlNLUXNBME93ZF9ZQmNET1FBR09kNHBqdlotUjdfQnBha0pGNldHTmczQXYxbWR1LUN0MDduTjllOWQzSWpOakVKUmQ5cHNCeGV4dXJzWVRkQmgwNEo1czhWNXVrQzZlb1E0ZVUyQWF4eU54TEVuT2p6ZTJSaU9ORG5LWjhGMjJSUQ?oc=5",
-      "outlet": "มหาวิทยาลัยขอนแก่น (KKU)",
-      "publishedAt": "2026-07-02T07:00:00.000Z",
-      "sourceId": "econ",
-      "category": "คณะเศรษฐศาสตร์",
-      "image": null,
-      "topic": "other",
-      "imageSrc": null
-    },
-    {
-      "title": "ขยายเวลาส่งผลงาน การประชุมวิชาการระดับชาติของนักเศรษฐศาสตร์ (National Conference of Economists: NCE) และการประชุมวิชาการระดับบัณฑิตศึกษาด้านเศรษฐศาสตร์ (Graduate Conference in Economics: GCE) ครั้งที่ 19 - Khon Kaen University",
-      "link": "https://news.google.com/rss/articles/CBMixAJBVV95cUxOemFmVEZKbTRTWDNzRlN6SzJUd0RfZWpLYjRDSVFzdFpzcWo0Nzd3MWllQ1VFS2tIT3U2SFc1eWZ4ZFZXc0dMdDJOUndaR2RtcU1hNk82STlmVF9JQy04MXpCMkR6czNKZDlLM1lZZmtkSWtkNG1TYUtfeTlwdnE4MkprVFBIVU4yTENuTEVKbVpsWVA5b2VRMU1rVkVINUowajQtVjd5R3cyTWE0blFhRFJJM1A3VWpjdHlpd0RtNHRTLUFXcnhjSG9wUWMwUk90U1ZWZWMzVjhmWlJjRVNQazZscm1RdUpNTTlDNnlNbHFXdnFFc2QtRU5WeHF2WXEtTXdsSHFKV2hQMUZzQ0pMMEc1NlZGWTBpNE8xWTlrSnIweFV6TUdkYVVKMVVBVzNKc2FhY3Ztak9PU1BVODJqRnY3NWs?oc=5",
-      "outlet": "มหาวิทยาลัยขอนแก่น (KKU)",
-      "publishedAt": "2026-07-02T07:00:00.000Z",
-      "sourceId": "econ",
-      "category": "คณะเศรษฐศาสตร์",
-      "image": null,
-      "topic": "other",
-      "imageSrc": null
-    },
-    {
-      "title": "สหภาพยุโรปจับมือ คณะมนุษยศาสตร์ฯ ม.ขอนแก่น เปิดเวที “คาราวานเสวนาเยาวชน 2569” ขับเคลื่อนความเท่าเทียมทางเพศและสิทธิ LGBTQIA+ สู่ระบบท้องถิ่น - Khon Kaen University",
-      "link": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE1JUy1YMUs5RlN6QW9BNERGdGxwM3hnZ2tZWlVfU0V4cnNfNDRETm0xM0VoX1g5MFUzMDRHZm5WWWJiM2xPTnJv?oc=5",
-      "outlet": "มหาวิทยาลัยขอนแก่น (KKU)",
-      "publishedAt": "2026-07-01T07:00:00.000Z",
-      "sourceId": "hs",
-      "category": "คณะมนุษยศาสตร์และสังคมศาสตร์",
       "image": null,
       "topic": "activity",
       "imageSrc": null
