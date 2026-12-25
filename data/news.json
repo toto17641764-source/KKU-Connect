@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-25T03:30:28.799Z",
+  "updatedAt": "2026-12-25T11:10:11.432Z",
   "sources": [
     {
       "id": "med",
@@ -265,6 +265,39 @@
     }
   ],
   "items": [
+    {
+      "title": "ศึกษาศาสตร์ มข. ร่วมแสดงความยินดีบัณฑิตครูภาษาจีน เข้าประสาทปริญญาบัตรของมหาวิทยาลัยเซาท์เวสต์ ภายใต้ความร่วมมือหลักสูตรสองปริญญาไทย–จีน",
+      "link": "https://ednet.kku.ac.th/news/21929/",
+      "outlet": "เว็บไซต์คณะ",
+      "publishedAt": "2026-12-25T08:58:45.000Z",
+      "sourceId": "edu",
+      "category": "คณะศึกษาศาสตร์",
+      "image": "assets/news/a1513516d553cd70.jpg",
+      "topic": "study",
+      "imageSrc": "https://ednet.kku.ac.th/wp-content/uploads/2026/12/Z6X2830-EDKKU2026-12-25-ประสาทปริญญาบัตร-จีนฯ-32-of-37-1024x682.jpg"
+    },
+    {
+      "title": "เปิดรับสมัครนักศึกษาแลกเปลี่ยน ณ Saitama University ประเทศญี่ปุ่น (Fall 2027)",
+      "link": "https://sc.kku.ac.th/%e0%b8%97%e0%b8%b8%e0%b8%99%e0%b9%81%e0%b8%a5%e0%b8%b0%e0%b8%81%e0%b8%b4%e0%b8%88%e0%b8%81%e0%b8%a3%e0%b8%a3%e0%b8%a1-%e0%b8%aa%e0%b8%b3%e0%b8%ab%e0%b8%a3%e0%b8%b1%e0%b8%9a%e0%b8%99%e0%b8%b1%e0%b8%81/136052/",
+      "outlet": "เว็บไซต์คณะ",
+      "publishedAt": "2026-12-25T08:12:19.000Z",
+      "sourceId": "sci",
+      "category": "คณะวิทยาศาสตร์",
+      "image": null,
+      "topic": "study",
+      "imageSrc": null
+    },
+    {
+      "title": "เปิดรับสมัครทุน Erasmus+ แลกเปลี่ยน ณ ประเทศสเปน สำหรับอาจารย์และนักศึกษาระดับปริญญาเอก",
+      "link": "https://sc.kku.ac.th/%e0%b8%97%e0%b8%b8%e0%b8%99%e0%b9%81%e0%b8%a5%e0%b8%b0%e0%b8%81%e0%b8%b4%e0%b8%88%e0%b8%81%e0%b8%a3%e0%b8%a3%e0%b8%a1-%e0%b8%aa%e0%b8%b3%e0%b8%ab%e0%b8%a3%e0%b8%b1%e0%b8%9a%e0%b8%99%e0%b8%b1%e0%b8%81/136016/",
+      "outlet": "เว็บไซต์คณะ",
+      "publishedAt": "2026-12-25T06:50:00.000Z",
+      "sourceId": "sci",
+      "category": "คณะวิทยาศาสตร์",
+      "image": null,
+      "topic": "scholarship",
+      "imageSrc": null
+    },
     {
       "title": "น้องหงส์ น้องสาว ณเดชน์ รับปริญญานิติศาสตร์ ม.ขอนแก่น ดีกรีเกียรตินิยมอันดับ 1",
       "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE12ZWpfS2xxbnE0WU13VEdHSDVKeTBjSmc5WV9yZmI3WUczb3c1bUVhamcxaG5XbHFYMFQ0aFI3YnF5NVRfUTJURWoyWnd2T3Zt?oc=5",
@@ -610,7 +643,7 @@
       "title": "มหาวิทยาลัยขอนแก่น เชิญชวนบัณฑิตรุ่นที่ 59 ร่วมตอบแบบสำรวจ “การจัดเก็บข้อมูลการมีงานทำของบัณฑิต ประจำปี พ.ศ. 2569”",
       "link": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE5pQzRSbTRuMXZxZkFIV19mWEYzb2stM3VhQ09iSzhVM1F1cGtJa1JqS19aTUU2cW5WYTNlaFBPQThjMWRQV280?oc=5",
       "outlet": "มหาวิทยาลัยขอนแก่น (KKU)",
-      "publishedAt": "2026-12-14T05:23:19.000Z",
+      "publishedAt": "2026-12-14T03:59:00.000Z",
       "sourceId": "kku",
       "category": "มข.",
       "image": null,
@@ -1334,14 +1367,14 @@
     },
     {
       "title": "ศึกษาศาสตร์ มข. เชื่อมความร่วมมือไทย–จีน หารือพัฒนาการเรียนการสอนและวิจัยร่วมกับ Luoyang Vocational College of Science and Technology",
-      "link": "https://ednet.kku.ac.th/news/21741/",
-      "outlet": "เว็บไซต์คณะ",
-      "publishedAt": "2026-11-20T08:25:56.000Z",
+      "link": "https://news.google.com/rss/articles/CBMiR0FVX3lxTFA2dFpGLXRVdHB0UEF0dExITXRHdzh1bFdEYjRELUtacEttVV9Kc1hKVGNZYzBWNHQyUVhWQTVYVlF5LVdOd0t3?oc=5",
+      "outlet": "มหาวิทยาลัยขอนแก่น (KKU)",
+      "publishedAt": "2026-11-20T08:00:00.000Z",
       "sourceId": "edu",
       "category": "คณะศึกษาศาสตร์",
-      "image": "assets/news/e10b9f997d94874c.jpg",
+      "image": null,
       "topic": "research",
-      "imageSrc": "https://ednet.kku.ac.th/wp-content/uploads/2026/11/20_S__3866760_0-1024x768.jpg"
+      "imageSrc": null
     },
     {
       "title": "คณะทันตแพทยศาสตร์ มข. ให้การต้อนรับคณะครูและนักเรียนโรงเรียนเบ็ญจะมะมหาราช จังหวัดอุบลราชธานี เยี่ยมชมและเรียนรู้ด้านทันตแพทยศาสตร์ - Khon Kaen University",
@@ -1641,17 +1674,6 @@
       "imageSrc": null
     },
     {
-      "title": "คณะเกษตรศาสตร์ มข. จัดค่ายอาสาพัฒนาและเผยแพร่วิชาการเกษตร นำความรู้สู่ชุมชน สร้างจิตอาสาและเรียนรู้วิถีชีวิตท้องถิ่น - Khon Kaen University",
-      "link": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE1HVFFRY1l3NVVFWEpoMlNBUXBleEZ6Qkxud1V2WFBoMU9mdTN6NlNrT0Jfd1JXYVBUS0ZXWGR3bHJYejUzSGtz?oc=5",
-      "outlet": "มหาวิทยาลัยขอนแก่น (KKU)",
-      "publishedAt": "2026-11-13T08:00:00.000Z",
-      "sourceId": "agri",
-      "category": "คณะเกษตรศาสตร์",
-      "image": null,
-      "topic": "activity",
-      "imageSrc": null
-    },
-    {
       "title": "คณะเภสัชศาสตร์ มข. นำนักศึกษา 7 คน ร่วมโครงการแลกเปลี่ยนระยะสั้น ณ University of Toyama ประเทศญี่ปุ่น",
       "link": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE80MjNhN0dXdXNqTG9Rd19VWm96YW5UODRBR2M0MlFyNUdPUnc4S0NtN3ljR0VoLTZjU1duN1MtSkl2Y2d4a29N?oc=5",
       "outlet": "มหาวิทยาลัยขอนแก่น (KKU)",
@@ -1671,6 +1693,17 @@
       "category": "คณะเทคโนโลยี",
       "image": null,
       "topic": "research",
+      "imageSrc": null
+    },
+    {
+      "title": "คณะเกษตรศาสตร์ มข. จัดค่ายอาสาพัฒนาและเผยแพร่วิชาการเกษตร นำความรู้สู่ชุมชน สร้างจิตอาสาและเรียนรู้วิถีชีวิตท้องถิ่น - Khon Kaen University",
+      "link": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE1HVFFRY1l3NVVFWEpoMlNBUXBleEZ6Qkxud1V2WFBoMU9mdTN6NlNrT0Jfd1JXYVBUS0ZXWGR3bHJYejUzSGtz?oc=5",
+      "outlet": "มหาวิทยาลัยขอนแก่น (KKU)",
+      "publishedAt": "2026-11-13T08:00:00.000Z",
+      "sourceId": "agri",
+      "category": "คณะเกษตรศาสตร์",
+      "image": null,
+      "topic": "activity",
       "imageSrc": null
     },
     {
@@ -4127,17 +4160,6 @@
       "imageSrc": null
     },
     {
-      "title": "คณะศิลปกรรมศาสตร์เปิดพื้นที่การเรียนรู้แบบผสมผสานด้วย “หลักสูตรนวัตกรเทศกาลวัฒนธรรม” หวังสร้างกำลังคนเพื่อขับเคลื่อนการพัฒนาเทศกาลวัฒนธรรมของประเทศไทย - Khon Kaen University",
-      "link": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE8yLVNfTlNXU1VWWmpIem03dHhxN3dxbE9OWV93TmMtcElPT1hXSWRTZXZ0THFuZmdMQk5Zc1dOY245OFVnWUEw?oc=5",
-      "outlet": "มหาวิทยาลัยขอนแก่น (KKU)",
-      "publishedAt": "2026-08-05T07:00:00.000Z",
-      "sourceId": "fa",
-      "category": "คณะศิลปกรรมศาสตร์",
-      "image": null,
-      "topic": "study",
-      "imageSrc": null
-    },
-    {
       "title": "นักศึกษา AI วิทยาลัยการคอมพิวเตอร์ มข. สุดเจ๋ง! คว้า 2 รางวัลหุ่นยนต์ระดับอาเซียน จากเวที CPU’4th ASEAN GRAND PRIX YOUTH ROBOTICS AND ESPORTS COMPETITION 2026",
       "link": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE1aalUzOGtvTjdZVl9ocG9xbkFEQWMxT05IYjBFdUtfbEtmWEZhUHdsN0VPUHRMZGtCb0ZyNUxBS01weUoxN2Rv?oc=5",
       "outlet": "มหาวิทยาลัยขอนแก่น (KKU)",
@@ -4146,6 +4168,17 @@
       "category": "วิทยาลัยการคอมพิวเตอร์",
       "image": null,
       "topic": "activity",
+      "imageSrc": null
+    },
+    {
+      "title": "คณะศิลปกรรมศาสตร์เปิดพื้นที่การเรียนรู้แบบผสมผสานด้วย “หลักสูตรนวัตกรเทศกาลวัฒนธรรม” หวังสร้างกำลังคนเพื่อขับเคลื่อนการพัฒนาเทศกาลวัฒนธรรมของประเทศไทย - Khon Kaen University",
+      "link": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE8yLVNfTlNXU1VWWmpIem03dHhxN3dxbE9OWV93TmMtcElPT1hXSWRTZXZ0THFuZmdMQk5Zc1dOY245OFVnWUEw?oc=5",
+      "outlet": "มหาวิทยาลัยขอนแก่น (KKU)",
+      "publishedAt": "2026-08-05T07:00:00.000Z",
+      "sourceId": "fa",
+      "category": "คณะศิลปกรรมศาสตร์",
+      "image": null,
+      "topic": "study",
       "imageSrc": null
     },
     {
@@ -4630,39 +4663,6 @@
       "category": "คณะศึกษาศาสตร์",
       "image": null,
       "topic": "activity",
-      "imageSrc": null
-    },
-    {
-      "title": "สมาคมสหประชาชาติแห่งประเทศไทย เยือนวิทยาลัยนานาชาติ มข. ให้ความรู้เรื่องสหประชาชาติแก่นักศึกษา ฉลองโอกาสครบ 80 ปี การเป็นสมาชิกสหประชาชาติของประเทศไทย - Khon Kaen University",
-      "link": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE0zMmNuUmdsRDJUeUx5RjdhblB6RzlzS2M0c0lUSmNGR3Zpd0Q1M3BrTjFyNTJnQnBhbWktWFZaRWYzTXJmRzkw?oc=5",
-      "outlet": "มหาวิทยาลัยขอนแก่น (KKU)",
-      "publishedAt": "2026-07-06T07:00:00.000Z",
-      "sourceId": "ic",
-      "category": "วิทยาลัยนานาชาติ",
-      "image": null,
-      "topic": "activity",
-      "imageSrc": null
-    },
-    {
-      "title": "มหาวิทยาลัยขอนแก่น จัดแข่งขัน \"อีสปอร์ตมหาวิทยาลัยแห่งประเทศไทย\" ครั้งแรก ยกระดับศักยภาพนักศึกษาสู่เวทีอาชีพและระดับนานาชาติ - Khon Kaen University",
-      "link": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE1DWmU2U2RybjlHUGZEZVlHb2hROGh6ZVVmNGNXbkRaT0NUdUQxTXpDZ21WenlnbENfaTI4ME82UUgtaS1RSE5J?oc=5",
-      "outlet": "มหาวิทยาลัยขอนแก่น (KKU)",
-      "publishedAt": "2026-07-06T07:00:00.000Z",
-      "sourceId": "kku",
-      "category": "มข.",
-      "image": null,
-      "topic": "activity",
-      "imageSrc": null
-    },
-    {
-      "title": "อธิการบดีมหาวิทยาลัยขอนแก่น กล่าวแสดงความยินดีกับผู้สำเร็จการศึกษา ประจำปี 2566",
-      "link": "https://news.google.com/rss/articles/CBMiR0FVX3lxTFA0VDBxdnRYRHZYMk9pb19Yc2VOdUNGeFZ6VjRzcXRGSWtOOWY1TGJiQTF1TFVXVzBGTWNWMGg3UWtNNnZXdGI0?oc=5",
-      "outlet": "มหาวิทยาลัยขอนแก่น (KKU)",
-      "publishedAt": "2026-07-04T09:17:57.000Z",
-      "sourceId": "kku",
-      "category": "มข.",
-      "image": null,
-      "topic": "other",
       "imageSrc": null
     }
   ]
