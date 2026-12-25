@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-25T11:10:11.432Z",
+  "updatedAt": "2026-12-25T17:58:18.798Z",
   "sources": [
     {
       "id": "med",
@@ -1674,6 +1674,17 @@
       "imageSrc": null
     },
     {
+      "title": "คณะเกษตรศาสตร์ มข. จัดค่ายอาสาพัฒนาและเผยแพร่วิชาการเกษตร นำความรู้สู่ชุมชน สร้างจิตอาสาและเรียนรู้วิถีชีวิตท้องถิ่น - Khon Kaen University",
+      "link": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE1HVFFRY1l3NVVFWEpoMlNBUXBleEZ6Qkxud1V2WFBoMU9mdTN6NlNrT0Jfd1JXYVBUS0ZXWGR3bHJYejUzSGtz?oc=5",
+      "outlet": "มหาวิทยาลัยขอนแก่น (KKU)",
+      "publishedAt": "2026-11-13T08:00:00.000Z",
+      "sourceId": "agri",
+      "category": "คณะเกษตรศาสตร์",
+      "image": null,
+      "topic": "activity",
+      "imageSrc": null
+    },
+    {
       "title": "คณะเภสัชศาสตร์ มข. นำนักศึกษา 7 คน ร่วมโครงการแลกเปลี่ยนระยะสั้น ณ University of Toyama ประเทศญี่ปุ่น",
       "link": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE80MjNhN0dXdXNqTG9Rd19VWm96YW5UODRBR2M0MlFyNUdPUnc4S0NtN3ljR0VoLTZjU1duN1MtSkl2Y2d4a29N?oc=5",
       "outlet": "มหาวิทยาลัยขอนแก่น (KKU)",
@@ -1693,17 +1704,6 @@
       "category": "คณะเทคโนโลยี",
       "image": null,
       "topic": "research",
-      "imageSrc": null
-    },
-    {
-      "title": "คณะเกษตรศาสตร์ มข. จัดค่ายอาสาพัฒนาและเผยแพร่วิชาการเกษตร นำความรู้สู่ชุมชน สร้างจิตอาสาและเรียนรู้วิถีชีวิตท้องถิ่น - Khon Kaen University",
-      "link": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE1HVFFRY1l3NVVFWEpoMlNBUXBleEZ6Qkxud1V2WFBoMU9mdTN6NlNrT0Jfd1JXYVBUS0ZXWGR3bHJYejUzSGtz?oc=5",
-      "outlet": "มหาวิทยาลัยขอนแก่น (KKU)",
-      "publishedAt": "2026-11-13T08:00:00.000Z",
-      "sourceId": "agri",
-      "category": "คณะเกษตรศาสตร์",
-      "image": null,
-      "topic": "activity",
       "imageSrc": null
     },
     {
@@ -2147,6 +2147,17 @@
       "imageSrc": null
     },
     {
+      "title": "คณะเทคโนโลยี มหาวิทยาลัยขอนแก่น เปิดรับสมัครแล้ว ผู้ประกอบการร้านค้าอาหารและเครื่องดื่ม ร่วมเป็นส่วนหนึ่งของงาน “ขอนแก่นมาราธอนนานาชาติ 2027” (KKIM 2027) “รันข้ามยุค ปลุกความม่วน” - Khon Kaen University",
+      "link": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE40VzRWalJ2LWMwdmNUa0pMT3BkSW15djlYQnhqdXp3bGI1cUZEcVVjanRYWUVwYXEzejRTdEtIdU5EM2RtZE5B?oc=5",
+      "outlet": "มหาวิทยาลัยขอนแก่น (KKU)",
+      "publishedAt": "2026-11-09T08:00:00.000Z",
+      "sourceId": "tech",
+      "category": "คณะเทคโนโลยี",
+      "image": null,
+      "topic": "study",
+      "imageSrc": null
+    },
+    {
       "title": "บัณฑิตวิทยาลัย มข. จัดงานปฐมนิเทศนักศึกษาใหม่ หลักสูตรสาขาวิชาร่วม ประจำภาคปลาย ปีการศึกษา 2569 เตรียมความพร้อมสู่ก้าวใหม่แห่งการเรียนรู้ - Khon Kaen University",
       "link": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE5teEc2Rk9wMng1NVhsMkx6d3l5RXNyQnkwdU1CdktDQk0tdDdkQ3dvSVptRnBzdEduaTlTTXhsdlpOVXVBNmww?oc=5",
       "outlet": "มหาวิทยาลัยขอนแก่น (KKU)",
@@ -2166,17 +2177,6 @@
       "category": "มข.",
       "image": null,
       "topic": "activity",
-      "imageSrc": null
-    },
-    {
-      "title": "คณะเทคโนโลยี มหาวิทยาลัยขอนแก่น เปิดรับสมัครแล้ว ผู้ประกอบการร้านค้าอาหารและเครื่องดื่ม ร่วมเป็นส่วนหนึ่งของงาน “ขอนแก่นมาราธอนนานาชาติ 2027” (KKIM 2027) “รันข้ามยุค ปลุกความม่วน” - Khon Kaen University",
-      "link": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE40VzRWalJ2LWMwdmNUa0pMT3BkSW15djlYQnhqdXp3bGI1cUZEcVVjanRYWUVwYXEzejRTdEtIdU5EM2RtZE5B?oc=5",
-      "outlet": "มหาวิทยาลัยขอนแก่น (KKU)",
-      "publishedAt": "2026-11-09T05:53:58.000Z",
-      "sourceId": "tech",
-      "category": "คณะเทคโนโลยี",
-      "image": null,
-      "topic": "study",
       "imageSrc": null
     },
     {
@@ -4160,17 +4160,6 @@
       "imageSrc": null
     },
     {
-      "title": "นักศึกษา AI วิทยาลัยการคอมพิวเตอร์ มข. สุดเจ๋ง! คว้า 2 รางวัลหุ่นยนต์ระดับอาเซียน จากเวที CPU’4th ASEAN GRAND PRIX YOUTH ROBOTICS AND ESPORTS COMPETITION 2026",
-      "link": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE1aalUzOGtvTjdZVl9ocG9xbkFEQWMxT05IYjBFdUtfbEtmWEZhUHdsN0VPUHRMZGtCb0ZyNUxBS01weUoxN2Rv?oc=5",
-      "outlet": "มหาวิทยาลัยขอนแก่น (KKU)",
-      "publishedAt": "2026-08-05T07:00:00.000Z",
-      "sourceId": "cp",
-      "category": "วิทยาลัยการคอมพิวเตอร์",
-      "image": null,
-      "topic": "activity",
-      "imageSrc": null
-    },
-    {
       "title": "คณะศิลปกรรมศาสตร์เปิดพื้นที่การเรียนรู้แบบผสมผสานด้วย “หลักสูตรนวัตกรเทศกาลวัฒนธรรม” หวังสร้างกำลังคนเพื่อขับเคลื่อนการพัฒนาเทศกาลวัฒนธรรมของประเทศไทย - Khon Kaen University",
       "link": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE8yLVNfTlNXU1VWWmpIem03dHhxN3dxbE9OWV93TmMtcElPT1hXSWRTZXZ0THFuZmdMQk5Zc1dOY245OFVnWUEw?oc=5",
       "outlet": "มหาวิทยาลัยขอนแก่น (KKU)",
@@ -4179,6 +4168,17 @@
       "category": "คณะศิลปกรรมศาสตร์",
       "image": null,
       "topic": "study",
+      "imageSrc": null
+    },
+    {
+      "title": "นักศึกษา AI วิทยาลัยการคอมพิวเตอร์ มข. สุดเจ๋ง! คว้า 2 รางวัลหุ่นยนต์ระดับอาเซียน จากเวที CPU’4th ASEAN GRAND PRIX YOUTH ROBOTICS AND ESPORTS COMPETITION 2026",
+      "link": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE1aalUzOGtvTjdZVl9ocG9xbkFEQWMxT05IYjBFdUtfbEtmWEZhUHdsN0VPUHRMZGtCb0ZyNUxBS01weUoxN2Rv?oc=5",
+      "outlet": "มหาวิทยาลัยขอนแก่น (KKU)",
+      "publishedAt": "2026-08-05T07:00:00.000Z",
+      "sourceId": "cp",
+      "category": "วิทยาลัยการคอมพิวเตอร์",
+      "image": null,
+      "topic": "activity",
       "imageSrc": null
     },
     {
