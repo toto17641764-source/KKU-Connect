@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-25T17:58:18.798Z",
+  "updatedAt": "2026-12-25T22:23:47.901Z",
   "sources": [
     {
       "id": "med",
@@ -2114,17 +2114,6 @@
       "imageSrc": null
     },
     {
-      "title": "บัณฑิตวิทยาลัย ม.ขอนแก่น ศึกษาดูงานจุฬาฯ แลกเปลี่ยนแนวปฏิบัติบริหารหลักสูตรสหศาสตร์ เชื่อมโยงงานวิจัย สร้างเครือข่ายสู่ความเป็นเลิศ - Khon Kaen University",
-      "link": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE50U2hiUFQzeWhrWGlaMUQtWW91bGpCTUFveGVUaV9jaEMxRHpoaGlGbHJMOS1qSlpLTHJHZzd6cTEzQnBnZlhB?oc=5",
-      "outlet": "มหาวิทยาลัยขอนแก่น (KKU)",
-      "publishedAt": "2026-11-09T09:44:24.000Z",
-      "sourceId": "gs",
-      "category": "บัณฑิตวิทยาลัย",
-      "image": null,
-      "topic": "research",
-      "imageSrc": null
-    },
-    {
       "title": "บัณฑิตวิทยาลัย มข. จับมือ สำนักงาน ก.พ.ร. จัดกิจกรรม “เปิดบ้าน นปร.” รุ่นที่ 19 ครั้งแรกในภูมิภาค ปั้นผู้นำการเปลี่ยนแปลงภาครัฐรุ่นใหม่ - Khon Kaen University",
       "link": "https://news.google.com/rss/articles/CBMiR0FVX3lxTFBlNmI0RjJNRGU2ZFMxUENzYngxYUtJdTl6RWVnS3FVSWNBMDllOVpaYXVqdmpZUVJQMjBZZlVWY1NjY21YMVNJ?oc=5",
       "outlet": "มหาวิทยาลัยขอนแก่น (KKU)",
@@ -2155,6 +2144,17 @@
       "category": "คณะเทคโนโลยี",
       "image": null,
       "topic": "study",
+      "imageSrc": null
+    },
+    {
+      "title": "บัณฑิตวิทยาลัย ม.ขอนแก่น ศึกษาดูงานจุฬาฯ แลกเปลี่ยนแนวปฏิบัติบริหารหลักสูตรสหศาสตร์ เชื่อมโยงงานวิจัย สร้างเครือข่ายสู่ความเป็นเลิศ - Khon Kaen University",
+      "link": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE50U2hiUFQzeWhrWGlaMUQtWW91bGpCTUFveGVUaV9jaEMxRHpoaGlGbHJMOS1qSlpLTHJHZzd6cTEzQnBnZlhB?oc=5",
+      "outlet": "มหาวิทยาลัยขอนแก่น (KKU)",
+      "publishedAt": "2026-11-09T08:00:00.000Z",
+      "sourceId": "gs",
+      "category": "บัณฑิตวิทยาลัย",
+      "image": null,
+      "topic": "research",
       "imageSrc": null
     },
     {
