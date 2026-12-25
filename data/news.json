@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-24T22:14:51.441Z",
+  "updatedAt": "2026-12-25T03:30:28.799Z",
   "sources": [
     {
       "id": "med",
@@ -266,17 +266,6 @@
   ],
   "items": [
     {
-      "title": "สมเด็จพระกนิษฐาธิราชเจ้า กรมสมเด็จพระเทพรัตนราชสุดา ฯ สยามบรมราชกุมารี เสด็จพระราชดำเนินแทนพระองค์ ไปในการพระราชทานปริญญาบัตรแก่ผู้สำเร็จการศึกษาจากมหาวิทยาลัยขอนแก่น และมหาวิทยาลัยกาฬสินธุ์ | CH7ON ช่อง 7HD",
-      "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE90dmVYVFFydVg1Y0hrNlRzZGNraFA2ZlBHVi1HUEhJRnFfQUFnOGo0Z01KRDJmZm9uTHJXbVRmZVgxV1k0WDdZc1ZONA?oc=5",
-      "outlet": "ch7.com",
-      "publishedAt": "2026-12-24T13:47:36.000Z",
-      "sourceId": "kku",
-      "category": "มข.",
-      "image": null,
-      "topic": "study",
-      "imageSrc": null
-    },
-    {
       "title": "น้องหงส์ น้องสาว ณเดชน์ รับปริญญานิติศาสตร์ ม.ขอนแก่น ดีกรีเกียรตินิยมอันดับ 1",
       "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE12ZWpfS2xxbnE0WU13VEdHSDVKeTBjSmc5WV9yZmI3WUczb3c1bUVhamcxaG5XbHFYMFQ0aFI3YnF5NVRfUTJURWoyWnd2T3Zt?oc=5",
       "outlet": "Thaiger",
@@ -308,6 +297,28 @@
       "image": "assets/news/55c6ca73f93bf7b6.jpg",
       "topic": "activity",
       "imageSrc": "https://ednet.kku.ac.th/wp-content/uploads/2026/12/Z6X1591-1024x681.jpg"
+    },
+    {
+      "title": "สลด! บัณฑิตวิศวะฯ มข. ขี่ จยย. ซ้อนสามกลับบ้านหลังฉลองรับปริญญา เสียหลักพุ่งชนขอบทาง ดับ 1 สาหัส 1",
+      "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE4xX0dUelBwUUNaVkJ1MzlyUmtvQXo2NGxNdnZtaUd6VXBIV01Fc1kzRE9MWVgzOWV0VFhFTVRDWFgxSExBSkUwRndoVnZQUjEwbG0yTWRnTjVPdkxs?oc=5",
+      "outlet": "ผู้จัดการออนไลน์",
+      "publishedAt": "2026-12-24T04:04:00.000Z",
+      "sourceId": "eng",
+      "category": "คณะวิศวกรรมศาสตร์",
+      "image": null,
+      "topic": "study",
+      "imageSrc": null
+    },
+    {
+      "title": "สมเด็จพระกนิษฐาธิราชเจ้า กรมสมเด็จพระเทพรัตนราชสุดา ฯ สยามบรมราชกุมารี เสด็จฯ แทนพระองค์ พระราชทานปริญญาบัตร แก่ผู้สำเร็จการศึกษาจากมหาวิทยาลัยขอนแก่น ประจำปีพุทธศักราช ๒๕๖๙ (วันแรก) - Khon Kaen University",
+      "link": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE55Z2EyZDZKWUo0dUN4RHVwUXB5MTFUT2ZqZ0RwWHRlVUZsZlEtZC1ZeVhBa3RuWUQ4ejFnTDNNeGd6aHdsczRz?oc=5",
+      "outlet": "มหาวิทยาลัยขอนแก่น (KKU)",
+      "publishedAt": "2026-12-23T07:46:00.000Z",
+      "sourceId": "kku",
+      "category": "มข.",
+      "image": null,
+      "topic": "study",
+      "imageSrc": null
     },
     {
       "title": "ประชาสัมพันธ์ทุนฝึกอบรมและทุนศึกษาต่อต่างประเทศ ประจำปี 2570–2571 (รัฐบาลอินเดียและรัฐบาลจีน)",
@@ -2370,7 +2381,7 @@
       "title": "คณะสหวิทยาการ มข. รุกสร้างเครือข่ายความร่วมมือทางวิชาการในจีน มุ่งพัฒนาและประชาสัมพันธ์หลักสูตร ขยายโอกาสการเรียนรู้ระดับนานาชาติ - Khon Kaen University",
       "link": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE1PNW85b2tMX1lBZEoySVdzWUdZanVjanh6R0xJcHl6WjkxUWFsTGxtVWZEc1Rsb0tYQk9xSGVxWnY4cjdEaW9j?oc=5",
       "outlet": "มหาวิทยาลัยขอนแก่น (KKU)",
-      "publishedAt": "2026-10-27T09:00:17.000Z",
+      "publishedAt": "2026-10-27T07:00:00.000Z",
       "sourceId": "is",
       "category": "คณะสหวิทยาการ (หนองคาย)",
       "image": null,
@@ -4652,17 +4663,6 @@
       "category": "มข.",
       "image": null,
       "topic": "other",
-      "imageSrc": null
-    },
-    {
-      "title": "สาขาวิชาวิทยาศาสตร์สิ่งแวดล้อม คณะวิทยาศาสตร์ มข. ต้อนรับนักศึกษา The Lao American Institute ศึกษาดูงานด้านการจัดการสิ่งแวดล้อม",
-      "link": "https://news.google.com/rss/articles/CBMiR0FVX3lxTFBrQ0wtWkFyMGZiNE5lZnE1VlVPUTI1M2t3STRoeUZPczNrNm9ibVM1cGRzamRWenlPZEEwdVU2LTNkS2pocGdJ?oc=5",
-      "outlet": "มหาวิทยาลัยขอนแก่น (KKU)",
-      "publishedAt": "2026-07-02T07:46:05.000Z",
-      "sourceId": "sci",
-      "category": "คณะวิทยาศาสตร์",
-      "image": null,
-      "topic": "activity",
       "imageSrc": null
     }
   ]
