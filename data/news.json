@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-26T03:29:29.101Z",
+  "updatedAt": "2026-12-26T10:40:17.465Z",
   "sources": [
     {
       "id": "med",
@@ -819,7 +819,7 @@
       "title": "KKBS ผนึกกำลัง อบจ.ขอนแก่น ลงนาม MOU ยกระดับองค์ความรู้ด้านบริหารธุรกิจและบัญชี พร้อมเสริมทักษะผู้ประกอบการยุคดิจิทัลสู่โรงเรียนในสังกัด - Khon Kaen University",
       "link": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE9ybG5EUnZhek1Gajl0bVVad1ZvMnNza2JLWXU2MGVyWGdoN0V1VTBoUG5iT25Od0FUS0NCQU00bDBGUzZfNVVj?oc=5",
       "outlet": "มหาวิทยาลัยขอนแก่น (KKU)",
-      "publishedAt": "2026-12-04T09:07:00.000Z",
+      "publishedAt": "2026-12-04T08:00:00.000Z",
       "sourceId": "kkbs",
       "category": "คณะบริหารธุรกิจและการบัญชี",
       "image": null,
@@ -1366,17 +1366,6 @@
       "imageSrc": null
     },
     {
-      "title": "ศึกษาศาสตร์ มข. เชื่อมความร่วมมือไทย–จีน หารือพัฒนาการเรียนการสอนและวิจัยร่วมกับ Luoyang Vocational College of Science and Technology",
-      "link": "https://news.google.com/rss/articles/CBMiR0FVX3lxTFA2dFpGLXRVdHB0UEF0dExITXRHdzh1bFdEYjRELUtacEttVV9Kc1hKVGNZYzBWNHQyUVhWQTVYVlF5LVdOd0t3?oc=5",
-      "outlet": "มหาวิทยาลัยขอนแก่น (KKU)",
-      "publishedAt": "2026-11-20T08:00:00.000Z",
-      "sourceId": "edu",
-      "category": "คณะศึกษาศาสตร์",
-      "image": null,
-      "topic": "research",
-      "imageSrc": null
-    },
-    {
       "title": "คณะทันตแพทยศาสตร์ มข. ให้การต้อนรับคณะครูและนักเรียนโรงเรียนเบ็ญจะมะมหาราช จังหวัดอุบลราชธานี เยี่ยมชมและเรียนรู้ด้านทันตแพทยศาสตร์ - Khon Kaen University",
       "link": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE9SdklZX2M5NmFPUERpaUxlWGVOWTktMThQWHBHRWd6djJ3ZHRGMjNaMnJSeHlIRGFjaFN6UzhUcHdNTzRDOUsw?oc=5",
       "outlet": "มหาวิทยาลัยขอนแก่น (KKU)",
@@ -1385,6 +1374,17 @@
       "category": "คณะทันตแพทยศาสตร์",
       "image": null,
       "topic": "activity",
+      "imageSrc": null
+    },
+    {
+      "title": "ศึกษาศาสตร์ มข. เชื่อมความร่วมมือไทย–จีน หารือพัฒนาการเรียนการสอนและวิจัยร่วมกับ Luoyang Vocational College of Science and Technology",
+      "link": "https://news.google.com/rss/articles/CBMiR0FVX3lxTFA2dFpGLXRVdHB0UEF0dExITXRHdzh1bFdEYjRELUtacEttVV9Kc1hKVGNZYzBWNHQyUVhWQTVYVlF5LVdOd0t3?oc=5",
+      "outlet": "มหาวิทยาลัยขอนแก่น (KKU)",
+      "publishedAt": "2026-11-20T08:00:00.000Z",
+      "sourceId": "edu",
+      "category": "คณะศึกษาศาสตร์",
+      "image": null,
+      "topic": "research",
       "imageSrc": null
     },
     {
@@ -2103,17 +2103,6 @@
       "imageSrc": null
     },
     {
-      "title": "คณะเภสัชศาสตร์ มข. ร่วมจัด APOPA Workshop เสริมบทบาทเภสัชกรด้านการดูแลผู้ป่วยมะเร็งที่บ้าน การดูแลตนเอง และการป้องกันภาวะแทรกซ้อน - Khon Kaen University",
-      "link": "https://news.google.com/rss/articles/CBMiR0FVX3lxTFBRb2xpbm54ckw3ZHVhNXJaeDJhdWsyTFJTMDVSeEJkQjlrdWo3NDlZbmZCVS11MkNVMDJyM3hMY3RweXNkZ2NN?oc=5",
-      "outlet": "มหาวิทยาลัยขอนแก่น (KKU)",
-      "publishedAt": "2026-11-09T09:44:26.000Z",
-      "sourceId": "pharm",
-      "category": "คณะเภสัชศาสตร์",
-      "image": null,
-      "topic": "activity",
-      "imageSrc": null
-    },
-    {
       "title": "บัณฑิตวิทยาลัย มข. จับมือ สำนักงาน ก.พ.ร. จัดกิจกรรม “เปิดบ้าน นปร.” รุ่นที่ 19 ครั้งแรกในภูมิภาค ปั้นผู้นำการเปลี่ยนแปลงภาครัฐรุ่นใหม่ - Khon Kaen University",
       "link": "https://news.google.com/rss/articles/CBMiR0FVX3lxTFBlNmI0RjJNRGU2ZFMxUENzYngxYUtJdTl6RWVnS3FVSWNBMDllOVpaYXVqdmpZUVJQMjBZZlVWY1NjY21YMVNJ?oc=5",
       "outlet": "มหาวิทยาลัยขอนแก่น (KKU)",
@@ -2133,6 +2122,17 @@
       "category": "มข.",
       "image": null,
       "topic": "scholarship",
+      "imageSrc": null
+    },
+    {
+      "title": "คณะเภสัชศาสตร์ มข. ร่วมจัด APOPA Workshop เสริมบทบาทเภสัชกรด้านการดูแลผู้ป่วยมะเร็งที่บ้าน การดูแลตนเอง และการป้องกันภาวะแทรกซ้อน - Khon Kaen University",
+      "link": "https://news.google.com/rss/articles/CBMiR0FVX3lxTFBRb2xpbm54ckw3ZHVhNXJaeDJhdWsyTFJTMDVSeEJkQjlrdWo3NDlZbmZCVS11MkNVMDJyM3hMY3RweXNkZ2NN?oc=5",
+      "outlet": "มหาวิทยาลัยขอนแก่น (KKU)",
+      "publishedAt": "2026-11-09T08:00:00.000Z",
+      "sourceId": "pharm",
+      "category": "คณะเภสัชศาสตร์",
+      "image": null,
+      "topic": "activity",
       "imageSrc": null
     },
     {
@@ -2392,7 +2392,7 @@
       "title": "คณะเทคโนโลยี มข. เปิดค่ายโอลิมปิกวิชาการ วิทยาศาสตร์โลกและอวกาศ (TESO7) ค่าย 1 ประจำปีการศึกษา 2569 มุ่งพัฒนาศักยภาพเยาวชนอีสานสู่เวทีระดับชาติและนานาชาติ - Khon Kaen University",
       "link": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE1IcE5WUk0zcmZ3WjgwNURTWlZtVnFqZEMzTWQ0Q0JmY2NORGdSclc0Tzk4ejM1VUZBSGZwUnY1RnJ1TXBwU29z?oc=5",
       "outlet": "มหาวิทยาลัยขอนแก่น (KKU)",
-      "publishedAt": "2026-10-29T04:30:19.000Z",
+      "publishedAt": "2026-10-29T07:00:00.000Z",
       "sourceId": "tech",
       "category": "คณะเทคโนโลยี",
       "image": null,
@@ -4501,23 +4501,23 @@
       "imageSrc": "https://ednet.kku.ac.th/wp-content/uploads/2026/07/1138171-1024x683.jpg"
     },
     {
-      "title": "คณะวิทยาศาสตร์ มข. จัดอบรม “SC MC 2026” พัฒนาทักษะพิธีกรมืออาชีพ สร้างนักสื่อสารรุ่นใหม่ พร้อมเฟ้นหาสุดยอด MC ดาวรุ่ง",
-      "link": "https://news.google.com/rss/articles/CBMiR0FVX3lxTFBMRlhYTVgyaVJCV2Q5NldFZzhNemNaS1VvMUctckF1bmY5czRmYkxKMzFUTmNWd1o3dGNhekxMQWZBanNMUVNR?oc=5",
-      "outlet": "มหาวิทยาลัยขอนแก่น (KKU)",
-      "publishedAt": "2026-07-20T07:00:00.000Z",
-      "sourceId": "sci",
-      "category": "คณะวิทยาศาสตร์",
-      "image": null,
-      "topic": "activity",
-      "imageSrc": null
-    },
-    {
       "title": "คณะเกษตรศาสตร์ มข. ต้อนรับคณะศึกษาดูงานจากมหาวิทยาลัยนครพนม แลกเปลี่ยนแนวทางพัฒนานักศึกษา เสริมสร้างเครือข่ายความร่วมมือ - Khon Kaen University",
       "link": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE9wZ3UxVUYyeE9DbEJaY0hVNHgzeUFFQTFwU2IzU0ptY3VDVWlGQS03aWdyQ0lIWWUyLUdrMng4SDgtakN6dERj?oc=5",
       "outlet": "มหาวิทยาลัยขอนแก่น (KKU)",
       "publishedAt": "2026-07-20T07:00:00.000Z",
       "sourceId": "agri",
       "category": "คณะเกษตรศาสตร์",
+      "image": null,
+      "topic": "activity",
+      "imageSrc": null
+    },
+    {
+      "title": "คณะวิทยาศาสตร์ มข. จัดอบรม “SC MC 2026” พัฒนาทักษะพิธีกรมืออาชีพ สร้างนักสื่อสารรุ่นใหม่ พร้อมเฟ้นหาสุดยอด MC ดาวรุ่ง",
+      "link": "https://news.google.com/rss/articles/CBMiR0FVX3lxTFBMRlhYTVgyaVJCV2Q5NldFZzhNemNaS1VvMUctckF1bmY5czRmYkxKMzFUTmNWd1o3dGNhekxMQWZBanNMUVNR?oc=5",
+      "outlet": "มหาวิทยาลัยขอนแก่น (KKU)",
+      "publishedAt": "2026-07-20T07:00:00.000Z",
+      "sourceId": "sci",
+      "category": "คณะวิทยาศาสตร์",
       "image": null,
       "topic": "activity",
       "imageSrc": null
