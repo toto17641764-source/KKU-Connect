@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-25T22:23:47.901Z",
+  "updatedAt": "2026-12-26T03:29:29.101Z",
   "sources": [
     {
       "id": "med",
@@ -1579,8 +1579,8 @@
       "link": "https://news.google.com/rss/articles/CBMihwdBVV95cUxOaHJLZ2taTmZXampKc25ObGZfNF9GRVlxeXBGdEFVd2RWaGViRjdmN2ttNWd5RFJwWklGNHN6UFJnNTU2UTRYbTVvOElxRTJURklEYlJLcGY0Yl80dkoxTTRjUUNYZ29nVF91aDcwazlYUWYyQmdwYXNWUVlOcjZXSS1ReGRSNGxkZE1USFpERm90dHg1Z0Y5Zm5UMjUzekpfRF9QNHpoVndPS25TOFBrU0NKa2JRdlJGR0MwSXZrNzZrRFJuem1SUVY1amV1ME1FOFpSQVZCUTJjUjFJQkJ0TEpLc1g1bGY2TC1TTHdMOWcwY0RZczBuaFQ3SUkyRWxaVWdvVHE3WDFEV0dtSzhHN3lTWWpCeWVZQmlqR1VMWGFIeFdGZkF5Mk8zS3JiMXV1emtFSU9walczUklSbjQ3bEF0T0NUUTNRTFlwemU1Z1BsTmhLM29ZczVERDF2Ti12RzNYTGZDQ2toMXNzazNtY0k0cW9ZaThiZ2s4N3A0T2V1Unp3UERtTkxHYkwtcC1UMmNUanMwd1M0U0ZwVnJHUlRISWZWbDhlQkFkUlIzb200SDNaYXJQc0hxT0RsRUpyM3FwZGtNTmZwUVMwUDl3VXNreGdrenR6S0hYbWl6TER1cm1DYWNYVUpXNkw4d3AxZzRfQzhRdVJpTE5sa3ozY1B5bE5CUVdPejdybENqVlNjVnRNTlRtZlhZMVhIemlNVTZzQXQwdEcxRS1PcUtfakNFdzVXdE81bXk4TGVSSDB0MzR0Y05BUkpBWk04VEJMNnYwMkFuc0xmRHBEMThFTHZ0XzRpaUp2X0c4MnFSdXViWm5CZmkwSzBkNWtVRXR1aHlCdThOX1cwU3VRa3Q4LXAxZjM5NnpwUFVXSTIydEZPcjIyanJNRFhjSzBIN1lUM2FsUG15OWUwbUx1a0hWYkFjUjBTTkE5MjEtUnhZQ1BwSjNOR3NtWU5uTFdManpYQjRUdDdQRnlNa193eEhPdlFyT0NUd0cyX2FZUlRFX1B4TGNrNUNwRnVRaGxLdklpcy00VWJYems1RTNrQkFkREFTNjY4YWxTVTd3U1NtdmxEbW90YjBRMGJrb2JUbGh3djBtRVZwYXBtS3JuelhWc1ZRYjFERFFacnk1X25BeXNjSFQ1WWlRbnQ1QnpiTU90d0R1ZXlLb0pqTEw2T0lkUUlPTEVFdm8?oc=5",
       "outlet": "Facebook",
       "publishedAt": "2026-11-16T08:00:00.000Z",
-      "sourceId": "med",
-      "category": "คณะแพทยศาสตร์",
+      "sourceId": "pharm",
+      "category": "คณะเภสัชศาสตร์",
       "image": null,
       "topic": "other",
       "imageSrc": null
@@ -3632,6 +3632,17 @@
       "imageSrc": null
     },
     {
+      "title": "🥈 นักเรียนสาธิต มข. คว้าเหรียญเงิน WICO 2026 จากผลงาน “NutriDigest-AI” เวทีสิ่งประดิษฐ์นานาชาติ",
+      "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE01b3M2Nm5kNWdHSl9mbFVYYkJqbWRzeHNJNGt5ZS1oUjJWMS1MZDgtSzhKb0NjVVVGMlZyRmdYa1FZT3NLRUZWV3FsX0xCcUJUNjUwNg?oc=5",
+      "outlet": "ขอนแก่นลิงก์ Khon Kaen Link",
+      "publishedAt": "2026-08-31T07:00:00.000Z",
+      "sourceId": "pharm",
+      "category": "คณะเภสัชศาสตร์",
+      "image": null,
+      "topic": "research",
+      "imageSrc": null
+    },
+    {
       "title": "KKBS เรียนรู้ธุรกิจจริง ผ่านกิจกรรม “Next Gen Upskills: Business Inspiration & Study Visit” จุดประกายแรงบันดาลใจรุ่นพี่สู่รุ่นน้อง",
       "link": "https://kkbs.kku.ac.th/insight-kkbs/33472/",
       "outlet": "เว็บไซต์คณะ",
@@ -4650,17 +4661,6 @@
       "publishedAt": "2026-07-07T05:18:25.000Z",
       "sourceId": "dent",
       "category": "คณะทันตแพทยศาสตร์",
-      "image": null,
-      "topic": "activity",
-      "imageSrc": null
-    },
-    {
-      "title": "คณะศึกษาศาสตร์ มข. ร่วมพัฒนาคุณภาพชีวิตผู้สูงอายุ ผ่านกิจกรรม “ศิลปะเพื่อชีวิตยืนยาว”",
-      "link": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE9sa2hXSDJydTN2T2s1YnZhLTJFU2xsMnZvRFI2NlNncWstTE5IbnBRZmE1YURtSjF5VXM5c0ptY2QtOGRVSzNz?oc=5",
-      "outlet": "มหาวิทยาลัยขอนแก่น (KKU)",
-      "publishedAt": "2026-07-06T07:00:00.000Z",
-      "sourceId": "edu",
-      "category": "คณะศึกษาศาสตร์",
       "image": null,
       "topic": "activity",
       "imageSrc": null
