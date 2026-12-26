@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-26T10:40:17.465Z",
+  "updatedAt": "2026-12-26T17:00:07.630Z",
   "sources": [
     {
       "id": "med",
@@ -681,17 +681,6 @@
       "category": "มข.",
       "image": null,
       "topic": "study",
-      "imageSrc": null
-    },
-    {
-      "title": "ช่างคึด ครั้งที่ 18 กลับมาแล้ว! ยกเสน่ห์อีสานบ้านนามาเติมสีสันให้เทศกาลอาร์ตสุดม่วนของชาวสถาปัตย์ มข.",
-      "link": "https://news.google.com/rss/articles/CBMiygJBVV95cUxQTnlTanF4OTRqbjhobGVHVVlSRXhmNW9lOUhhamlLcnBGZ1BocURLTkRRY1R3aVJkTHRYNzM3b19ia2NZN3BtV1NYUmZWT3BTUG1KQVBFb2pvMVVkdUJ3N040Z05xZHR3M0o5ajdKR2gtYzBkVU9zbjhEZDBjRGlyeGdfS1dSdDRvN1EzdHhrbFdQM3NHeExCU1ZiM2pnRlIwWXlUdTh2R2dLM3o5cHF1U3FtVnVVQ0NrLTZWaHhHZmh1b1NwdGVhSjBFZ1hka3dJSFNHWXhrR19JZl9fYTlQeS1VTWZZeC1Oa0FtU1p5VE1heTg2MTAtWlExd29HajZycEtLWjgyVGU0QlBTdWgwVzRhMUtPSEw5UEE5ZHRCa20zbjdxa0YwVDZheEpldlcyNkl1Z0ZYcC13ZWRDUFFqOHV4cnp4ZmFmU2c?oc=5",
-      "outlet": "มหาวิทยาลัยขอนแก่น (KKU)",
-      "publishedAt": "2026-12-11T08:00:00.000Z",
-      "sourceId": "arch",
-      "category": "คณะสถาปัตยกรรมศาสตร์",
-      "image": null,
-      "topic": "activity",
       "imageSrc": null
     },
     {
@@ -1674,17 +1663,6 @@
       "imageSrc": null
     },
     {
-      "title": "คณะเกษตรศาสตร์ มข. จัดค่ายอาสาพัฒนาและเผยแพร่วิชาการเกษตร นำความรู้สู่ชุมชน สร้างจิตอาสาและเรียนรู้วิถีชีวิตท้องถิ่น - Khon Kaen University",
-      "link": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE1HVFFRY1l3NVVFWEpoMlNBUXBleEZ6Qkxud1V2WFBoMU9mdTN6NlNrT0Jfd1JXYVBUS0ZXWGR3bHJYejUzSGtz?oc=5",
-      "outlet": "มหาวิทยาลัยขอนแก่น (KKU)",
-      "publishedAt": "2026-11-13T08:00:00.000Z",
-      "sourceId": "agri",
-      "category": "คณะเกษตรศาสตร์",
-      "image": null,
-      "topic": "activity",
-      "imageSrc": null
-    },
-    {
       "title": "คณะเภสัชศาสตร์ มข. นำนักศึกษา 7 คน ร่วมโครงการแลกเปลี่ยนระยะสั้น ณ University of Toyama ประเทศญี่ปุ่น",
       "link": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE80MjNhN0dXdXNqTG9Rd19VWm96YW5UODRBR2M0MlFyNUdPUnc4S0NtN3ljR0VoLTZjU1duN1MtSkl2Y2d4a29N?oc=5",
       "outlet": "มหาวิทยาลัยขอนแก่น (KKU)",
@@ -1704,6 +1682,17 @@
       "category": "คณะเทคโนโลยี",
       "image": null,
       "topic": "research",
+      "imageSrc": null
+    },
+    {
+      "title": "คณะเกษตรศาสตร์ มข. จัดค่ายอาสาพัฒนาและเผยแพร่วิชาการเกษตร นำความรู้สู่ชุมชน สร้างจิตอาสาและเรียนรู้วิถีชีวิตท้องถิ่น - Khon Kaen University",
+      "link": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE1HVFFRY1l3NVVFWEpoMlNBUXBleEZ6Qkxud1V2WFBoMU9mdTN6NlNrT0Jfd1JXYVBUS0ZXWGR3bHJYejUzSGtz?oc=5",
+      "outlet": "มหาวิทยาลัยขอนแก่น (KKU)",
+      "publishedAt": "2026-11-13T08:00:00.000Z",
+      "sourceId": "agri",
+      "category": "คณะเกษตรศาสตร์",
+      "image": null,
+      "topic": "activity",
       "imageSrc": null
     },
     {
@@ -3742,17 +3731,6 @@
       "imageSrc": null
     },
     {
-      "title": "สถาปัตย์ มข.เปิดรับสมัคร Short Course อบรมระยะสั้น หัวข้อ ลายเส้นดินสอ 1-2-Tree",
-      "link": "https://news.google.com/rss/articles/CBMixwJBVV95cUxQcmJLcGU1anZMX3dDakoxUThLNE5SMGR1QXRtajZsOFhXdjJ1TDJZT2tVcFJvY0dWTUIyektSYjVOcUtjelN5Qms5bUZ3STNSWVBacUxDcDVORnNKd09YN1FGN2t3UFZFcDNjNjFDRVVqWmpORHJBUE05MlFvb3l2LXpNT0Z4XzJQRDVvSmVPRHRxdXVqdDc2VUxhTFVoMzdJWWtvY0hDWmg1OXpoM2ktSS1mcHAtNzdHU01idmpQUFd4YXdjZnYtS3NmaUU1OWZzS0NETmJ5UllKUDdMSUVZT0hHYkJfOVRaUnZvVVVsaU1EY3pERmxad2hvUkxwWGFDdGx5cXZhV1R5ZEthU3hSRXVTXzZRemdia1ZYOENRTC1VdFFDZkF1MlBhbGZad0tzUEtad2EzTEd2eWkyTm42Y3NlNHhFcTA?oc=5",
-      "outlet": "มหาวิทยาลัยขอนแก่น (KKU)",
-      "publishedAt": "2026-08-22T07:00:00.000Z",
-      "sourceId": "arch",
-      "category": "คณะสถาปัตยกรรมศาสตร์",
-      "image": null,
-      "topic": "study",
-      "imageSrc": null
-    },
-    {
       "title": "หลักสูตรสถิติและวิทยาการข้อมูล คณะวิทยาศาสตร์ มข. คว้าผลประเมิน AUN-QA ระดับ 4",
       "link": "https://sc.kku.ac.th/program/121757/",
       "outlet": "เว็บไซต์คณะ",
@@ -4215,17 +4193,6 @@
       "imageSrc": null
     },
     {
-      "title": "คณะสหวิทยาการ มข. จับมือ HEX ออสเตรเลีย จัดการแข่งขัน ISKKU x HEX Agri-Innovation Challenge 2026 คิดค้นผลิตภัณฑ์สารสกัดจากสับปะรดสู่ไอเดียเปลี่ยนโลก - Khon Kaen University",
-      "link": "https://news.google.com/rss/articles/CBMiR0FVX3lxTFBwZ25TT2l3UnludWlOeWNWN2tpMFNVOGRWdmV5WlVNVm40bWpTcXBQYW9keUhlVXBxbjN0SHh6WEs5T2czR0JV?oc=5",
-      "outlet": "มหาวิทยาลัยขอนแก่น (KKU)",
-      "publishedAt": "2026-07-31T10:21:28.000Z",
-      "sourceId": "is",
-      "category": "คณะสหวิทยาการ (หนองคาย)",
-      "image": null,
-      "topic": "activity",
-      "imageSrc": null
-    },
-    {
       "title": "คณะศึกษาศาสตร์ มข. ร่วมกับ สพป.ขอนแก่น เขต 1 และ สพป.สกลนคร เขต 2 จัดประกวดผลงาน “Best Practice: ครูต้นแบบนวัตกรรม” มุ่งขับเคลื่อนสมรรถนะการอ่าน เขียน และคิดขั้นสูง - Khon Kaen University",
       "link": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE94M1MwUnJIWEJyVlp3SXVLZW5sdnFKWFpSM05fNHNZUmhPdWZCLVpVQUlKMnZPVmxVVDFpTHAxUWRRYy1pZENn?oc=5",
       "outlet": "มหาวิทยาลัยขอนแก่น (KKU)",
@@ -4245,6 +4212,17 @@
       "category": "คณะแพทยศาสตร์",
       "image": null,
       "topic": "study",
+      "imageSrc": null
+    },
+    {
+      "title": "คณะสหวิทยาการ มข. จับมือ HEX ออสเตรเลีย จัดการแข่งขัน ISKKU x HEX Agri-Innovation Challenge 2026 คิดค้นผลิตภัณฑ์สารสกัดจากสับปะรดสู่ไอเดียเปลี่ยนโลก - Khon Kaen University",
+      "link": "https://news.google.com/rss/articles/CBMiR0FVX3lxTFBwZ25TT2l3UnludWlOeWNWN2tpMFNVOGRWdmV5WlVNVm40bWpTcXBQYW9keUhlVXBxbjN0SHh6WEs5T2czR0JV?oc=5",
+      "outlet": "มหาวิทยาลัยขอนแก่น (KKU)",
+      "publishedAt": "2026-07-31T07:00:00.000Z",
+      "sourceId": "is",
+      "category": "คณะสหวิทยาการ (หนองคาย)",
+      "image": null,
+      "topic": "activity",
       "imageSrc": null
     },
     {
@@ -4501,23 +4479,23 @@
       "imageSrc": "https://ednet.kku.ac.th/wp-content/uploads/2026/07/1138171-1024x683.jpg"
     },
     {
-      "title": "คณะเกษตรศาสตร์ มข. ต้อนรับคณะศึกษาดูงานจากมหาวิทยาลัยนครพนม แลกเปลี่ยนแนวทางพัฒนานักศึกษา เสริมสร้างเครือข่ายความร่วมมือ - Khon Kaen University",
-      "link": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE9wZ3UxVUYyeE9DbEJaY0hVNHgzeUFFQTFwU2IzU0ptY3VDVWlGQS03aWdyQ0lIWWUyLUdrMng4SDgtakN6dERj?oc=5",
-      "outlet": "มหาวิทยาลัยขอนแก่น (KKU)",
-      "publishedAt": "2026-07-20T07:00:00.000Z",
-      "sourceId": "agri",
-      "category": "คณะเกษตรศาสตร์",
-      "image": null,
-      "topic": "activity",
-      "imageSrc": null
-    },
-    {
       "title": "คณะวิทยาศาสตร์ มข. จัดอบรม “SC MC 2026” พัฒนาทักษะพิธีกรมืออาชีพ สร้างนักสื่อสารรุ่นใหม่ พร้อมเฟ้นหาสุดยอด MC ดาวรุ่ง",
       "link": "https://news.google.com/rss/articles/CBMiR0FVX3lxTFBMRlhYTVgyaVJCV2Q5NldFZzhNemNaS1VvMUctckF1bmY5czRmYkxKMzFUTmNWd1o3dGNhekxMQWZBanNMUVNR?oc=5",
       "outlet": "มหาวิทยาลัยขอนแก่น (KKU)",
       "publishedAt": "2026-07-20T07:00:00.000Z",
       "sourceId": "sci",
       "category": "คณะวิทยาศาสตร์",
+      "image": null,
+      "topic": "activity",
+      "imageSrc": null
+    },
+    {
+      "title": "คณะเกษตรศาสตร์ มข. ต้อนรับคณะศึกษาดูงานจากมหาวิทยาลัยนครพนม แลกเปลี่ยนแนวทางพัฒนานักศึกษา เสริมสร้างเครือข่ายความร่วมมือ - Khon Kaen University",
+      "link": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE9wZ3UxVUYyeE9DbEJaY0hVNHgzeUFFQTFwU2IzU0ptY3VDVWlGQS03aWdyQ0lIWWUyLUdrMng4SDgtakN6dERj?oc=5",
+      "outlet": "มหาวิทยาลัยขอนแก่น (KKU)",
+      "publishedAt": "2026-07-20T07:00:00.000Z",
+      "sourceId": "agri",
+      "category": "คณะเกษตรศาสตร์",
       "image": null,
       "topic": "activity",
       "imageSrc": null
@@ -4661,6 +4639,28 @@
       "publishedAt": "2026-07-07T05:18:25.000Z",
       "sourceId": "dent",
       "category": "คณะทันตแพทยศาสตร์",
+      "image": null,
+      "topic": "activity",
+      "imageSrc": null
+    },
+    {
+      "title": "สมาคมสหประชาชาติแห่งประเทศไทย เยือนวิทยาลัยนานาชาติ มข. ให้ความรู้เรื่องสหประชาชาติแก่นักศึกษา ฉลองโอกาสครบ 80 ปี การเป็นสมาชิกสหประชาชาติของประเทศไทย - Khon Kaen University",
+      "link": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE0zMmNuUmdsRDJUeUx5RjdhblB6RzlzS2M0c0lUSmNGR3Zpd0Q1M3BrTjFyNTJnQnBhbWktWFZaRWYzTXJmRzkw?oc=5",
+      "outlet": "มหาวิทยาลัยขอนแก่น (KKU)",
+      "publishedAt": "2026-07-06T07:00:00.000Z",
+      "sourceId": "ic",
+      "category": "วิทยาลัยนานาชาติ",
+      "image": null,
+      "topic": "activity",
+      "imageSrc": null
+    },
+    {
+      "title": "สาขาวิชาวิทยาศาสตร์สิ่งแวดล้อม คณะวิทยาศาสตร์ มข. ต้อนรับนักศึกษา The Lao American Institute ศึกษาดูงานด้านการจัดการสิ่งแวดล้อม",
+      "link": "https://news.google.com/rss/articles/CBMiR0FVX3lxTFBrQ0wtWkFyMGZiNE5lZnE1VlVPUTI1M2t3STRoeUZPczNrNm9ibVM1cGRzamRWenlPZEEwdVU2LTNkS2pocGdJ?oc=5",
+      "outlet": "มหาวิทยาลัยขอนแก่น (KKU)",
+      "publishedAt": "2026-07-02T07:00:00.000Z",
+      "sourceId": "sci",
+      "category": "คณะวิทยาศาสตร์",
       "image": null,
       "topic": "activity",
       "imageSrc": null
