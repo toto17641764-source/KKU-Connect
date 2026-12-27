@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-27T01:04:03.169Z",
+  "updatedAt": "2026-12-27T07:52:55.013Z",
   "sources": [
     {
       "id": "med",
@@ -266,6 +266,28 @@
   ],
   "items": [
     {
+      "title": "คณะวิทยาศาสตร์ มข. เปิดห้อง LAB ต้อนรับนักเรียน 3 โรงเรียน จุดประกายการเรียนรู้ด้านวิทยาศาสตร์",
+      "link": "https://sc.kku.ac.th/trainingnews/stdlab/136244/",
+      "outlet": "เว็บไซต์คณะ",
+      "publishedAt": "2026-12-27T03:50:34.000Z",
+      "sourceId": "sci",
+      "category": "คณะวิทยาศาสตร์",
+      "image": null,
+      "topic": "activity",
+      "imageSrc": null
+    },
+    {
+      "title": "มข. เชิญจิตอาสาบริจาคโลหิต 28 ธันวาคม 2569 ณ อาคารสิริคุณากร",
+      "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9zZ0tzR1NLSTFDUmpPOGhpdl9PRXl0Y0hKUWkyYm50RlBCWE1LRzNFWl9WZ1ZteDZ2NkE5bl93X3BUbUVWM0ptTkNRcGR6ZzZta2l3UVhNZFpkblV5VGVXQll1V1FhaG5SeWJBeEFNYXdUMm9h?oc=5",
+      "outlet": "ขอนแก่นลิงก์ Khon Kaen Link",
+      "publishedAt": "2026-12-27T02:18:06.000Z",
+      "sourceId": "kku",
+      "category": "มข.",
+      "image": null,
+      "topic": "activity",
+      "imageSrc": null
+    },
+    {
       "title": "ศึกษาศาสตร์ มข. ร่วมแสดงความยินดีบัณฑิตครูภาษาจีน เข้าประสาทปริญญาบัตรของมหาวิทยาลัยเซาท์เวสต์ ภายใต้ความร่วมมือหลักสูตรสองปริญญาไทย–จีน",
       "link": "https://ednet.kku.ac.th/news/21929/",
       "outlet": "เว็บไซต์คณะ",
@@ -296,6 +318,17 @@
       "category": "คณะวิทยาศาสตร์",
       "image": null,
       "topic": "scholarship",
+      "imageSrc": null
+    },
+    {
+      "title": "สมเด็จพระกนิษฐาธิราชเจ้า กรมสมเด็จพระเทพรัตนราชสุดา ฯ สยามบรมราชกุมารี เสด็จพระราชดำเนินแทนพระองค์ ไปในการพระราชทานปริญญาบัตรแก่ผู้สำเร็จการศึกษาจากมหาวิทยาลัยขอนแก่น และมหาวิทยาลัยกาฬสินธุ์ | CH7ON ช่อง 7HD",
+      "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9McjVGYTFKR2VYNjJNbF9hdEFVdFVuNWFKMm9BZ2xaZjJBQ3o3TFRTZWdiNHhNM0Z0Y0x4U3QxNUJDa0VRWWxZTlV4SQ?oc=5",
+      "outlet": "ch7.com",
+      "publishedAt": "2026-12-24T13:47:36.000Z",
+      "sourceId": "kku",
+      "category": "มข.",
+      "image": null,
+      "topic": "study",
       "imageSrc": null
     },
     {
@@ -338,17 +371,6 @@
       "publishedAt": "2026-12-24T04:04:00.000Z",
       "sourceId": "eng",
       "category": "คณะวิศวกรรมศาสตร์",
-      "image": null,
-      "topic": "study",
-      "imageSrc": null
-    },
-    {
-      "title": "สมเด็จพระกนิษฐาธิราชเจ้า กรมสมเด็จพระเทพรัตนราชสุดา ฯ สยามบรมราชกุมารี เสด็จฯ แทนพระองค์ พระราชทานปริญญาบัตร แก่ผู้สำเร็จการศึกษาจากมหาวิทยาลัยขอนแก่น ประจำปีพุทธศักราช ๒๕๖๙ (วันแรก) - Khon Kaen University",
-      "link": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE55Z2EyZDZKWUo0dUN4RHVwUXB5MTFUT2ZqZ0RwWHRlVUZsZlEtZC1ZeVhBa3RuWUQ4ejFnTDNNeGd6aHdsczRz?oc=5",
-      "outlet": "มหาวิทยาลัยขอนแก่น (KKU)",
-      "publishedAt": "2026-12-23T07:46:00.000Z",
-      "sourceId": "kku",
-      "category": "มข.",
       "image": null,
       "topic": "study",
       "imageSrc": null
@@ -610,7 +632,7 @@
       "title": "คณะเทคโนโลยี มข. หารือแนวทางความร่วมมือกับ ยูนิค เอ็นจิเนียริ่ง แอนด์ คอนสตรัคชั่น เชื่อมนักศึกษาสู่โอกาสการทำงานจริง - Khon Kaen University",
       "link": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE1HQTBpMDRxRzhkSERDN2M0NE84bXhxVTQ5SmJNR1R3SGthVEpLMFZ5OXhQamRHY1hxbkFvbTdfMjN0MTEwYWI0?oc=5",
       "outlet": "มหาวิทยาลัยขอนแก่น (KKU)",
-      "publishedAt": "2026-12-15T07:41:15.000Z",
+      "publishedAt": "2026-12-15T07:23:00.000Z",
       "sourceId": "tech",
       "category": "คณะเทคโนโลยี",
       "image": null,
@@ -4639,28 +4661,6 @@
       "publishedAt": "2026-07-09T07:00:00.000Z",
       "sourceId": "edu",
       "category": "คณะศึกษาศาสตร์",
-      "image": null,
-      "topic": "activity",
-      "imageSrc": null
-    },
-    {
-      "title": "นักศึกษาคณะวิทยาศาสตร์ มข. คว้า 3 รางวัล Best Oral Presentation Award จากเวทีนานาชาติ IUMRS-ICEM 2026",
-      "link": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE54eGM2S3h4SURfenlpTXVZZEY1VFVMeGtQSnBkckxzelc5RnNZWlo4YU1xY1pRRV93M1c3UXRyODdJT1hqWjE0?oc=5",
-      "outlet": "มหาวิทยาลัยขอนแก่น (KKU)",
-      "publishedAt": "2026-07-09T04:55:13.000Z",
-      "sourceId": "sci",
-      "category": "คณะวิทยาศาสตร์",
-      "image": null,
-      "topic": "activity",
-      "imageSrc": null
-    },
-    {
-      "title": "โรงพยาบาลทันตกรรม คณะทันตแพทยศาสตร์ มข. จัดอบรมการปฐมพยาบาลและฟื้นคืนชีพระดับเบื้องต้น เสริมทักษะรับมือภาวะฉุกเฉิน - Khon Kaen University",
-      "link": "https://news.google.com/rss/articles/CBMiR0FVX3lxTFA4QWVOMDVCYlRlODgtOTVmOEVGaXY2Ung3alc4QTlsREdLS2FnX1NFMVBrZ19RNDFfaUdtaHJ3TUhaVWNPU1lJ?oc=5",
-      "outlet": "มหาวิทยาลัยขอนแก่น (KKU)",
-      "publishedAt": "2026-07-07T05:18:25.000Z",
-      "sourceId": "dent",
-      "category": "คณะทันตแพทยศาสตร์",
       "image": null,
       "topic": "activity",
       "imageSrc": null
