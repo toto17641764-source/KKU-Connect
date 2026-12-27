@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-26T21:07:23.425Z",
+  "updatedAt": "2026-12-27T01:04:03.169Z",
   "sources": [
     {
       "id": "med",
@@ -3437,7 +3437,7 @@
       "title": "คณะเกษตรศาสตร์ มข. ให้การต้อนรับคณาจารย์และนักศึกษาจาก University of the Ryukyus ประเทศญี่ปุ่น",
       "link": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE1ycVZ0VzBqR1BOWUUtYXJDSGtlTHExRGgzOFVBZmhiLXJPSEIzNjNqc0ZWVHNZTzNsbjR0cmlPbXFEeV9oWDdB?oc=5",
       "outlet": "มหาวิทยาลัยขอนแก่น (KKU)",
-      "publishedAt": "2026-09-08T02:59:37.000Z",
+      "publishedAt": "2026-09-08T07:00:00.000Z",
       "sourceId": "agri",
       "category": "คณะเกษตรศาสตร์",
       "image": null,
@@ -4512,6 +4512,17 @@
       "imageSrc": null
     },
     {
+      "title": "คณะเกษตรศาสตร์ มข. ต้อนรับคณะศึกษาดูงานจากมหาวิทยาลัยนครพนม แลกเปลี่ยนแนวทางพัฒนานักศึกษา เสริมสร้างเครือข่ายความร่วมมือ - Khon Kaen University",
+      "link": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE9wZ3UxVUYyeE9DbEJaY0hVNHgzeUFFQTFwU2IzU0ptY3VDVWlGQS03aWdyQ0lIWWUyLUdrMng4SDgtakN6dERj?oc=5",
+      "outlet": "มหาวิทยาลัยขอนแก่น (KKU)",
+      "publishedAt": "2026-07-20T07:00:00.000Z",
+      "sourceId": "agri",
+      "category": "คณะเกษตรศาสตร์",
+      "image": null,
+      "topic": "activity",
+      "imageSrc": null
+    },
+    {
       "title": "KKBS เปิดบ้านแนะแนวเส้นทางการศึกษาต่อรั้วมหาวิทยาลัย สานฝันเยาวชนสู่ผู้ประกอบการ-นักธุรกิจรุ่นใหม่ ผ่านกิจกรรม “KKBS OPEN HOUSE 2026”",
       "link": "https://kkbs.kku.ac.th/insight-kkbs/33034/",
       "outlet": "เว็บไซต์คณะ",
@@ -4521,17 +4532,6 @@
       "image": "assets/news/9abee0f7df74ab2c.jpg",
       "topic": "activity",
       "imageSrc": "https://kkbs.kku.ac.th/wp/wp-content/uploads/2026/07/16072026-kkbs-open-house-2026--319-1024x682.jpg"
-    },
-    {
-      "title": "คณะเกษตรศาสตร์ มข. ต้อนรับคณะศึกษาดูงานจากมหาวิทยาลัยนครพนม แลกเปลี่ยนแนวทางพัฒนานักศึกษา เสริมสร้างเครือข่ายความร่วมมือ - Khon Kaen University",
-      "link": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE9wZ3UxVUYyeE9DbEJaY0hVNHgzeUFFQTFwU2IzU0ptY3VDVWlGQS03aWdyQ0lIWWUyLUdrMng4SDgtakN6dERj?oc=5",
-      "outlet": "มหาวิทยาลัยขอนแก่น (KKU)",
-      "publishedAt": "2026-07-20T03:17:43.000Z",
-      "sourceId": "agri",
-      "category": "คณะเกษตรศาสตร์",
-      "image": null,
-      "topic": "activity",
-      "imageSrc": null
     },
     {
       "title": "โรงพยาบาลขอนแก่น ต้อนรับคณะศึกษาดูงาน จากคณะเภสัชศาสตร์ มหาวิทยาลัยขอนแก่น และนักศึกษาชาวต่างชาติ จากประเทศญี่ปุ่น และประเทศกัมพูชา",
