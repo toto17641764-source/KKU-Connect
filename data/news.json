@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-28T01:44:49.117Z",
+  "updatedAt": "2026-12-28T08:54:45.466Z",
   "sources": [
     {
       "id": "med",
@@ -1256,17 +1256,6 @@
       "imageSrc": null
     },
     {
-      "title": "นาฏศิลป์ มข. ก้าวสู่เวทีนานาชาติ ยกระดับศักยภาพนักศึกษา สร้างเครือข่ายศิลปวัฒนธรรมไทย–จีน",
-      "link": "https://news.google.com/rss/articles/CBMiR0FVX3lxTFBRejBMUHZ4T0xJcGtVQWF1YmR5OTdLUXczaVVvM1NuTWdhUVhRckFvSGxUZk9JUW9nME1PSVMtbFNEbWs1dFNR?oc=5",
-      "outlet": "มหาวิทยาลัยขอนแก่น (KKU)",
-      "publishedAt": "2026-11-23T08:00:00.000Z",
-      "sourceId": "fa",
-      "category": "คณะศิลปกรรมศาสตร์",
-      "image": null,
-      "topic": "other",
-      "imageSrc": null
-    },
-    {
       "title": "คณะวิศวกรรมศาสตร์ มข. รับอาจารย์ AI–Cybersecurity เลข 92222 วุฒิ ป.เอก ปิด 11 ม.ค. 2570",
       "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPc2JYMmlZRVNyem1Db2szaUtXRm9ZTXFCRmxqalhIZ29yaE0tMlJXaXVJVGtyYm5VVVItS3VHZklnYkR0eFkydE9zSEtWWVhoUTlweXE0YzgwUTlKNTV4QjBscmRGeHk5MGEtZWVwREJJcTZxMVh4QjQxb1ZRM1l3SHhQSnpKN1pRUkE?oc=5",
       "outlet": "ขอนแก่นลิงก์ Khon Kaen Link",
@@ -1275,6 +1264,17 @@
       "category": "คณะสัตวแพทยศาสตร์",
       "image": null,
       "topic": "study",
+      "imageSrc": null
+    },
+    {
+      "title": "นาฏศิลป์ มข. ก้าวสู่เวทีนานาชาติ ยกระดับศักยภาพนักศึกษา สร้างเครือข่ายศิลปวัฒนธรรมไทย–จีน",
+      "link": "https://news.google.com/rss/articles/CBMiR0FVX3lxTFBRejBMUHZ4T0xJcGtVQWF1YmR5OTdLUXczaVVvM1NuTWdhUVhRckFvSGxUZk9JUW9nME1PSVMtbFNEbWs1dFNR?oc=5",
+      "outlet": "มหาวิทยาลัยขอนแก่น (KKU)",
+      "publishedAt": "2026-11-23T08:00:00.000Z",
+      "sourceId": "fa",
+      "category": "คณะศิลปกรรมศาสตร์",
+      "image": null,
+      "topic": "other",
       "imageSrc": null
     },
     {
@@ -1319,17 +1319,6 @@
       "category": "คณะเภสัชศาสตร์",
       "image": null,
       "topic": "activity",
-      "imageSrc": null
-    },
-    {
-      "title": "คณะเภสัชศาสตร์ มข. ตอกย้ำเครือข่ายความร่วมมือระดับนานาชาติ เยือน Kyushu University ญี่ปุ่น ต่อยอดมิตรภาพกว่า 25 ปี ยกระดับการศึกษา การวิจัย และโอกาสของนักศึกษา - Khon Kaen University",
-      "link": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE93d3pqOXI4REdLdkZhTXZVZzNjVDdIdm9Dd09OUmtHTlh4OGpWQklHdDFGRVJTcXkyMXhjVlQyUnQtX1doM0xV?oc=5",
-      "outlet": "มหาวิทยาลัยขอนแก่น (KKU)",
-      "publishedAt": "2026-11-20T12:05:26.000Z",
-      "sourceId": "pharm",
-      "category": "คณะเภสัชศาสตร์",
-      "image": null,
-      "topic": "research",
       "imageSrc": null
     },
     {
@@ -1407,6 +1396,17 @@
       "category": "คณะทันตแพทยศาสตร์",
       "image": null,
       "topic": "activity",
+      "imageSrc": null
+    },
+    {
+      "title": "คณะเภสัชศาสตร์ มข. ตอกย้ำเครือข่ายความร่วมมือระดับนานาชาติ เยือน Kyushu University ญี่ปุ่น ต่อยอดมิตรภาพกว่า 25 ปี ยกระดับการศึกษา การวิจัย และโอกาสของนักศึกษา - Khon Kaen University",
+      "link": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE93d3pqOXI4REdLdkZhTXZVZzNjVDdIdm9Dd09OUmtHTlh4OGpWQklHdDFGRVJTcXkyMXhjVlQyUnQtX1doM0xV?oc=5",
+      "outlet": "มหาวิทยาลัยขอนแก่น (KKU)",
+      "publishedAt": "2026-11-20T08:00:00.000Z",
+      "sourceId": "pharm",
+      "category": "คณะเภสัชศาสตร์",
+      "image": null,
+      "topic": "research",
       "imageSrc": null
     },
     {
@@ -2158,6 +2158,17 @@
       "imageSrc": null
     },
     {
+      "title": "คณะเภสัชศาสตร์ มข. ร่วมจัด APOPA Workshop เสริมบทบาทเภสัชกรด้านการดูแลผู้ป่วยมะเร็งที่บ้าน การดูแลตนเอง และการป้องกันภาวะแทรกซ้อน - Khon Kaen University",
+      "link": "https://news.google.com/rss/articles/CBMiR0FVX3lxTFBRb2xpbm54ckw3ZHVhNXJaeDJhdWsyTFJTMDVSeEJkQjlrdWo3NDlZbmZCVS11MkNVMDJyM3hMY3RweXNkZ2NN?oc=5",
+      "outlet": "มหาวิทยาลัยขอนแก่น (KKU)",
+      "publishedAt": "2026-11-09T08:00:00.000Z",
+      "sourceId": "pharm",
+      "category": "คณะเภสัชศาสตร์",
+      "image": null,
+      "topic": "activity",
+      "imageSrc": null
+    },
+    {
       "title": "คณะเทคโนโลยี มหาวิทยาลัยขอนแก่น เปิดรับสมัครแล้ว ผู้ประกอบการร้านค้าอาหารและเครื่องดื่ม ร่วมเป็นส่วนหนึ่งของงาน “ขอนแก่นมาราธอนนานาชาติ 2027” (KKIM 2027) “รันข้ามยุค ปลุกความม่วน” - Khon Kaen University",
       "link": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE40VzRWalJ2LWMwdmNUa0pMT3BkSW15djlYQnhqdXp3bGI1cUZEcVVjanRYWUVwYXEzejRTdEtIdU5EM2RtZE5B?oc=5",
       "outlet": "มหาวิทยาลัยขอนแก่น (KKU)",
@@ -2188,17 +2199,6 @@
       "category": "บัณฑิตวิทยาลัย",
       "image": null,
       "topic": "study",
-      "imageSrc": null
-    },
-    {
-      "title": "คณะเภสัชศาสตร์ มข. ร่วมจัด APOPA Workshop เสริมบทบาทเภสัชกรด้านการดูแลผู้ป่วยมะเร็งที่บ้าน การดูแลตนเอง และการป้องกันภาวะแทรกซ้อน - Khon Kaen University",
-      "link": "https://news.google.com/rss/articles/CBMiR0FVX3lxTFBRb2xpbm54ckw3ZHVhNXJaeDJhdWsyTFJTMDVSeEJkQjlrdWo3NDlZbmZCVS11MkNVMDJyM3hMY3RweXNkZ2NN?oc=5",
-      "outlet": "มหาวิทยาลัยขอนแก่น (KKU)",
-      "publishedAt": "2026-11-09T08:00:00.000Z",
-      "sourceId": "pharm",
-      "category": "คณะเภสัชศาสตร์",
-      "image": null,
-      "topic": "activity",
       "imageSrc": null
     },
     {
@@ -3833,7 +3833,7 @@
       "title": "จากห้องเรียนสู่เมืองมรดกโลก มนุษย์-สังคม มข. เปิดโลกทัศน์ผู้นำนักศึกษาสู่ความเป็นสากล",
       "link": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE9saHVGNm9YNFFSLUs4U1RjV3pGUEYxTzJhM2kyREF4eUM0MXl2akNzZGJUSy1hZmZkbDBuOHhmdGpfWUkwVVMw?oc=5",
       "outlet": "มหาวิทยาลัยขอนแก่น (KKU)",
-      "publishedAt": "2026-08-19T08:23:55.000Z",
+      "publishedAt": "2026-08-19T07:00:00.000Z",
       "sourceId": "hs",
       "category": "คณะมนุษยศาสตร์และสังคมศาสตร์",
       "image": null,
@@ -4259,17 +4259,6 @@
       "imageSrc": null
     },
     {
-      "title": "คณะสหวิทยาการ มข. จับมือ HEX ออสเตรเลีย จัดการแข่งขัน ISKKU x HEX Agri-Innovation Challenge 2026 คิดค้นผลิตภัณฑ์สารสกัดจากสับปะรดสู่ไอเดียเปลี่ยนโลก - Khon Kaen University",
-      "link": "https://news.google.com/rss/articles/CBMiR0FVX3lxTFBwZ25TT2l3UnludWlOeWNWN2tpMFNVOGRWdmV5WlVNVm40bWpTcXBQYW9keUhlVXBxbjN0SHh6WEs5T2czR0JV?oc=5",
-      "outlet": "มหาวิทยาลัยขอนแก่น (KKU)",
-      "publishedAt": "2026-07-31T07:00:00.000Z",
-      "sourceId": "is",
-      "category": "คณะสหวิทยาการ (หนองคาย)",
-      "image": null,
-      "topic": "activity",
-      "imageSrc": null
-    },
-    {
       "title": "มาแล้ว! เกณฑ์ TCAS70 แพทยศาสตร์ ม.ขอนแก่น ครบทุกรอบ รวม 288 ที่นั่ง",
       "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE5RSnB3RnU4RTFwalFpaWxyRFJBOWJQalN5UndCV2NDRW42Q1dFSFJCeGhxYm9HdGprcFVSS0xhQl9HRE5Ca2VPdg?oc=5",
       "outlet": "Dek-D.com",
@@ -4278,6 +4267,17 @@
       "category": "คณะแพทยศาสตร์",
       "image": null,
       "topic": "study",
+      "imageSrc": null
+    },
+    {
+      "title": "คณะสหวิทยาการ มข. จับมือ HEX ออสเตรเลีย จัดการแข่งขัน ISKKU x HEX Agri-Innovation Challenge 2026 คิดค้นผลิตภัณฑ์สารสกัดจากสับปะรดสู่ไอเดียเปลี่ยนโลก - Khon Kaen University",
+      "link": "https://news.google.com/rss/articles/CBMiR0FVX3lxTFBwZ25TT2l3UnludWlOeWNWN2tpMFNVOGRWdmV5WlVNVm40bWpTcXBQYW9keUhlVXBxbjN0SHh6WEs5T2czR0JV?oc=5",
+      "outlet": "มหาวิทยาลัยขอนแก่น (KKU)",
+      "publishedAt": "2026-07-31T07:00:00.000Z",
+      "sourceId": "is",
+      "category": "คณะสหวิทยาการ (หนองคาย)",
+      "image": null,
+      "topic": "activity",
       "imageSrc": null
     },
     {
@@ -4482,7 +4482,7 @@
       "title": "คณะเศรษฐศาสตร์ มข. จัดกิจกรรมต้อนรับคณาจารย์และนักศึกษาปริญญาโท สาขาการเงิน จากสถาบันธนาคาร สปป.ลาว",
       "link": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE9NNHV2VklhVVptRHIybWFCZEltQnBNRk9qVWVWaHNzbVJDMEpoME0wTG9BSmRvUGwwN3BFMTJUVUxmQkZnVmM4?oc=5",
       "outlet": "มหาวิทยาลัยขอนแก่น (KKU)",
-      "publishedAt": "2026-07-21T08:00:23.000Z",
+      "publishedAt": "2026-07-21T07:00:00.000Z",
       "sourceId": "econ",
       "category": "คณะเศรษฐศาสตร์",
       "image": null,
