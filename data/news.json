@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-29T04:02:35.025Z",
+  "updatedAt": "2026-12-29T14:02:37.731Z",
   "sources": [
     {
       "id": "med",
@@ -266,6 +266,17 @@
   ],
   "items": [
     {
+      "title": "๘ มกราคม ขอเชิญชวนบุคลากรคณะทันตแพทยศาสตร์ทุกท่านร่วมแต่งกายด้วย “ชุดไทย”",
+      "link": "https://dentistry.kku.ac.th/31253?utm_source=rss&utm_medium=rss&utm_campaign=%25e0%25b9%2598-%25e0%25b8%25a1%25e0%25b8%2581%25e0%25b8%25a3%25e0%25b8%25b2%25e0%25b8%2584%25e0%25b8%25a1-%25e0%25b8%25a7%25e0%25b8%25b1%25e0%25b8%2599%25e0%25b8%258a%25e0%25b8%25b8%25e0%25b8%2594%25e0%25b9%2584%25e0%25b8%2597%25e0%25b8%25a2%25e0%25b9%2581%25e0%25b8%25ab%25e0%25b9%2588%25e0%25b8%2587%25e0%25b8%258a",
+      "outlet": "เว็บไซต์คณะ",
+      "publishedAt": "2026-12-29T04:38:35.000Z",
+      "sourceId": "dent",
+      "category": "คณะทันตแพทยศาสตร์",
+      "image": null,
+      "topic": "other",
+      "imageSrc": null
+    },
+    {
       "title": "ประกาศรายชื่อผู้สอบผ่านข้อเขียนและมีสิทธิ์เข้าสอบสัมภาษณ์ ลูกจ้างของมหาวิทยาลัย ตำแหน่งเจ้าหน้าที่บริหารงานทั่วไป อัตรา 5113",
       "link": "https://sc.kku.ac.th/wp-content/uploads/2026/12/192-2569-รายชื่อผู้สอบผ่านข้อเขียน-และมีสิทธิ์สอบสัมภาษณ์.pdf#new_tab",
       "outlet": "เว็บไซต์คณะ",
@@ -274,6 +285,17 @@
       "category": "คณะวิทยาศาสตร์",
       "image": null,
       "topic": "study",
+      "imageSrc": null
+    },
+    {
+      "title": "มข. เชิญจิตอาสาบริจาคโลหิต 28 ธันวาคม 2569 ณ อาคารสิริคุณากร",
+      "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9zZ0tzR1NLSTFDUmpPOGhpdl9PRXl0Y0hKUWkyYm50RlBCWE1LRzNFWl9WZ1ZteDZ2NkE5bl93X3BUbUVWM0ptTkNRcGR6ZzZta2l3UVhNZFpkblV5VGVXQll1V1FhaG5SeWJBeEFNYXdUMm9h?oc=5",
+      "outlet": "ขอนแก่นลิงก์ Khon Kaen Link",
+      "publishedAt": "2026-12-28T22:50:51.000Z",
+      "sourceId": "kku",
+      "category": "มข.",
+      "image": null,
+      "topic": "activity",
       "imageSrc": null
     },
     {
@@ -316,17 +338,6 @@
       "publishedAt": "2026-12-27T03:50:34.000Z",
       "sourceId": "sci",
       "category": "คณะวิทยาศาสตร์",
-      "image": null,
-      "topic": "activity",
-      "imageSrc": null
-    },
-    {
-      "title": "มข. เชิญจิตอาสาบริจาคโลหิต 28 ธันวาคม 2569 ณ อาคารสิริคุณากร",
-      "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9zZ0tzR1NLSTFDUmpPOGhpdl9PRXl0Y0hKUWkyYm50RlBCWE1LRzNFWl9WZ1ZteDZ2NkE5bl93X3BUbUVWM0ptTkNRcGR6ZzZta2l3UVhNZFpkblV5VGVXQll1V1FhaG5SeWJBeEFNYXdUMm9h?oc=5",
-      "outlet": "ขอนแก่นลิงก์ Khon Kaen Link",
-      "publishedAt": "2026-12-27T02:18:06.000Z",
-      "sourceId": "kku",
-      "category": "มข.",
       "image": null,
       "topic": "activity",
       "imageSrc": null
@@ -2202,17 +2213,6 @@
       "imageSrc": null
     },
     {
-      "title": "คณะเทคโนโลยี มหาวิทยาลัยขอนแก่น เปิดรับสมัครแล้ว ผู้ประกอบการร้านค้าอาหารและเครื่องดื่ม ร่วมเป็นส่วนหนึ่งของงาน “ขอนแก่นมาราธอนนานาชาติ 2027” (KKIM 2027) “รันข้ามยุค ปลุกความม่วน” - Khon Kaen University",
-      "link": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE40VzRWalJ2LWMwdmNUa0pMT3BkSW15djlYQnhqdXp3bGI1cUZEcVVjanRYWUVwYXEzejRTdEtIdU5EM2RtZE5B?oc=5",
-      "outlet": "มหาวิทยาลัยขอนแก่น (KKU)",
-      "publishedAt": "2026-11-09T08:00:00.000Z",
-      "sourceId": "tech",
-      "category": "คณะเทคโนโลยี",
-      "image": null,
-      "topic": "study",
-      "imageSrc": null
-    },
-    {
       "title": "บัณฑิตวิทยาลัย มข. จับมือ สำนักงาน ก.พ.ร. จัดกิจกรรม “เปิดบ้าน นปร.” รุ่นที่ 19 ครั้งแรกในภูมิภาค ปั้นผู้นำการเปลี่ยนแปลงภาครัฐรุ่นใหม่ - Khon Kaen University",
       "link": "https://news.google.com/rss/articles/CBMiR0FVX3lxTFBlNmI0RjJNRGU2ZFMxUENzYngxYUtJdTl6RWVnS3FVSWNBMDllOVpaYXVqdmpZUVJQMjBZZlVWY1NjY21YMVNJ?oc=5",
       "outlet": "มหาวิทยาลัยขอนแก่น (KKU)",
@@ -2241,6 +2241,17 @@
       "publishedAt": "2026-11-09T08:00:00.000Z",
       "sourceId": "gs",
       "category": "บัณฑิตวิทยาลัย",
+      "image": null,
+      "topic": "study",
+      "imageSrc": null
+    },
+    {
+      "title": "คณะเทคโนโลยี มหาวิทยาลัยขอนแก่น เปิดรับสมัครแล้ว ผู้ประกอบการร้านค้าอาหารและเครื่องดื่ม ร่วมเป็นส่วนหนึ่งของงาน “ขอนแก่นมาราธอนนานาชาติ 2027” (KKIM 2027) “รันข้ามยุค ปลุกความม่วน” - Khon Kaen University",
+      "link": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE40VzRWalJ2LWMwdmNUa0pMT3BkSW15djlYQnhqdXp3bGI1cUZEcVVjanRYWUVwYXEzejRTdEtIdU5EM2RtZE5B?oc=5",
+      "outlet": "มหาวิทยาลัยขอนแก่น (KKU)",
+      "publishedAt": "2026-11-09T08:00:00.000Z",
+      "sourceId": "tech",
+      "category": "คณะเทคโนโลยี",
       "image": null,
       "topic": "study",
       "imageSrc": null
@@ -4653,17 +4664,6 @@
       "image": null,
       "topic": "activity",
       "imageSrc": null
-    },
-    {
-      "title": "คณะศิลปกรรมศาสตร์ มข. ร่วมเปิดค่ายยกระดับเทคนิคการสร้างภาพยนตร์ฯ #NextFrame2026 เสริมศักยภาพเยาวชนอีสานสู่การสร้างสรรค์ภาพยนตร์คุณภาพ",
-      "link": "https://fa.kku.ac.th/%e0%b8%84%e0%b8%93%e0%b8%b0%e0%b8%a8%e0%b8%b4%e0%b8%a5%e0%b8%9b%e0%b8%81%e0%b8%a3%e0%b8%a3%e0%b8%a1%e0%b8%a8%e0%b8%b2%e0%b8%aa%e0%b8%95%e0%b8%a3%e0%b9%8c-%e0%b8%a1%e0%b8%82-%e0%b8%a3%e0%b9%88-4/",
-      "outlet": "เว็บไซต์คณะ",
-      "publishedAt": "2026-07-14T04:39:04.000Z",
-      "sourceId": "fa",
-      "category": "คณะศิลปกรรมศาสตร์",
-      "image": "assets/news/f376748280351e29.jpg",
-      "topic": "activity",
-      "imageSrc": "https://fa.kku.ac.th/wp-content/uploads/2026/07/IMGL8018-1024x683.jpg"
     }
   ]
 }
