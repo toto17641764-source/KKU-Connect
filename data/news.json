@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-28T20:24:50.429Z",
+  "updatedAt": "2026-12-29T04:02:35.025Z",
   "sources": [
     {
       "id": "med",
@@ -266,6 +266,28 @@
   ],
   "items": [
     {
+      "title": "ประกาศรายชื่อผู้สอบผ่านข้อเขียนและมีสิทธิ์เข้าสอบสัมภาษณ์ ลูกจ้างของมหาวิทยาลัย ตำแหน่งเจ้าหน้าที่บริหารงานทั่วไป อัตรา 5113",
+      "link": "https://sc.kku.ac.th/wp-content/uploads/2026/12/192-2569-รายชื่อผู้สอบผ่านข้อเขียน-และมีสิทธิ์สอบสัมภาษณ์.pdf#new_tab",
+      "outlet": "เว็บไซต์คณะ",
+      "publishedAt": "2026-12-29T02:43:36.000Z",
+      "sourceId": "sci",
+      "category": "คณะวิทยาศาสตร์",
+      "image": null,
+      "topic": "study",
+      "imageSrc": null
+    },
+    {
+      "title": "พิธีพระราชทานปริญญาบัตร มหาวิทยาลัยขอนแก่น พ.ศ. 2569 คณะบริหารธุรกิจและการบัญชี มหาวิทยาลัยขอนแก่น",
+      "link": "https://news.google.com/rss/articles/CBMiQkFVX3lxTE1rLUw3TFVLZVZWOVgyODV5RkMteWZfc2lERVExNU9nY2sySmVnNkJ1UWtnLWNWUWVLNXREOFA5T2RhUQ?oc=5",
+      "outlet": "YouTube",
+      "publishedAt": "2026-12-28T03:42:17.000Z",
+      "sourceId": "kkbs",
+      "category": "คณะบริหารธุรกิจและการบัญชี",
+      "image": null,
+      "topic": "study",
+      "imageSrc": null
+    },
+    {
       "title": "อาจารย์วิศวะ มข. ร่วมโค้ชทีม Factor X สาธิต มข. คว้ารางวัลชนะเลิศ Think Award เวทีแข่งขันหุ่นยนต์ระดับประเทศ",
       "link": "https://news.google.com/rss/articles/CBMiR0FVX3lxTFBWTUxYdU5uUEdZUzJ0TzZlRHBfeEJad2ZHWEdDV3lrR3d4TW5zQjhBZDk0Z1ViZjd6WnlYcVdKRzNKUnlEQ01R?oc=5",
       "outlet": "มหาวิทยาลัยขอนแก่น (KKU)",
@@ -393,6 +415,17 @@
       "publishedAt": "2026-12-24T04:04:00.000Z",
       "sourceId": "eng",
       "category": "คณะวิศวกรรมศาสตร์",
+      "image": null,
+      "topic": "study",
+      "imageSrc": null
+    },
+    {
+      "title": "พิธีพระราชทานปริญญาบัตร มหาวิทยาลัยขอนแก่น ประจำปี 2569",
+      "link": "https://news.google.com/rss/articles/CBMi0gJBVV95cUxQZkM0SmxOQzVKM3J6YU8waHo0MkQ2b1p0aFVxaHZCN2l6N2tkQndpR3U4VC1wNDZxeFBiUE9SNHh2WUNDcG5zTDdlZjZyOGthUTItcnFXQ1g2WkY3Q0hrVHlxZ3Q4ek1KajlFUzJmRFBwSFhPZklyR18yalkwbXQxV1Rya2RYdEx2NFU3U001RFA3bWNWczV1Tm4wQjhWMzFrMl9FNEdqY1c4WHBTakgwYnFIWS10LUlXazRZT2pYQklQWjZrVEwtaDlzcEVDTmpmeWNvMVNqUTFBRDFpQWJHSzlpMktES0ltLVJ5cXc1Y0FtVUE1VDd6dnRQamtBUUpvS0NlQW9lbzNVMXlvcFlEWHN3dmtJX2ZzTzdlVnFjYm90UVdrMVgwSGxLR2ZHcGVkZHhnQ2x1Y0h3S3lpUVBjZEduTnMyVUpGTFhzQ3V4ck51QQ?oc=5",
+      "outlet": "มหาวิทยาลัยขอนแก่น (KKU)",
+      "publishedAt": "2026-12-23T08:00:00.000Z",
+      "sourceId": "kku",
+      "category": "มข.",
       "image": null,
       "topic": "study",
       "imageSrc": null
@@ -2147,17 +2180,6 @@
       "imageSrc": null
     },
     {
-      "title": "บัณฑิตวิทยาลัย มข. จับมือ สำนักงาน ก.พ.ร. จัดกิจกรรม “เปิดบ้าน นปร.” รุ่นที่ 19 ครั้งแรกในภูมิภาค ปั้นผู้นำการเปลี่ยนแปลงภาครัฐรุ่นใหม่ - Khon Kaen University",
-      "link": "https://news.google.com/rss/articles/CBMiR0FVX3lxTFBlNmI0RjJNRGU2ZFMxUENzYngxYUtJdTl6RWVnS3FVSWNBMDllOVpaYXVqdmpZUVJQMjBZZlVWY1NjY21YMVNJ?oc=5",
-      "outlet": "มหาวิทยาลัยขอนแก่น (KKU)",
-      "publishedAt": "2026-11-09T09:44:05.000Z",
-      "sourceId": "gs",
-      "category": "บัณฑิตวิทยาลัย",
-      "image": null,
-      "topic": "activity",
-      "imageSrc": null
-    },
-    {
       "title": "‘เนสกาแฟ เรดคัพ’ ปลื้ม! คนแห่ร่วมงานวิ่งขอนแก่นกว่า 4,000 มอบ 2 ล้านหนุนรพ.-ทุนการศึกษา",
       "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9hTjdfOEJjRFFGcDlKcm9IMGpIS1FQX29jTEliWUh6dmlCYTc2ejNkOGFOVjBRX2FXTml6WWNZajVIbk1qeEs0blpVQ2xBcW12X2IwYkE5UDJ5UDJUbjlRS0VjeVNpVWM?oc=5",
       "outlet": "The Bangkok Insight",
@@ -2188,6 +2210,17 @@
       "category": "คณะเทคโนโลยี",
       "image": null,
       "topic": "study",
+      "imageSrc": null
+    },
+    {
+      "title": "บัณฑิตวิทยาลัย มข. จับมือ สำนักงาน ก.พ.ร. จัดกิจกรรม “เปิดบ้าน นปร.” รุ่นที่ 19 ครั้งแรกในภูมิภาค ปั้นผู้นำการเปลี่ยนแปลงภาครัฐรุ่นใหม่ - Khon Kaen University",
+      "link": "https://news.google.com/rss/articles/CBMiR0FVX3lxTFBlNmI0RjJNRGU2ZFMxUENzYngxYUtJdTl6RWVnS3FVSWNBMDllOVpaYXVqdmpZUVJQMjBZZlVWY1NjY21YMVNJ?oc=5",
+      "outlet": "มหาวิทยาลัยขอนแก่น (KKU)",
+      "publishedAt": "2026-11-09T08:00:00.000Z",
+      "sourceId": "gs",
+      "category": "บัณฑิตวิทยาลัย",
+      "image": null,
+      "topic": "activity",
       "imageSrc": null
     },
     {
@@ -2714,17 +2747,6 @@
       "publishedAt": "2026-10-12T02:39:07.000Z",
       "sourceId": "sci",
       "category": "คณะวิทยาศาสตร์",
-      "image": null,
-      "topic": "study",
-      "imageSrc": null
-    },
-    {
-      "title": "พิธีพระราชทานปริญญาบัตร มหาวิทยาลัยขอนแก่น ประจำปี 2569",
-      "link": "https://news.google.com/rss/articles/CBMi0gJBVV95cUxQZkM0SmxOQzVKM3J6YU8waHo0MkQ2b1p0aFVxaHZCN2l6N2tkQndpR3U4VC1wNDZxeFBiUE9SNHh2WUNDcG5zTDdlZjZyOGthUTItcnFXQ1g2WkY3Q0hrVHlxZ3Q4ek1KajlFUzJmRFBwSFhPZklyR18yalkwbXQxV1Rya2RYdEx2NFU3U001RFA3bWNWczV1Tm4wQjhWMzFrMl9FNEdqY1c4WHBTakgwYnFIWS10LUlXazRZT2pYQklQWjZrVEwtaDlzcEVDTmpmeWNvMVNqUTFBRDFpQWJHSzlpMktES0ltLVJ5cXc1Y0FtVUE1VDd6dnRQamtBUUpvS0NlQW9lbzNVMXlvcFlEWHN3dmtJX2ZzTzdlVnFjYm90UVdrMVgwSGxLR2ZHcGVkZHhnQ2x1Y0h3S3lpUVBjZEduTnMyVUpGTFhzQ3V4ck51QQ?oc=5",
-      "outlet": "มหาวิทยาลัยขอนแก่น (KKU)",
-      "publishedAt": "2026-10-10T09:01:52.000Z",
-      "sourceId": "kku",
-      "category": "มข.",
       "image": null,
       "topic": "study",
       "imageSrc": null
@@ -4642,28 +4664,6 @@
       "image": "assets/news/f376748280351e29.jpg",
       "topic": "activity",
       "imageSrc": "https://fa.kku.ac.th/wp-content/uploads/2026/07/IMGL8018-1024x683.jpg"
-    },
-    {
-      "title": "ผู้แทนคณะเทคนิคการแพทย์ มข. เข้าร่วมการประชุมวิชาการนานาชาติ The 11th Allied Health Sciences International Symposium ณ ประเทศฟิลิปปินส์",
-      "link": "https://news.google.com/rss/articles/CBMiR0FVX3lxTFBiT2xNYklwNjFuVFBoTllMUXVwV01XRUE4bnE0V3RjTTJEakt3eHd3c2ZMdnl0RE1IVF9yeTlOUXk0MFVvNlo0?oc=5",
-      "outlet": "มหาวิทยาลัยขอนแก่น (KKU)",
-      "publishedAt": "2026-07-13T07:00:00.000Z",
-      "sourceId": "ams",
-      "category": "คณะเทคนิคการแพทย์",
-      "image": null,
-      "topic": "other",
-      "imageSrc": null
-    },
-    {
-      "title": "สาขาวิชากายภาพบำบัด คณะเทคนิคการแพทย์ มข. คว้ารางวัลสถาบันการศึกษาตัวอย่างด้านการเรียนการสอนการใช้ยาอย่างสมเหตุผล ระดับดี ประจำปี 2569 - Khon Kaen University",
-      "link": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE1TV0IyNVJZblpVcXE5RG1RbktiS1g4bTJtWk82Q2ZOcGkwRDFfZG52MS1qSDU5YVJQeVJFRHRrbE80aDhkNHJJ?oc=5",
-      "outlet": "มหาวิทยาลัยขอนแก่น (KKU)",
-      "publishedAt": "2026-07-13T07:00:00.000Z",
-      "sourceId": "ams",
-      "category": "คณะเทคนิคการแพทย์",
-      "image": null,
-      "topic": "study",
-      "imageSrc": null
     }
   ]
 }
