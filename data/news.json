@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-30T02:20:22.558Z",
+  "updatedAt": "2026-12-30T11:22:17.916Z",
   "sources": [
     {
       "id": "med",
@@ -265,6 +265,28 @@
     }
   ],
   "items": [
+    {
+      "title": "วิทยาศาสตร์บูรณาการ มข. ต้อนรับคณาจารย์จากไทยและมาเลเซีย หารือวิจัยวัสดุนาโนทางการแพทย์และแลกเปลี่ยนนักศึกษา",
+      "link": "https://sc.kku.ac.th/news/137435/",
+      "outlet": "เว็บไซต์คณะ",
+      "publishedAt": "2026-12-30T08:23:30.000Z",
+      "sourceId": "sci",
+      "category": "คณะวิทยาศาสตร์",
+      "image": null,
+      "topic": "research",
+      "imageSrc": null
+    },
+    {
+      "title": "COPA รับสมัคร อาจารย์ 2 อัตราปริญญาเอกรัฐศาสตร์สาขาความสัมพันธ์ระหว่างประเทศหรือเทียบเท่าอัตราเงินเดือน 41,000 บาท",
+      "link": "https://copa.kku.ac.th/4061/",
+      "outlet": "เว็บไซต์คณะ",
+      "publishedAt": "2026-12-30T03:09:49.000Z",
+      "sourceId": "cola",
+      "category": "วิทยาลัยการปกครองท้องถิ่น",
+      "image": "assets/news/d1d8c924ade2e04c.webp",
+      "topic": "study",
+      "imageSrc": "https://copa.kku.ac.th/wp-content/uploads/2026/12/รับสมัครอาจารย์-1-1024x1024.webp"
+    },
     {
       "title": "๘ มกราคม ขอเชิญชวนบุคลากรคณะทันตแพทยศาสตร์ทุกท่านร่วมแต่งกายด้วย “ชุดไทย”",
       "link": "https://dentistry.kku.ac.th/31253?utm_source=rss&utm_medium=rss&utm_campaign=%25e0%25b9%2598-%25e0%25b8%25a1%25e0%25b8%2581%25e0%25b8%25a3%25e0%25b8%25b2%25e0%25b8%2584%25e0%25b8%25a1-%25e0%25b8%25a7%25e0%25b8%25b1%25e0%25b8%2599%25e0%25b8%258a%25e0%25b8%25b8%25e0%25b8%2594%25e0%25b9%2584%25e0%25b8%2597%25e0%25b8%25a2%25e0%25b9%2581%25e0%25b8%25ab%25e0%25b9%2588%25e0%25b8%2587%25e0%25b8%258a",
@@ -1190,6 +1212,17 @@
       "imageSrc": null
     },
     {
+      "title": "🎓 มหาวิทยาลัยขอนแก่น ประกาศกำหนดวันและลำดับการเข้ารับพระราชทานปริญญาบัตร ประจำปี พ.ศ. 2569",
+      "link": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE9maGJQczF0dkhydlg2VGwtamQ5Tzh5WGFiYVRPWGh2NDY3WjBIdlpsWDg4d3dQbkNtbGszTXEwUHd2MEUzbkFR?oc=5",
+      "outlet": "มหาวิทยาลัยขอนแก่น (KKU)",
+      "publishedAt": "2026-11-27T08:00:00.000Z",
+      "sourceId": "kku",
+      "category": "มข.",
+      "image": null,
+      "topic": "study",
+      "imageSrc": null
+    },
+    {
       "title": "ขอเชิญผู้มีจิตศรัทธาร่วมเป็นเจ้าภาพ ผ้าป่าสามัคคีคณะแพทยศาสตร์ มหาวิทยาลัยขอนแก่น ประจำปี 2569",
       "link": "https://news.google.com/rss/articles/CBMizwJBVV95cUxOdEdWVVNzaXJOdWMtV2wzcExfVUlHVVFvQ2oyVlZwSE9YUm5RNzlWb25UOHQ2OVNRV2p1RldKOHFSX1B3ZnhPQlF1WnFab2xOMFh0djRuam9GbDBIWXNmOTJLNWl0NUZ5TzM0MUcyRENPa0E5LXhoVl90RWJBdlMxSHVxWEJoZ3luUk91bmx1Mk1wY0haeS1aa0pNeTdocTBoYkxhaFUtbDI5bGR1MjZ6cllYczhKWklPNVlkQ2FFM0RROVh4Q1cwcm9feTM5eEJqaXdPc2h1UW0zWlVSZnloM2hJM3R1SFZaSFVMUThZY29JM21BLW9yRjFaVnB1SXVZMEFrWWpNeWNWUjd2a1dMekxTb2R3VF9QSzRDWHpXWEh0cUZkaHlFYlp4YVlab1p2N2o2Rjg4aEtSRzVwQl91SnRkdnJ2NWEtbWctM1N1WQ?oc=5",
       "outlet": "มหาวิทยาลัยขอนแก่น (KKU)",
@@ -1207,17 +1240,6 @@
       "publishedAt": "2026-11-27T08:00:00.000Z",
       "sourceId": "gs",
       "category": "บัณฑิตวิทยาลัย",
-      "image": null,
-      "topic": "study",
-      "imageSrc": null
-    },
-    {
-      "title": "🎓 มหาวิทยาลัยขอนแก่น ประกาศกำหนดวันและลำดับการเข้ารับพระราชทานปริญญาบัตร ประจำปี พ.ศ. 2569",
-      "link": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE9maGJQczF0dkhydlg2VGwtamQ5Tzh5WGFiYVRPWGh2NDY3WjBIdlpsWDg4d3dQbkNtbGszTXEwUHd2MEUzbkFR?oc=5",
-      "outlet": "มหาวิทยาลัยขอนแก่น (KKU)",
-      "publishedAt": "2026-11-27T08:00:00.000Z",
-      "sourceId": "kku",
-      "category": "มข.",
       "image": null,
       "topic": "study",
       "imageSrc": null
@@ -3104,17 +3126,6 @@
       "imageSrc": null
     },
     {
-      "title": "ศึกษาศาสตร์ มข. จับมือ มรภ.หมู่บ้านจอมบึง ขับเคลื่อนโครงการ “สานสัมพันธ์ครูรัก(ษ์)ถิ่น” เชื่อมพลังเครือข่ายนักศึกษาครู มุ่งพัฒนานวัตกรรมและสร้างความยั่งยืนสู่ชุมชนท้องถิ่น - Khon Kaen University",
-      "link": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE94cHBSVS1kZmlEV2ExREFBaEVqMF9VVGk5T0dRMVlGbElXbDJUZ3k0UUxzN0dLRVdCQnBNSF9xNHBuZGVVMUJj?oc=5",
-      "outlet": "มหาวิทยาลัยขอนแก่น (KKU)",
-      "publishedAt": "2026-09-28T07:00:00.000Z",
-      "sourceId": "edu",
-      "category": "คณะศึกษาศาสตร์",
-      "image": null,
-      "topic": "research",
-      "imageSrc": null
-    },
-    {
       "title": "คณะเภสัชศาสตร์ มข. สร้างพื้นที่แห่งการพบกันระหว่างอาจารย์และนักศึกษา เดินหน้าดูแลอย่างรอบด้าน พร้อมเสริมระบบให้คำปรึกษา “พื้นที่คนฟัง” - Khon Kaen University",
       "link": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE9ENFBxYUl6Yk5oTFhKSkh1b090UWxNeFRmbHFaUFlKS1BHMkY1SWQ0NE9mT2ZTZzBDUk5vZ3BPUDAtdHp0aFNz?oc=5",
       "outlet": "มหาวิทยาลัยขอนแก่น (KKU)",
@@ -3123,6 +3134,17 @@
       "category": "คณะเภสัชศาสตร์",
       "image": null,
       "topic": "other",
+      "imageSrc": null
+    },
+    {
+      "title": "ศึกษาศาสตร์ มข. จับมือ มรภ.หมู่บ้านจอมบึง ขับเคลื่อนโครงการ “สานสัมพันธ์ครูรัก(ษ์)ถิ่น” เชื่อมพลังเครือข่ายนักศึกษาครู มุ่งพัฒนานวัตกรรมและสร้างความยั่งยืนสู่ชุมชนท้องถิ่น - Khon Kaen University",
+      "link": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE94cHBSVS1kZmlEV2ExREFBaEVqMF9VVGk5T0dRMVlGbElXbDJUZ3k0UUxzN0dLRVdCQnBNSF9xNHBuZGVVMUJj?oc=5",
+      "outlet": "มหาวิทยาลัยขอนแก่น (KKU)",
+      "publishedAt": "2026-09-28T07:00:00.000Z",
+      "sourceId": "edu",
+      "category": "คณะศึกษาศาสตร์",
+      "image": null,
+      "topic": "research",
       "imageSrc": null
     },
     {
@@ -3676,17 +3698,6 @@
       "imageSrc": "https://kkbs.kku.ac.th/wp/wp-content/uploads/2026/09/chujai-9-1024x768.jpg"
     },
     {
-      "title": "อีกหนึ่งความภาคภูมิใจของ คณะสหวิทยาการ มข. ศิษย์เก่าวิทยาศาสตร์การกีฬาฯ ร่วมสร้างประวัติศาสตร์วอลเลย์บอลหญิงไทย - Khon Kaen University",
-      "link": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE5sa3NhdE1MZVFVZWVHRGJhZy1FdmdMdDU1YWlRdC1lbHYwOUk2aEsyTHFET1lDUHphTllaY0tvd0lKZFBORmxF?oc=5",
-      "outlet": "มหาวิทยาลัยขอนแก่น (KKU)",
-      "publishedAt": "2026-09-01T13:05:08.000Z",
-      "sourceId": "is",
-      "category": "คณะสหวิทยาการ (หนองคาย)",
-      "image": null,
-      "topic": "other",
-      "imageSrc": null
-    },
-    {
       "title": "เชื่อมงานวิจัยสู่เวทีอิเล็กทรอนิกส์เอเชีย! คณะวิทยาศาสตร์ มข. ร่วม THECA 2026 เปิดโอกาสนักศึกษาสร้างเครือข่ายระดับสากล",
       "link": "https://sc.kku.ac.th/news/123176/",
       "outlet": "เว็บไซต์คณะ",
@@ -3707,6 +3718,17 @@
       "image": "assets/news/aec3c9f5c49ec7a8.jpg",
       "topic": "activity",
       "imageSrc": "https://kkbs.kku.ac.th/wp/wp-content/uploads/2026/09/15082026-next-gen-marketing-3-1024x768.jpg"
+    },
+    {
+      "title": "อีกหนึ่งความภาคภูมิใจของ คณะสหวิทยาการ มข. ศิษย์เก่าวิทยาศาสตร์การกีฬาฯ ร่วมสร้างประวัติศาสตร์วอลเลย์บอลหญิงไทย - Khon Kaen University",
+      "link": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE5sa3NhdE1MZVFVZWVHRGJhZy1FdmdMdDU1YWlRdC1lbHYwOUk2aEsyTHFET1lDUHphTllaY0tvd0lKZFBORmxF?oc=5",
+      "outlet": "มหาวิทยาลัยขอนแก่น (KKU)",
+      "publishedAt": "2026-09-01T07:00:00.000Z",
+      "sourceId": "is",
+      "category": "คณะสหวิทยาการ (หนองคาย)",
+      "image": null,
+      "topic": "other",
+      "imageSrc": null
     },
     {
       "title": "คณะศึกษาศาสตร์ มข. จัดอบรมเชิงปฏิบัติการ “AI กับการออกแบบการเรียนรู้: สร้างโครงงาน STEM และบูรณาการการเรียนรู้สำหรับครูแห่งอนาคต” มุ่งเสริมทักษะนวัตกรรมสู่ศตวรรษที่ 21 - Khon Kaen University",
@@ -4314,17 +4336,6 @@
       "imageSrc": null
     },
     {
-      "title": "มาแล้ว! เกณฑ์ TCAS70 แพทยศาสตร์ ม.ขอนแก่น ครบทุกรอบ รวม 288 ที่นั่ง",
-      "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE5RSnB3RnU4RTFwalFpaWxyRFJBOWJQalN5UndCV2NDRW42Q1dFSFJCeGhxYm9HdGprcFVSS0xhQl9HRE5Ca2VPdg?oc=5",
-      "outlet": "Dek-D.com",
-      "publishedAt": "2026-07-31T07:00:00.000Z",
-      "sourceId": "med",
-      "category": "คณะแพทยศาสตร์",
-      "image": null,
-      "topic": "study",
-      "imageSrc": null
-    },
-    {
       "title": "คณะสหวิทยาการ มข. จับมือ HEX ออสเตรเลีย จัดการแข่งขัน ISKKU x HEX Agri-Innovation Challenge 2026 คิดค้นผลิตภัณฑ์สารสกัดจากสับปะรดสู่ไอเดียเปลี่ยนโลก - Khon Kaen University",
       "link": "https://news.google.com/rss/articles/CBMiR0FVX3lxTFBwZ25TT2l3UnludWlOeWNWN2tpMFNVOGRWdmV5WlVNVm40bWpTcXBQYW9keUhlVXBxbjN0SHh6WEs5T2czR0JV?oc=5",
       "outlet": "มหาวิทยาลัยขอนแก่น (KKU)",
@@ -4333,6 +4344,17 @@
       "category": "คณะสหวิทยาการ (หนองคาย)",
       "image": null,
       "topic": "activity",
+      "imageSrc": null
+    },
+    {
+      "title": "มาแล้ว! เกณฑ์ TCAS70 แพทยศาสตร์ ม.ขอนแก่น ครบทุกรอบ รวม 288 ที่นั่ง",
+      "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE5RSnB3RnU4RTFwalFpaWxyRFJBOWJQalN5UndCV2NDRW42Q1dFSFJCeGhxYm9HdGprcFVSS0xhQl9HRE5Ca2VPdg?oc=5",
+      "outlet": "Dek-D.com",
+      "publishedAt": "2026-07-31T07:00:00.000Z",
+      "sourceId": "med",
+      "category": "คณะแพทยศาสตร์",
+      "image": null,
+      "topic": "study",
       "imageSrc": null
     },
     {
@@ -4641,28 +4663,6 @@
       "category": "คณะวิทยาศาสตร์",
       "image": null,
       "topic": "activity",
-      "imageSrc": null
-    },
-    {
-      "title": "หลักสูตรออกแบบนิเทศศิลป์เสริมสร้างประสบการณ์ ทักษะการบูรณาการองค์ความรู้เชิงสร้างสรรค์",
-      "link": "https://fa.kku.ac.th/%e0%b8%ab%e0%b8%a5%e0%b8%b1%e0%b8%81%e0%b8%aa%e0%b8%b9%e0%b8%95%e0%b8%a3%e0%b8%ad%e0%b8%ad%e0%b8%81%e0%b9%81%e0%b8%9a%e0%b8%9a%e0%b8%99%e0%b8%b4%e0%b9%80%e0%b8%97%e0%b8%a8%e0%b8%a8%e0%b8%b4%e0%b8%a5-7/",
-      "outlet": "เว็บไซต์คณะ",
-      "publishedAt": "2026-07-16T05:22:20.000Z",
-      "sourceId": "fa",
-      "category": "คณะศิลปกรรมศาสตร์",
-      "image": "assets/news/159d249269ef233a.jpg",
-      "topic": "study",
-      "imageSrc": "https://fa.kku.ac.th/wp-content/uploads/2026/07/S__233095173_0-1024x683.jpg"
-    },
-    {
-      "title": "คณะทันตแพทยศาสตร์ มหาวิทยาลัยขอนแก่น จัดอบรมด้าน Systematic Reviews และ Meta-Analysis พร้อมต้อนรับผู้เชี่ยวชาญระดับนานาชาติ ร่วมแลกเปลี่ยนองค์ความรู้ด้านการวิจัยสุขภาพช่องปาก - Khon Kaen University",
-      "link": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE14SDdxUk1IVURiajlfcGx3SGRCUDMyNmlybHczUEVzczk1Sk9vMEdUa1dERHkxRDlEZzNBSTByTTI4Ykd2cTVz?oc=5",
-      "outlet": "มหาวิทยาลัยขอนแก่น (KKU)",
-      "publishedAt": "2026-07-14T10:45:51.000Z",
-      "sourceId": "dent",
-      "category": "คณะทันตแพทยศาสตร์",
-      "image": null,
-      "topic": "research",
       "imageSrc": null
     }
   ]
