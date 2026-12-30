@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-30T11:22:17.916Z",
+  "updatedAt": "2026-12-30T18:46:10.007Z",
   "sources": [
     {
       "id": "med",
@@ -1212,6 +1212,17 @@
       "imageSrc": null
     },
     {
+      "title": "มข. ร่วมทำบุญตักบาตร เนื่องในโอกาสครบรอบ 48 ปี บัณฑิตวิทยาลัย สืบสานประเพณีอันดีงาม เสริมสิริมงคล",
+      "link": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE54aTJMWTV3RFpka0t1Yk5fZmtLZU41VTE1VFJhYkZyczZhdG1lNjFKNTR6ZW1KbG4xbl9nanB3WE83WEZNZ2tZ?oc=5",
+      "outlet": "มหาวิทยาลัยขอนแก่น (KKU)",
+      "publishedAt": "2026-11-27T08:00:00.000Z",
+      "sourceId": "gs",
+      "category": "บัณฑิตวิทยาลัย",
+      "image": null,
+      "topic": "study",
+      "imageSrc": null
+    },
+    {
       "title": "🎓 มหาวิทยาลัยขอนแก่น ประกาศกำหนดวันและลำดับการเข้ารับพระราชทานปริญญาบัตร ประจำปี พ.ศ. 2569",
       "link": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE9maGJQczF0dkhydlg2VGwtamQ5Tzh5WGFiYVRPWGh2NDY3WjBIdlpsWDg4d3dQbkNtbGszTXEwUHd2MEUzbkFR?oc=5",
       "outlet": "มหาวิทยาลัยขอนแก่น (KKU)",
@@ -1231,17 +1242,6 @@
       "category": "คณะแพทยศาสตร์",
       "image": null,
       "topic": "other",
-      "imageSrc": null
-    },
-    {
-      "title": "มข. ร่วมทำบุญตักบาตร เนื่องในโอกาสครบรอบ 48 ปี บัณฑิตวิทยาลัย สืบสานประเพณีอันดีงาม เสริมสิริมงคล",
-      "link": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE54aTJMWTV3RFpka0t1Yk5fZmtLZU41VTE1VFJhYkZyczZhdG1lNjFKNTR6ZW1KbG4xbl9nanB3WE83WEZNZ2tZ?oc=5",
-      "outlet": "มหาวิทยาลัยขอนแก่น (KKU)",
-      "publishedAt": "2026-11-27T08:00:00.000Z",
-      "sourceId": "gs",
-      "category": "บัณฑิตวิทยาลัย",
-      "image": null,
-      "topic": "study",
       "imageSrc": null
     },
     {
@@ -3115,17 +3115,6 @@
       "imageSrc": null
     },
     {
-      "title": "คณะวิศวกรรมศาสตร์ มหาวิทยาลัยขอนแก่น ร่วมกับ กลุ่มมิตรผล จัดกิจกรรมศึกษาดูงาน เสริมประสบการณ์จริงด้านวิศวกรรมอุตสาหการ - Khon Kaen University",
-      "link": "https://news.google.com/rss/articles/CBMiR0FVX3lxTFA5ZXdWU19OY3ltRVhIT3lkbFFzbDRTNVFsZDlfc01haFNORWU2MWZRV2RnbV9Ecloyb01iNWpRWmFZYW0zUG8w?oc=5",
-      "outlet": "มหาวิทยาลัยขอนแก่น (KKU)",
-      "publishedAt": "2026-09-28T07:00:00.000Z",
-      "sourceId": "eng",
-      "category": "คณะวิศวกรรมศาสตร์",
-      "image": null,
-      "topic": "activity",
-      "imageSrc": null
-    },
-    {
       "title": "คณะเภสัชศาสตร์ มข. สร้างพื้นที่แห่งการพบกันระหว่างอาจารย์และนักศึกษา เดินหน้าดูแลอย่างรอบด้าน พร้อมเสริมระบบให้คำปรึกษา “พื้นที่คนฟัง” - Khon Kaen University",
       "link": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE9ENFBxYUl6Yk5oTFhKSkh1b090UWxNeFRmbHFaUFlKS1BHMkY1SWQ0NE9mT2ZTZzBDUk5vZ3BPUDAtdHp0aFNz?oc=5",
       "outlet": "มหาวิทยาลัยขอนแก่น (KKU)",
@@ -3134,6 +3123,17 @@
       "category": "คณะเภสัชศาสตร์",
       "image": null,
       "topic": "other",
+      "imageSrc": null
+    },
+    {
+      "title": "คณะวิศวกรรมศาสตร์ มหาวิทยาลัยขอนแก่น ร่วมกับ กลุ่มมิตรผล จัดกิจกรรมศึกษาดูงาน เสริมประสบการณ์จริงด้านวิศวกรรมอุตสาหการ - Khon Kaen University",
+      "link": "https://news.google.com/rss/articles/CBMiR0FVX3lxTFA5ZXdWU19OY3ltRVhIT3lkbFFzbDRTNVFsZDlfc01haFNORWU2MWZRV2RnbV9Ecloyb01iNWpRWmFZYW0zUG8w?oc=5",
+      "outlet": "มหาวิทยาลัยขอนแก่น (KKU)",
+      "publishedAt": "2026-09-28T07:00:00.000Z",
+      "sourceId": "eng",
+      "category": "คณะวิศวกรรมศาสตร์",
+      "image": null,
+      "topic": "activity",
       "imageSrc": null
     },
     {
@@ -3885,6 +3885,17 @@
       "imageSrc": null
     },
     {
+      "title": "วิทยาลัยการคอมพิวเตอร์ มข. จัดงาน \"Computing Fair & CPKKU Open House ครั้งที่ 4\" เปิดเวทีเยาวชนประลองทักษะดิจิทัล พร้อมให้ความรู้หลักสูตรแห่งอนาคต - Khon Kaen University",
+      "link": "https://news.google.com/rss/articles/CBMiR0FVX3lxTFBpVlYwclJabHJzZnFOSTJFNFVuMUZWTm9qek5YbDVPb2xpU3lxeElJaU1FaFdub0JxV1JEYnF3WFhaSTBwRDRJ?oc=5",
+      "outlet": "มหาวิทยาลัยขอนแก่น (KKU)",
+      "publishedAt": "2026-08-20T07:00:00.000Z",
+      "sourceId": "cp",
+      "category": "วิทยาลัยการคอมพิวเตอร์",
+      "image": null,
+      "topic": "study",
+      "imageSrc": null
+    },
+    {
       "title": "รายงานวิเคราะห์ ภาวะการมีงานทำภายในหนึ่งปีของบัณฑิตที่เข้าร่วมโครงการสหกิจศึกษาและการศึกษาเชิงบูรณาการกับการทำงาน คณะวิทยาศาสตร์ มหาวิทยาลัยขอนแก่น ปีการศึกษา 2567",
       "link": "https://sc.kku.ac.th/wp-content/uploads/2026/08/งานเชิงวิเคราะห์_2567_final-เผยแพร่.pdf#new_tab",
       "outlet": "เว็บไซต์คณะ",
@@ -3926,17 +3937,6 @@
       "category": "คณะเศรษฐศาสตร์",
       "image": null,
       "topic": "activity",
-      "imageSrc": null
-    },
-    {
-      "title": "วิทยาลัยการคอมพิวเตอร์ มข. จัดงาน \"Computing Fair & CPKKU Open House ครั้งที่ 4\" เปิดเวทีเยาวชนประลองทักษะดิจิทัล พร้อมให้ความรู้หลักสูตรแห่งอนาคต - Khon Kaen University",
-      "link": "https://news.google.com/rss/articles/CBMiR0FVX3lxTFBpVlYwclJabHJzZnFOSTJFNFVuMUZWTm9qek5YbDVPb2xpU3lxeElJaU1FaFdub0JxV1JEYnF3WFhaSTBwRDRJ?oc=5",
-      "outlet": "มหาวิทยาลัยขอนแก่น (KKU)",
-      "publishedAt": "2026-08-18T07:00:00.000Z",
-      "sourceId": "cp",
-      "category": "วิทยาลัยการคอมพิวเตอร์",
-      "image": null,
-      "topic": "study",
       "imageSrc": null
     },
     {
