@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-30T18:46:10.007Z",
+  "updatedAt": "2026-12-31T00:41:53.191Z",
   "sources": [
     {
       "id": "med",
@@ -1212,6 +1212,17 @@
       "imageSrc": null
     },
     {
+      "title": "ขอเชิญผู้มีจิตศรัทธาร่วมเป็นเจ้าภาพ ผ้าป่าสามัคคีคณะแพทยศาสตร์ มหาวิทยาลัยขอนแก่น ประจำปี 2569",
+      "link": "https://news.google.com/rss/articles/CBMizwJBVV95cUxOdEdWVVNzaXJOdWMtV2wzcExfVUlHVVFvQ2oyVlZwSE9YUm5RNzlWb25UOHQ2OVNRV2p1RldKOHFSX1B3ZnhPQlF1WnFab2xOMFh0djRuam9GbDBIWXNmOTJLNWl0NUZ5TzM0MUcyRENPa0E5LXhoVl90RWJBdlMxSHVxWEJoZ3luUk91bmx1Mk1wY0haeS1aa0pNeTdocTBoYkxhaFUtbDI5bGR1MjZ6cllYczhKWklPNVlkQ2FFM0RROVh4Q1cwcm9feTM5eEJqaXdPc2h1UW0zWlVSZnloM2hJM3R1SFZaSFVMUThZY29JM21BLW9yRjFaVnB1SXVZMEFrWWpNeWNWUjd2a1dMekxTb2R3VF9QSzRDWHpXWEh0cUZkaHlFYlp4YVlab1p2N2o2Rjg4aEtSRzVwQl91SnRkdnJ2NWEtbWctM1N1WQ?oc=5",
+      "outlet": "มหาวิทยาลัยขอนแก่น (KKU)",
+      "publishedAt": "2026-11-27T08:00:00.000Z",
+      "sourceId": "med",
+      "category": "คณะแพทยศาสตร์",
+      "image": null,
+      "topic": "other",
+      "imageSrc": null
+    },
+    {
       "title": "มข. ร่วมทำบุญตักบาตร เนื่องในโอกาสครบรอบ 48 ปี บัณฑิตวิทยาลัย สืบสานประเพณีอันดีงาม เสริมสิริมงคล",
       "link": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE54aTJMWTV3RFpka0t1Yk5fZmtLZU41VTE1VFJhYkZyczZhdG1lNjFKNTR6ZW1KbG4xbl9nanB3WE83WEZNZ2tZ?oc=5",
       "outlet": "มหาวิทยาลัยขอนแก่น (KKU)",
@@ -1231,17 +1242,6 @@
       "category": "มข.",
       "image": null,
       "topic": "study",
-      "imageSrc": null
-    },
-    {
-      "title": "ขอเชิญผู้มีจิตศรัทธาร่วมเป็นเจ้าภาพ ผ้าป่าสามัคคีคณะแพทยศาสตร์ มหาวิทยาลัยขอนแก่น ประจำปี 2569",
-      "link": "https://news.google.com/rss/articles/CBMizwJBVV95cUxOdEdWVVNzaXJOdWMtV2wzcExfVUlHVVFvQ2oyVlZwSE9YUm5RNzlWb25UOHQ2OVNRV2p1RldKOHFSX1B3ZnhPQlF1WnFab2xOMFh0djRuam9GbDBIWXNmOTJLNWl0NUZ5TzM0MUcyRENPa0E5LXhoVl90RWJBdlMxSHVxWEJoZ3luUk91bmx1Mk1wY0haeS1aa0pNeTdocTBoYkxhaFUtbDI5bGR1MjZ6cllYczhKWklPNVlkQ2FFM0RROVh4Q1cwcm9feTM5eEJqaXdPc2h1UW0zWlVSZnloM2hJM3R1SFZaSFVMUThZY29JM21BLW9yRjFaVnB1SXVZMEFrWWpNeWNWUjd2a1dMekxTb2R3VF9QSzRDWHpXWEh0cUZkaHlFYlp4YVlab1p2N2o2Rjg4aEtSRzVwQl91SnRkdnJ2NWEtbWctM1N1WQ?oc=5",
-      "outlet": "มหาวิทยาลัยขอนแก่น (KKU)",
-      "publishedAt": "2026-11-27T08:00:00.000Z",
-      "sourceId": "med",
-      "category": "คณะแพทยศาสตร์",
-      "image": null,
-      "topic": "other",
       "imageSrc": null
     },
     {
@@ -2710,7 +2710,7 @@
     {
       "title": "Night to Remember | 40YEARS VET KKU : Charity Concert คอนเสิร์ตการกุศล คณะสัตวแพทยศาสตร์ ม.ขอนแก่น",
       "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBrdVQ0MTQ5OFctXzNFZTc3dlBJc0swN3BkcDVfcWRSRXNvZENMNTlBVllKV0ZtSF9MczBTQkxnQjB5eEU0NlBMY0hFNklqVjNLbnJSdWRQaDF0aGs?oc=5",
-      "outlet": "CH3Plus.com",
+      "outlet": "ช่อง3",
       "publishedAt": "2026-10-15T07:00:00.000Z",
       "sourceId": "vet",
       "category": "คณะสัตวแพทยศาสตร์",
@@ -3115,17 +3115,6 @@
       "imageSrc": null
     },
     {
-      "title": "คณะเภสัชศาสตร์ มข. สร้างพื้นที่แห่งการพบกันระหว่างอาจารย์และนักศึกษา เดินหน้าดูแลอย่างรอบด้าน พร้อมเสริมระบบให้คำปรึกษา “พื้นที่คนฟัง” - Khon Kaen University",
-      "link": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE9ENFBxYUl6Yk5oTFhKSkh1b090UWxNeFRmbHFaUFlKS1BHMkY1SWQ0NE9mT2ZTZzBDUk5vZ3BPUDAtdHp0aFNz?oc=5",
-      "outlet": "มหาวิทยาลัยขอนแก่น (KKU)",
-      "publishedAt": "2026-09-28T07:00:00.000Z",
-      "sourceId": "pharm",
-      "category": "คณะเภสัชศาสตร์",
-      "image": null,
-      "topic": "other",
-      "imageSrc": null
-    },
-    {
       "title": "คณะวิศวกรรมศาสตร์ มหาวิทยาลัยขอนแก่น ร่วมกับ กลุ่มมิตรผล จัดกิจกรรมศึกษาดูงาน เสริมประสบการณ์จริงด้านวิศวกรรมอุตสาหการ - Khon Kaen University",
       "link": "https://news.google.com/rss/articles/CBMiR0FVX3lxTFA5ZXdWU19OY3ltRVhIT3lkbFFzbDRTNVFsZDlfc01haFNORWU2MWZRV2RnbV9Ecloyb01iNWpRWmFZYW0zUG8w?oc=5",
       "outlet": "มหาวิทยาลัยขอนแก่น (KKU)",
@@ -3145,6 +3134,17 @@
       "category": "คณะศึกษาศาสตร์",
       "image": null,
       "topic": "research",
+      "imageSrc": null
+    },
+    {
+      "title": "คณะเภสัชศาสตร์ มข. สร้างพื้นที่แห่งการพบกันระหว่างอาจารย์และนักศึกษา เดินหน้าดูแลอย่างรอบด้าน พร้อมเสริมระบบให้คำปรึกษา “พื้นที่คนฟัง” - Khon Kaen University",
+      "link": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE9ENFBxYUl6Yk5oTFhKSkh1b090UWxNeFRmbHFaUFlKS1BHMkY1SWQ0NE9mT2ZTZzBDUk5vZ3BPUDAtdHp0aFNz?oc=5",
+      "outlet": "มหาวิทยาลัยขอนแก่น (KKU)",
+      "publishedAt": "2026-09-28T07:00:00.000Z",
+      "sourceId": "pharm",
+      "category": "คณะเภสัชศาสตร์",
+      "image": null,
+      "topic": "other",
       "imageSrc": null
     },
     {
@@ -3885,17 +3885,6 @@
       "imageSrc": null
     },
     {
-      "title": "วิทยาลัยการคอมพิวเตอร์ มข. จัดงาน \"Computing Fair & CPKKU Open House ครั้งที่ 4\" เปิดเวทีเยาวชนประลองทักษะดิจิทัล พร้อมให้ความรู้หลักสูตรแห่งอนาคต - Khon Kaen University",
-      "link": "https://news.google.com/rss/articles/CBMiR0FVX3lxTFBpVlYwclJabHJzZnFOSTJFNFVuMUZWTm9qek5YbDVPb2xpU3lxeElJaU1FaFdub0JxV1JEYnF3WFhaSTBwRDRJ?oc=5",
-      "outlet": "มหาวิทยาลัยขอนแก่น (KKU)",
-      "publishedAt": "2026-08-20T07:00:00.000Z",
-      "sourceId": "cp",
-      "category": "วิทยาลัยการคอมพิวเตอร์",
-      "image": null,
-      "topic": "study",
-      "imageSrc": null
-    },
-    {
       "title": "รายงานวิเคราะห์ ภาวะการมีงานทำภายในหนึ่งปีของบัณฑิตที่เข้าร่วมโครงการสหกิจศึกษาและการศึกษาเชิงบูรณาการกับการทำงาน คณะวิทยาศาสตร์ มหาวิทยาลัยขอนแก่น ปีการศึกษา 2567",
       "link": "https://sc.kku.ac.th/wp-content/uploads/2026/08/งานเชิงวิเคราะห์_2567_final-เผยแพร่.pdf#new_tab",
       "outlet": "เว็บไซต์คณะ",
@@ -3937,6 +3926,17 @@
       "category": "คณะเศรษฐศาสตร์",
       "image": null,
       "topic": "activity",
+      "imageSrc": null
+    },
+    {
+      "title": "วิทยาลัยการคอมพิวเตอร์ มข. จัดงาน \"Computing Fair & CPKKU Open House ครั้งที่ 4\" เปิดเวทีเยาวชนประลองทักษะดิจิทัล พร้อมให้ความรู้หลักสูตรแห่งอนาคต - Khon Kaen University",
+      "link": "https://news.google.com/rss/articles/CBMiR0FVX3lxTFBpVlYwclJabHJzZnFOSTJFNFVuMUZWTm9qek5YbDVPb2xpU3lxeElJaU1FaFdub0JxV1JEYnF3WFhaSTBwRDRJ?oc=5",
+      "outlet": "มหาวิทยาลัยขอนแก่น (KKU)",
+      "publishedAt": "2026-08-18T07:00:00.000Z",
+      "sourceId": "cp",
+      "category": "วิทยาลัยการคอมพิวเตอร์",
+      "image": null,
+      "topic": "study",
       "imageSrc": null
     },
     {
@@ -4336,17 +4336,6 @@
       "imageSrc": null
     },
     {
-      "title": "คณะสหวิทยาการ มข. จับมือ HEX ออสเตรเลีย จัดการแข่งขัน ISKKU x HEX Agri-Innovation Challenge 2026 คิดค้นผลิตภัณฑ์สารสกัดจากสับปะรดสู่ไอเดียเปลี่ยนโลก - Khon Kaen University",
-      "link": "https://news.google.com/rss/articles/CBMiR0FVX3lxTFBwZ25TT2l3UnludWlOeWNWN2tpMFNVOGRWdmV5WlVNVm40bWpTcXBQYW9keUhlVXBxbjN0SHh6WEs5T2czR0JV?oc=5",
-      "outlet": "มหาวิทยาลัยขอนแก่น (KKU)",
-      "publishedAt": "2026-07-31T07:00:00.000Z",
-      "sourceId": "is",
-      "category": "คณะสหวิทยาการ (หนองคาย)",
-      "image": null,
-      "topic": "activity",
-      "imageSrc": null
-    },
-    {
       "title": "มาแล้ว! เกณฑ์ TCAS70 แพทยศาสตร์ ม.ขอนแก่น ครบทุกรอบ รวม 288 ที่นั่ง",
       "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE5RSnB3RnU4RTFwalFpaWxyRFJBOWJQalN5UndCV2NDRW42Q1dFSFJCeGhxYm9HdGprcFVSS0xhQl9HRE5Ca2VPdg?oc=5",
       "outlet": "Dek-D.com",
@@ -4355,6 +4344,17 @@
       "category": "คณะแพทยศาสตร์",
       "image": null,
       "topic": "study",
+      "imageSrc": null
+    },
+    {
+      "title": "คณะสหวิทยาการ มข. จับมือ HEX ออสเตรเลีย จัดการแข่งขัน ISKKU x HEX Agri-Innovation Challenge 2026 คิดค้นผลิตภัณฑ์สารสกัดจากสับปะรดสู่ไอเดียเปลี่ยนโลก - Khon Kaen University",
+      "link": "https://news.google.com/rss/articles/CBMiR0FVX3lxTFBwZ25TT2l3UnludWlOeWNWN2tpMFNVOGRWdmV5WlVNVm40bWpTcXBQYW9keUhlVXBxbjN0SHh6WEs5T2czR0JV?oc=5",
+      "outlet": "มหาวิทยาลัยขอนแก่น (KKU)",
+      "publishedAt": "2026-07-31T07:00:00.000Z",
+      "sourceId": "is",
+      "category": "คณะสหวิทยาการ (หนองคาย)",
+      "image": null,
+      "topic": "activity",
       "imageSrc": null
     },
     {
