@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-31T00:41:53.191Z",
+  "updatedAt": "2026-12-31T08:40:53.528Z",
   "sources": [
     {
       "id": "med",
@@ -1223,23 +1223,23 @@
       "imageSrc": null
     },
     {
-      "title": "มข. ร่วมทำบุญตักบาตร เนื่องในโอกาสครบรอบ 48 ปี บัณฑิตวิทยาลัย สืบสานประเพณีอันดีงาม เสริมสิริมงคล",
-      "link": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE54aTJMWTV3RFpka0t1Yk5fZmtLZU41VTE1VFJhYkZyczZhdG1lNjFKNTR6ZW1KbG4xbl9nanB3WE83WEZNZ2tZ?oc=5",
-      "outlet": "มหาวิทยาลัยขอนแก่น (KKU)",
-      "publishedAt": "2026-11-27T08:00:00.000Z",
-      "sourceId": "gs",
-      "category": "บัณฑิตวิทยาลัย",
-      "image": null,
-      "topic": "study",
-      "imageSrc": null
-    },
-    {
       "title": "🎓 มหาวิทยาลัยขอนแก่น ประกาศกำหนดวันและลำดับการเข้ารับพระราชทานปริญญาบัตร ประจำปี พ.ศ. 2569",
       "link": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE9maGJQczF0dkhydlg2VGwtamQ5Tzh5WGFiYVRPWGh2NDY3WjBIdlpsWDg4d3dQbkNtbGszTXEwUHd2MEUzbkFR?oc=5",
       "outlet": "มหาวิทยาลัยขอนแก่น (KKU)",
       "publishedAt": "2026-11-27T08:00:00.000Z",
       "sourceId": "kku",
       "category": "มข.",
+      "image": null,
+      "topic": "study",
+      "imageSrc": null
+    },
+    {
+      "title": "มข. ร่วมทำบุญตักบาตร เนื่องในโอกาสครบรอบ 48 ปี บัณฑิตวิทยาลัย สืบสานประเพณีอันดีงาม เสริมสิริมงคล",
+      "link": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE54aTJMWTV3RFpka0t1Yk5fZmtLZU41VTE1VFJhYkZyczZhdG1lNjFKNTR6ZW1KbG4xbl9nanB3WE83WEZNZ2tZ?oc=5",
+      "outlet": "มหาวิทยาลัยขอนแก่น (KKU)",
+      "publishedAt": "2026-11-27T08:00:00.000Z",
+      "sourceId": "gs",
+      "category": "บัณฑิตวิทยาลัย",
       "image": null,
       "topic": "study",
       "imageSrc": null
@@ -1344,17 +1344,6 @@
       "imageSrc": null
     },
     {
-      "title": "คณะวิศวกรรมศาสตร์ มข. รับอาจารย์ AI–Cybersecurity เลข 92222 วุฒิ ป.เอก ปิด 11 ม.ค. 2570",
-      "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPc2JYMmlZRVNyem1Db2szaUtXRm9ZTXFCRmxqalhIZ29yaE0tMlJXaXVJVGtyYm5VVVItS3VHZklnYkR0eFkydE9zSEtWWVhoUTlweXE0YzgwUTlKNTV4QjBscmRGeHk5MGEtZWVwREJJcTZxMVh4QjQxb1ZRM1l3SHhQSnpKN1pRUkE?oc=5",
-      "outlet": "ขอนแก่นลิงก์ Khon Kaen Link",
-      "publishedAt": "2026-11-23T08:00:00.000Z",
-      "sourceId": "vet",
-      "category": "คณะสัตวแพทยศาสตร์",
-      "image": null,
-      "topic": "study",
-      "imageSrc": null
-    },
-    {
       "title": "นาฏศิลป์ มข. ก้าวสู่เวทีนานาชาติ ยกระดับศักยภาพนักศึกษา สร้างเครือข่ายศิลปวัฒนธรรมไทย–จีน",
       "link": "https://news.google.com/rss/articles/CBMiR0FVX3lxTFBRejBMUHZ4T0xJcGtVQWF1YmR5OTdLUXczaVVvM1NuTWdhUVhRckFvSGxUZk9JUW9nME1PSVMtbFNEbWs1dFNR?oc=5",
       "outlet": "มหาวิทยาลัยขอนแก่น (KKU)",
@@ -1363,6 +1352,17 @@
       "category": "คณะศิลปกรรมศาสตร์",
       "image": null,
       "topic": "other",
+      "imageSrc": null
+    },
+    {
+      "title": "คณะวิศวกรรมศาสตร์ มข. รับอาจารย์ AI–Cybersecurity เลข 92222 วุฒิ ป.เอก ปิด 11 ม.ค. 2570",
+      "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPc2JYMmlZRVNyem1Db2szaUtXRm9ZTXFCRmxqalhIZ29yaE0tMlJXaXVJVGtyYm5VVVItS3VHZklnYkR0eFkydE9zSEtWWVhoUTlweXE0YzgwUTlKNTV4QjBscmRGeHk5MGEtZWVwREJJcTZxMVh4QjQxb1ZRM1l3SHhQSnpKN1pRUkE?oc=5",
+      "outlet": "ขอนแก่นลิงก์ Khon Kaen Link",
+      "publishedAt": "2026-11-23T08:00:00.000Z",
+      "sourceId": "vet",
+      "category": "คณะสัตวแพทยศาสตร์",
+      "image": null,
+      "topic": "study",
       "imageSrc": null
     },
     {
@@ -2631,23 +2631,23 @@
       "imageSrc": null
     },
     {
-      "title": "โรงเรียนเตรียมอุดมศึกษา คว้าแชมป์! การแข่งขันตอบปัญหาทางเศรษฐศาสตร์ นานาชาติ ประจำปี 2569 (Economics International Quiz Competition 2026)",
-      "link": "https://news.google.com/rss/articles/CBMiR0FVX3lxTFBXLXhyd2E1ZkdEUl83NnNDVjk1SVBnYVZrdXBGOWpZLW02d1VKUU5IMEVCQnFkR0wzRWFILVF0RFlfNnFQY3FV?oc=5",
-      "outlet": "มหาวิทยาลัยขอนแก่น (KKU)",
-      "publishedAt": "2026-10-20T07:00:00.000Z",
-      "sourceId": "econ",
-      "category": "คณะเศรษฐศาสตร์",
-      "image": null,
-      "topic": "activity",
-      "imageSrc": null
-    },
-    {
       "title": "สมเด็จพระกนิษฐาธิราชเจ้า กรมสมเด็จพระเทพรัตนราชสุดาฯ เสด็จฯ ทอดพระเนตรศักยภาพทางการแพทย์ มข. และนิทรรศการ “บริการสุขภาพสู่ชุมชน” - Khon Kaen University",
       "link": "https://news.google.com/rss/articles/CBMiR0FVX3lxTFBzU1M4cGFPMk9GNWw2dEdFVnJVckN0aXVHTUZ4cmZfMXZYR1ZxbHQtVHo3V3ZrZ1dRX1VBaGQzUm1reWo5SUhN?oc=5",
       "outlet": "มหาวิทยาลัยขอนแก่น (KKU)",
       "publishedAt": "2026-10-20T07:00:00.000Z",
       "sourceId": "med",
       "category": "คณะแพทยศาสตร์",
+      "image": null,
+      "topic": "activity",
+      "imageSrc": null
+    },
+    {
+      "title": "โรงเรียนเตรียมอุดมศึกษา คว้าแชมป์! การแข่งขันตอบปัญหาทางเศรษฐศาสตร์ นานาชาติ ประจำปี 2569 (Economics International Quiz Competition 2026)",
+      "link": "https://news.google.com/rss/articles/CBMiR0FVX3lxTFBXLXhyd2E1ZkdEUl83NnNDVjk1SVBnYVZrdXBGOWpZLW02d1VKUU5IMEVCQnFkR0wzRWFILVF0RFlfNnFQY3FV?oc=5",
+      "outlet": "มหาวิทยาลัยขอนแก่น (KKU)",
+      "publishedAt": "2026-10-20T07:00:00.000Z",
+      "sourceId": "econ",
+      "category": "คณะเศรษฐศาสตร์",
       "image": null,
       "topic": "activity",
       "imageSrc": null
@@ -3885,6 +3885,17 @@
       "imageSrc": null
     },
     {
+      "title": "วิทยาลัยการคอมพิวเตอร์ มข. จัดงาน \"Computing Fair & CPKKU Open House ครั้งที่ 4\" เปิดเวทีเยาวชนประลองทักษะดิจิทัล พร้อมให้ความรู้หลักสูตรแห่งอนาคต - Khon Kaen University",
+      "link": "https://news.google.com/rss/articles/CBMiR0FVX3lxTFBpVlYwclJabHJzZnFOSTJFNFVuMUZWTm9qek5YbDVPb2xpU3lxeElJaU1FaFdub0JxV1JEYnF3WFhaSTBwRDRJ?oc=5",
+      "outlet": "มหาวิทยาลัยขอนแก่น (KKU)",
+      "publishedAt": "2026-08-20T07:00:00.000Z",
+      "sourceId": "cp",
+      "category": "วิทยาลัยการคอมพิวเตอร์",
+      "image": null,
+      "topic": "study",
+      "imageSrc": null
+    },
+    {
       "title": "รายงานวิเคราะห์ ภาวะการมีงานทำภายในหนึ่งปีของบัณฑิตที่เข้าร่วมโครงการสหกิจศึกษาและการศึกษาเชิงบูรณาการกับการทำงาน คณะวิทยาศาสตร์ มหาวิทยาลัยขอนแก่น ปีการศึกษา 2567",
       "link": "https://sc.kku.ac.th/wp-content/uploads/2026/08/งานเชิงวิเคราะห์_2567_final-เผยแพร่.pdf#new_tab",
       "outlet": "เว็บไซต์คณะ",
@@ -3926,17 +3937,6 @@
       "category": "คณะเศรษฐศาสตร์",
       "image": null,
       "topic": "activity",
-      "imageSrc": null
-    },
-    {
-      "title": "วิทยาลัยการคอมพิวเตอร์ มข. จัดงาน \"Computing Fair & CPKKU Open House ครั้งที่ 4\" เปิดเวทีเยาวชนประลองทักษะดิจิทัล พร้อมให้ความรู้หลักสูตรแห่งอนาคต - Khon Kaen University",
-      "link": "https://news.google.com/rss/articles/CBMiR0FVX3lxTFBpVlYwclJabHJzZnFOSTJFNFVuMUZWTm9qek5YbDVPb2xpU3lxeElJaU1FaFdub0JxV1JEYnF3WFhaSTBwRDRJ?oc=5",
-      "outlet": "มหาวิทยาลัยขอนแก่น (KKU)",
-      "publishedAt": "2026-08-18T07:00:00.000Z",
-      "sourceId": "cp",
-      "category": "วิทยาลัยการคอมพิวเตอร์",
-      "image": null,
-      "topic": "study",
       "imageSrc": null
     },
     {
