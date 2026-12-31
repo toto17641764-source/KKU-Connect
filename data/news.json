@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-31T08:40:53.528Z",
+  "updatedAt": "2026-12-31T17:34:01.115Z",
   "sources": [
     {
       "id": "med",
@@ -1209,17 +1209,6 @@
       "category": "คณะวิทยาศาสตร์",
       "image": null,
       "topic": "activity",
-      "imageSrc": null
-    },
-    {
-      "title": "ขอเชิญผู้มีจิตศรัทธาร่วมเป็นเจ้าภาพ ผ้าป่าสามัคคีคณะแพทยศาสตร์ มหาวิทยาลัยขอนแก่น ประจำปี 2569",
-      "link": "https://news.google.com/rss/articles/CBMizwJBVV95cUxOdEdWVVNzaXJOdWMtV2wzcExfVUlHVVFvQ2oyVlZwSE9YUm5RNzlWb25UOHQ2OVNRV2p1RldKOHFSX1B3ZnhPQlF1WnFab2xOMFh0djRuam9GbDBIWXNmOTJLNWl0NUZ5TzM0MUcyRENPa0E5LXhoVl90RWJBdlMxSHVxWEJoZ3luUk91bmx1Mk1wY0haeS1aa0pNeTdocTBoYkxhaFUtbDI5bGR1MjZ6cllYczhKWklPNVlkQ2FFM0RROVh4Q1cwcm9feTM5eEJqaXdPc2h1UW0zWlVSZnloM2hJM3R1SFZaSFVMUThZY29JM21BLW9yRjFaVnB1SXVZMEFrWWpNeWNWUjd2a1dMekxTb2R3VF9QSzRDWHpXWEh0cUZkaHlFYlp4YVlab1p2N2o2Rjg4aEtSRzVwQl91SnRkdnJ2NWEtbWctM1N1WQ?oc=5",
-      "outlet": "มหาวิทยาลัยขอนแก่น (KKU)",
-      "publishedAt": "2026-11-27T08:00:00.000Z",
-      "sourceId": "med",
-      "category": "คณะแพทยศาสตร์",
-      "image": null,
-      "topic": "other",
       "imageSrc": null
     },
     {
@@ -4394,7 +4383,7 @@
       "title": "“วิศวะ มข. โชว์ศักยภาพด้านหุ่นยนต์ กวาด 3 ทอง 2 เงิน เวทีแข่งขันฝีมือแรงงานแห่งชาติ ครั้งที่ 31 ระดับภาค",
       "link": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE9DOHpjR3AyZjF0QnFiU2sxbjRneTJNMVBSdi0zMzhPRFJQbjR0eGg4VXpQUHpDSHhIWDBvMDIydnNnWHJzcktv?oc=5",
       "outlet": "มหาวิทยาลัยขอนแก่น (KKU)",
-      "publishedAt": "2026-07-27T04:12:36.000Z",
+      "publishedAt": "2026-07-27T07:00:00.000Z",
       "sourceId": "eng",
       "category": "คณะวิศวกรรมศาสตร์",
       "image": null,
@@ -4661,6 +4650,17 @@
       "publishedAt": "2026-07-16T07:00:00.000Z",
       "sourceId": "sci",
       "category": "คณะวิทยาศาสตร์",
+      "image": null,
+      "topic": "activity",
+      "imageSrc": null
+    },
+    {
+      "title": "นศ.สถาปัตย์ มข.คว้า 5 รางวัล ประกวดวิทยานิพนธ์ทางสถาปัตยกรรมดีเด่น ประจำปี 2026 (TOY arch 2026)",
+      "link": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE5sWkJBYVJpYUhoUUkzRjFDZk1RQ3pWcEJUQ19Pam1FaVpoOXdJX2hydkZSVktNLVBiOUFJckZnbTA0ZEVvNlJz?oc=5",
+      "outlet": "มหาวิทยาลัยขอนแก่น (KKU)",
+      "publishedAt": "2026-07-14T07:00:00.000Z",
+      "sourceId": "arch",
+      "category": "คณะสถาปัตยกรรมศาสตร์",
       "image": null,
       "topic": "activity",
       "imageSrc": null
