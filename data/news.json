@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-31T22:52:59.996Z",
+  "updatedAt": "2027-01-01T04:11:16.716Z",
   "sources": [
     {
       "id": "med",
@@ -709,7 +709,7 @@
       "title": "มหาวิทยาลัยขอนแก่น ประกาศรายชื่อนักศึกษาโครงการแลกเปลี่ยนวัฒนธรรม",
       "link": "https://news.google.com/rss/articles/CBMiqAJBVV95cUxOd2lodGZRbUhXbWh1dnp2NHpsdWtjM1VqWFU4V1BFYWVoMXg3a0EzMTFna2FsYXVYT0I5b1l6bDdsTDFBdWxWWERMQnBWRm43QkNsdnhiaHYybmlEdmt4eTV0cHNlaEItQmx6cnZzMWdJRlBDZW5KSzVGdzl0amFwSzF6OFlWWm5fM2E0VVNUSFM2Yi1tdUI0UWY0TTFxcGhsZ3FUbXgweXhJSzBqVVl1Wm1lT3FyaE1lamctdjdrdzUtemJ6WEUzWEgzdDVTOTBieUJSSllCUkNQbHBnU0huVGk3b1lzbkxnWXo0bldSMERDeWtGc2VRajJrVWRFOEFqUjlaTmo3aDdwZGpuV200NjExYzAzY0FzNElacy0tdkoxUzQ1TzFUUg?oc=5",
       "outlet": "ศูนย์ต่อต้านข่าวปลอม ประเทศไทย",
-      "publishedAt": "2026-12-15T09:00:30.000Z",
+      "publishedAt": "2026-12-15T08:00:00.000Z",
       "sourceId": "cp",
       "category": "วิทยาลัยการคอมพิวเตอร์",
       "image": null,
@@ -1091,23 +1091,23 @@
       "imageSrc": null
     },
     {
+      "title": "คณะพยาบาลศาสตร์ มข. รับอาจารย์ เลข 31706 วุฒิ ป.เอก เงินเดือน 37,90…",
+      "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1NXzljNGtqcGRmcVl0Mk9URWVtUFF6ZGFBbWdJNjh2V29EVF8zWVlrbHk2RnFpQ01SMkZ2OWFseDRwdzJqMUdhVkdfeXJRTm9vNDlLbi02U2c1QklvRFhoUGM4Yw?oc=5",
+      "outlet": "ขอนแก่นลิงก์ Khon Kaen Link",
+      "publishedAt": "2026-11-30T08:00:00.000Z",
+      "sourceId": "vet",
+      "category": "คณะสัตวแพทยศาสตร์",
+      "image": null,
+      "topic": "study",
+      "imageSrc": null
+    },
+    {
       "title": "บัณฑิตวิทยาลัย มหาวิทยาลัยขอนแก่น จัดงานวันคล้ายวันสถาปนาครบรอบ 48 ปี ชูแนวคิด “สร้างคุณค่า และพัฒนาสู่ความเป็นเลิศ” พร้อมจัดพิธีเชิดชูเกียรติผู้สร้างสรรค์ผลงานสู่ความเป็นเลิศ ประจำปี 2569 - Khon Kaen University",
       "link": "https://news.google.com/rss/articles/CBMiR0FVX3lxTFBCb25BRHVGV0pxc24yNXNfVm9mcUp6aEluckxYZno1YjA2TTEzb2JOR19sd1p5OTY2dXh5VE9ETzhpQ19IWlJJ?oc=5",
       "outlet": "มหาวิทยาลัยขอนแก่น (KKU)",
       "publishedAt": "2026-11-30T08:00:00.000Z",
       "sourceId": "kku",
       "category": "มข.",
-      "image": null,
-      "topic": "study",
-      "imageSrc": null
-    },
-    {
-      "title": "คณะพยาบาลศาสตร์ มข. รับอาจารย์ เลข 31706 วุฒิ ป.เอก เงินเดือน 37,90…",
-      "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1NXzljNGtqcGRmcVl0Mk9URWVtUFF6ZGFBbWdJNjh2V29EVF8zWVlrbHk2RnFpQ01SMkZ2OWFseDRwdzJqMUdhVkdfeXJRTm9vNDlLbi02U2c1QklvRFhoUGM4Yw?oc=5",
-      "outlet": "ขอนแก่นลิงก์ Khon Kaen Link",
-      "publishedAt": "2026-11-30T08:00:00.000Z",
-      "sourceId": "nurse",
-      "category": "คณะพยาบาลศาสตร์",
       "image": null,
       "topic": "study",
       "imageSrc": null
@@ -1344,17 +1344,6 @@
       "imageSrc": null
     },
     {
-      "title": "นาฏศิลป์ มข. ก้าวสู่เวทีนานาชาติ ยกระดับศักยภาพนักศึกษา สร้างเครือข่ายศิลปวัฒนธรรมไทย–จีน",
-      "link": "https://news.google.com/rss/articles/CBMiR0FVX3lxTFBRejBMUHZ4T0xJcGtVQWF1YmR5OTdLUXczaVVvM1NuTWdhUVhRckFvSGxUZk9JUW9nME1PSVMtbFNEbWs1dFNR?oc=5",
-      "outlet": "มหาวิทยาลัยขอนแก่น (KKU)",
-      "publishedAt": "2026-11-23T08:00:00.000Z",
-      "sourceId": "fa",
-      "category": "คณะศิลปกรรมศาสตร์",
-      "image": null,
-      "topic": "other",
-      "imageSrc": null
-    },
-    {
       "title": "คณะวิศวกรรมศาสตร์ มข. รับอาจารย์ AI–Cybersecurity เลข 92222 วุฒิ ป.เอก ปิด 11 ม.ค. 2570",
       "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPc2JYMmlZRVNyem1Db2szaUtXRm9ZTXFCRmxqalhIZ29yaE0tMlJXaXVJVGtyYm5VVVItS3VHZklnYkR0eFkydE9zSEtWWVhoUTlweXE0YzgwUTlKNTV4QjBscmRGeHk5MGEtZWVwREJJcTZxMVh4QjQxb1ZRM1l3SHhQSnpKN1pRUkE?oc=5",
       "outlet": "ขอนแก่นลิงก์ Khon Kaen Link",
@@ -1363,6 +1352,17 @@
       "category": "คณะสัตวแพทยศาสตร์",
       "image": null,
       "topic": "study",
+      "imageSrc": null
+    },
+    {
+      "title": "นาฏศิลป์ มข. ก้าวสู่เวทีนานาชาติ ยกระดับศักยภาพนักศึกษา สร้างเครือข่ายศิลปวัฒนธรรมไทย–จีน",
+      "link": "https://news.google.com/rss/articles/CBMiR0FVX3lxTFBRejBMUHZ4T0xJcGtVQWF1YmR5OTdLUXczaVVvM1NuTWdhUVhRckFvSGxUZk9JUW9nME1PSVMtbFNEbWs1dFNR?oc=5",
+      "outlet": "มหาวิทยาลัยขอนแก่น (KKU)",
+      "publishedAt": "2026-11-23T08:00:00.000Z",
+      "sourceId": "fa",
+      "category": "คณะศิลปกรรมศาสตร์",
+      "image": null,
+      "topic": "other",
       "imageSrc": null
     },
     {
@@ -1795,17 +1795,6 @@
       "imageSrc": null
     },
     {
-      "title": "คณะเกษตรศาสตร์ มข. จัดค่ายอาสาพัฒนาและเผยแพร่วิชาการเกษตร นำความรู้สู่ชุมชน สร้างจิตอาสาและเรียนรู้วิถีชีวิตท้องถิ่น - Khon Kaen University",
-      "link": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE1HVFFRY1l3NVVFWEpoMlNBUXBleEZ6Qkxud1V2WFBoMU9mdTN6NlNrT0Jfd1JXYVBUS0ZXWGR3bHJYejUzSGtz?oc=5",
-      "outlet": "มหาวิทยาลัยขอนแก่น (KKU)",
-      "publishedAt": "2026-11-13T08:00:00.000Z",
-      "sourceId": "agri",
-      "category": "คณะเกษตรศาสตร์",
-      "image": null,
-      "topic": "activity",
-      "imageSrc": null
-    },
-    {
       "title": "คณะเภสัชศาสตร์ มข. นำนักศึกษา 7 คน ร่วมโครงการแลกเปลี่ยนระยะสั้น ณ University of Toyama ประเทศญี่ปุ่น",
       "link": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE80MjNhN0dXdXNqTG9Rd19VWm96YW5UODRBR2M0MlFyNUdPUnc4S0NtN3ljR0VoLTZjU1duN1MtSkl2Y2d4a29N?oc=5",
       "outlet": "มหาวิทยาลัยขอนแก่น (KKU)",
@@ -1825,6 +1814,17 @@
       "category": "คณะเทคโนโลยี",
       "image": null,
       "topic": "research",
+      "imageSrc": null
+    },
+    {
+      "title": "คณะเกษตรศาสตร์ มข. จัดค่ายอาสาพัฒนาและเผยแพร่วิชาการเกษตร นำความรู้สู่ชุมชน สร้างจิตอาสาและเรียนรู้วิถีชีวิตท้องถิ่น - Khon Kaen University",
+      "link": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE1HVFFRY1l3NVVFWEpoMlNBUXBleEZ6Qkxud1V2WFBoMU9mdTN6NlNrT0Jfd1JXYVBUS0ZXWGR3bHJYejUzSGtz?oc=5",
+      "outlet": "มหาวิทยาลัยขอนแก่น (KKU)",
+      "publishedAt": "2026-11-13T08:00:00.000Z",
+      "sourceId": "agri",
+      "category": "คณะเกษตรศาสตร์",
+      "image": null,
+      "topic": "activity",
       "imageSrc": null
     },
     {
