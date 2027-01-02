@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2027-01-01T21:09:53.357Z",
+  "updatedAt": "2027-01-02T02:17:34.727Z",
   "sources": [
     {
       "id": "med",
@@ -265,17 +265,6 @@
     }
   ],
   "items": [
-    {
-      "title": "บัณฑิตวิทยาลัย มข. จัดงานปฐมนิเทศนักศึกษาใหม่ หลักสูตรสาขาวิชาร่วม ประจำภาคปลาย ปีการศึกษา 2569 เตรียมความพร้อมสู่ก้าวใหม่แห่งการเรียนรู้ - Khon Kaen University",
-      "link": "https://news.google.com/rss/articles/CBMizAJBVV95cUxNU2szaF9ZUUZOOTZ0VEZ1RzNZVE4wdWJGdmNZNkJuWUdGZmZya012NHNsblhjVFhLcnJuQ25fc05qaVNrdUxvbjduYU52b2tnWXRudEpfTVlEd25fTmQtNXVCZzJfOUZUU3hIenVKWk1qekFqbGlid0E2WDlnckx0Q3lWcWhqV0NDZi00Zk5QMWhKNk9iWl9ILURTME5zN2c4bVNWYzVmT3FQMDNmcTUzakRyUlc1OWxZUXhKanI3WXktZlQ0aDNsZHN1cm51TjJUY2lrbU90YVJ4RmRmb2NiOTVQZjR3dE9tb0tJM1BPamFxdWJqek9yRTRwRXpRc0JicWRxX2Q0UGJWNG5WdXVlbmZHWkJuU01zQUlJNUtXSTI1c0JqTVFQNnRpSl91UnpvQzVuelNTLXhYREw1WjR2N2xZTzN4Z0NINng5bQ?oc=5",
-      "outlet": "มหาวิทยาลัยขอนแก่น (KKU)",
-      "publishedAt": "2027-01-01T02:27:45.000Z",
-      "sourceId": "gs",
-      "category": "บัณฑิตวิทยาลัย",
-      "image": null,
-      "topic": "study",
-      "imageSrc": null
-    },
     {
       "title": "วิทยาศาสตร์บูรณาการ มข. ต้อนรับคณาจารย์จากไทยและมาเลเซีย หารือวิจัยวัสดุนาโนทางการแพทย์และแลกเปลี่ยนนักศึกษา",
       "link": "https://sc.kku.ac.th/news/137435/",
@@ -1117,8 +1106,8 @@
       "link": "https://news.google.com/rss/articles/CBMiR0FVX3lxTFBCb25BRHVGV0pxc24yNXNfVm9mcUp6aEluckxYZno1YjA2TTEzb2JOR19sd1p5OTY2dXh5VE9ETzhpQ19IWlJJ?oc=5",
       "outlet": "มหาวิทยาลัยขอนแก่น (KKU)",
       "publishedAt": "2026-11-30T08:00:00.000Z",
-      "sourceId": "kku",
-      "category": "มข.",
+      "sourceId": "gs",
+      "category": "บัณฑิตวิทยาลัย",
       "image": null,
       "topic": "study",
       "imageSrc": null
@@ -2276,6 +2265,17 @@
       "category": "บัณฑิตวิทยาลัย",
       "image": null,
       "topic": "research",
+      "imageSrc": null
+    },
+    {
+      "title": "บัณฑิตวิทยาลัย มข. จัดงานปฐมนิเทศนักศึกษาใหม่ หลักสูตรสาขาวิชาร่วม ประจำภาคปลาย ปีการศึกษา 2569 เตรียมความพร้อมสู่ก้าวใหม่แห่งการเรียนรู้ - Khon Kaen University",
+      "link": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE5teEc2Rk9wMng1NVhsMkx6d3l5RXNyQnkwdU1CdktDQk0tdDdkQ3dvSVptRnBzdEduaTlTTXhsdlpOVXVBNmww?oc=5",
+      "outlet": "มหาวิทยาลัยขอนแก่น (KKU)",
+      "publishedAt": "2026-11-09T08:00:00.000Z",
+      "sourceId": "gs",
+      "category": "บัณฑิตวิทยาลัย",
+      "image": null,
+      "topic": "study",
       "imageSrc": null
     },
     {
