@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2027-01-02T02:17:34.727Z",
+  "updatedAt": "2027-01-02T10:55:28.680Z",
   "sources": [
     {
       "id": "med",
@@ -265,6 +265,17 @@
     }
   ],
   "items": [
+    {
+      "title": "บัณฑิตวิทยาลัย มข. จัดงานปฐมนิเทศนักศึกษาใหม่ หลักสูตรสาขาวิชาร่วม ประจำภาคปลาย ปีการศึกษา 2569 เตรียมความพร้อมสู่ก้าวใหม่แห่งการเรียนรู้ - Khon Kaen University",
+      "link": "https://news.google.com/rss/articles/CBMizAJBVV95cUxNU2szaF9ZUUZOOTZ0VEZ1RzNZVE4wdWJGdmNZNkJuWUdGZmZya012NHNsblhjVFhLcnJuQ25fc05qaVNrdUxvbjduYU52b2tnWXRudEpfTVlEd25fTmQtNXVCZzJfOUZUU3hIenVKWk1qekFqbGlid0E2WDlnckx0Q3lWcWhqV0NDZi00Zk5QMWhKNk9iWl9ILURTME5zN2c4bVNWYzVmT3FQMDNmcTUzakRyUlc1OWxZUXhKanI3WXktZlQ0aDNsZHN1cm51TjJUY2lrbU90YVJ4RmRmb2NiOTVQZjR3dE9tb0tJM1BPamFxdWJqek9yRTRwRXpRc0JicWRxX2Q0UGJWNG5WdXVlbmZHWkJuU01zQUlJNUtXSTI1c0JqTVFQNnRpSl91UnpvQzVuelNTLXhYREw1WjR2N2xZTzN4Z0NINng5bQ?oc=5",
+      "outlet": "มหาวิทยาลัยขอนแก่น (KKU)",
+      "publishedAt": "2027-01-01T02:27:45.000Z",
+      "sourceId": "gs",
+      "category": "บัณฑิตวิทยาลัย",
+      "image": null,
+      "topic": "study",
+      "imageSrc": null
+    },
     {
       "title": "วิทยาศาสตร์บูรณาการ มข. ต้อนรับคณาจารย์จากไทยและมาเลเซีย หารือวิจัยวัสดุนาโนทางการแพทย์และแลกเปลี่ยนนักศึกษา",
       "link": "https://sc.kku.ac.th/news/137435/",
@@ -1091,23 +1102,23 @@
       "imageSrc": null
     },
     {
-      "title": "คณะพยาบาลศาสตร์ มข. รับอาจารย์ เลข 31706 วุฒิ ป.เอก เงินเดือน 37,90…",
-      "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1NXzljNGtqcGRmcVl0Mk9URWVtUFF6ZGFBbWdJNjh2V29EVF8zWVlrbHk2RnFpQ01SMkZ2OWFseDRwdzJqMUdhVkdfeXJRTm9vNDlLbi02U2c1QklvRFhoUGM4Yw?oc=5",
-      "outlet": "ขอนแก่นลิงก์ Khon Kaen Link",
-      "publishedAt": "2026-11-30T08:00:00.000Z",
-      "sourceId": "vet",
-      "category": "คณะสัตวแพทยศาสตร์",
-      "image": null,
-      "topic": "study",
-      "imageSrc": null
-    },
-    {
       "title": "บัณฑิตวิทยาลัย มหาวิทยาลัยขอนแก่น จัดงานวันคล้ายวันสถาปนาครบรอบ 48 ปี ชูแนวคิด “สร้างคุณค่า และพัฒนาสู่ความเป็นเลิศ” พร้อมจัดพิธีเชิดชูเกียรติผู้สร้างสรรค์ผลงานสู่ความเป็นเลิศ ประจำปี 2569 - Khon Kaen University",
       "link": "https://news.google.com/rss/articles/CBMiR0FVX3lxTFBCb25BRHVGV0pxc24yNXNfVm9mcUp6aEluckxYZno1YjA2TTEzb2JOR19sd1p5OTY2dXh5VE9ETzhpQ19IWlJJ?oc=5",
       "outlet": "มหาวิทยาลัยขอนแก่น (KKU)",
       "publishedAt": "2026-11-30T08:00:00.000Z",
       "sourceId": "gs",
       "category": "บัณฑิตวิทยาลัย",
+      "image": null,
+      "topic": "study",
+      "imageSrc": null
+    },
+    {
+      "title": "คณะพยาบาลศาสตร์ มข. รับอาจารย์ เลข 31706 วุฒิ ป.เอก เงินเดือน 37,90…",
+      "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1NXzljNGtqcGRmcVl0Mk9URWVtUFF6ZGFBbWdJNjh2V29EVF8zWVlrbHk2RnFpQ01SMkZ2OWFseDRwdzJqMUdhVkdfeXJRTm9vNDlLbi02U2c1QklvRFhoUGM4Yw?oc=5",
+      "outlet": "ขอนแก่นลิงก์ Khon Kaen Link",
+      "publishedAt": "2026-11-30T08:00:00.000Z",
+      "sourceId": "vet",
+      "category": "คณะสัตวแพทยศาสตร์",
       "image": null,
       "topic": "study",
       "imageSrc": null
@@ -1762,6 +1773,17 @@
       "imageSrc": null
     },
     {
+      "title": "หารายได้ส่งน้องเรียน หนุ่มนักศึกษา มข. รับจ้างขัดห้องน้ำ",
+      "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1QTmk2ZFpzN2p6bDN4dmQ2RVo2LTZwV3hndGVKdlk4N2thQXFWbTlURVUzOFIxUVRFOU5DRUJTeGdVMkZ5MmRxY25wNA?oc=5",
+      "outlet": "ช่อง 7",
+      "publishedAt": "2026-11-15T08:00:00.000Z",
+      "sourceId": "agri",
+      "category": "คณะเกษตรศาสตร์",
+      "image": null,
+      "topic": "other",
+      "imageSrc": null
+    },
+    {
       "title": "ชื่นชม! ‘นักศึกษา’ ม.ขอนแก่นไม่อายทำกิน ตระเวนรับจ้างล้างห้องน้ำหาเงินจ่ายค่าเทอม",
       "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1VMFphM0NDUmwtMkl0WGpBRFBmUm1mdGpTSkl2bzFfTXg0blYwOUlqVk5iM2t6YUY1ZHFaeHFkUzF5ellOZHlnblNkOEw2MEQxcGFn?oc=5",
       "outlet": "เดลินิวส์",
@@ -2268,17 +2290,6 @@
       "imageSrc": null
     },
     {
-      "title": "บัณฑิตวิทยาลัย มข. จัดงานปฐมนิเทศนักศึกษาใหม่ หลักสูตรสาขาวิชาร่วม ประจำภาคปลาย ปีการศึกษา 2569 เตรียมความพร้อมสู่ก้าวใหม่แห่งการเรียนรู้ - Khon Kaen University",
-      "link": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE5teEc2Rk9wMng1NVhsMkx6d3l5RXNyQnkwdU1CdktDQk0tdDdkQ3dvSVptRnBzdEduaTlTTXhsdlpOVXVBNmww?oc=5",
-      "outlet": "มหาวิทยาลัยขอนแก่น (KKU)",
-      "publishedAt": "2026-11-09T08:00:00.000Z",
-      "sourceId": "gs",
-      "category": "บัณฑิตวิทยาลัย",
-      "image": null,
-      "topic": "study",
-      "imageSrc": null
-    },
-    {
       "title": "บัณฑิตวิทยาลัย มข. จับมือ สำนักงาน ก.พ.ร. จัดกิจกรรม “เปิดบ้าน นปร.” รุ่นที่ 19 ครั้งแรกในภูมิภาค ปั้นผู้นำการเปลี่ยนแปลงภาครัฐรุ่นใหม่ - Khon Kaen University",
       "link": "https://news.google.com/rss/articles/CBMiR0FVX3lxTFBlNmI0RjJNRGU2ZFMxUENzYngxYUtJdTl6RWVnS3FVSWNBMDllOVpaYXVqdmpZUVJQMjBZZlVWY1NjY21YMVNJ?oc=5",
       "outlet": "มหาวิทยาลัยขอนแก่น (KKU)",
@@ -2631,23 +2642,23 @@
       "imageSrc": null
     },
     {
-      "title": "สมเด็จพระกนิษฐาธิราชเจ้า กรมสมเด็จพระเทพรัตนราชสุดาฯ เสด็จฯ ทอดพระเนตรศักยภาพทางการแพทย์ มข. และนิทรรศการ “บริการสุขภาพสู่ชุมชน” - Khon Kaen University",
-      "link": "https://news.google.com/rss/articles/CBMiR0FVX3lxTFBzU1M4cGFPMk9GNWw2dEdFVnJVckN0aXVHTUZ4cmZfMXZYR1ZxbHQtVHo3V3ZrZ1dRX1VBaGQzUm1reWo5SUhN?oc=5",
-      "outlet": "มหาวิทยาลัยขอนแก่น (KKU)",
-      "publishedAt": "2026-10-20T07:00:00.000Z",
-      "sourceId": "med",
-      "category": "คณะแพทยศาสตร์",
-      "image": null,
-      "topic": "activity",
-      "imageSrc": null
-    },
-    {
       "title": "โรงเรียนเตรียมอุดมศึกษา คว้าแชมป์! การแข่งขันตอบปัญหาทางเศรษฐศาสตร์ นานาชาติ ประจำปี 2569 (Economics International Quiz Competition 2026)",
       "link": "https://news.google.com/rss/articles/CBMiR0FVX3lxTFBXLXhyd2E1ZkdEUl83NnNDVjk1SVBnYVZrdXBGOWpZLW02d1VKUU5IMEVCQnFkR0wzRWFILVF0RFlfNnFQY3FV?oc=5",
       "outlet": "มหาวิทยาลัยขอนแก่น (KKU)",
       "publishedAt": "2026-10-20T07:00:00.000Z",
       "sourceId": "econ",
       "category": "คณะเศรษฐศาสตร์",
+      "image": null,
+      "topic": "activity",
+      "imageSrc": null
+    },
+    {
+      "title": "สมเด็จพระกนิษฐาธิราชเจ้า กรมสมเด็จพระเทพรัตนราชสุดาฯ เสด็จฯ ทอดพระเนตรศักยภาพทางการแพทย์ มข. และนิทรรศการ “บริการสุขภาพสู่ชุมชน” - Khon Kaen University",
+      "link": "https://news.google.com/rss/articles/CBMiR0FVX3lxTFBzU1M4cGFPMk9GNWw2dEdFVnJVckN0aXVHTUZ4cmZfMXZYR1ZxbHQtVHo3V3ZrZ1dRX1VBaGQzUm1reWo5SUhN?oc=5",
+      "outlet": "มหาวิทยาลัยขอนแก่น (KKU)",
+      "publishedAt": "2026-10-20T07:00:00.000Z",
+      "sourceId": "med",
+      "category": "คณะแพทยศาสตร์",
       "image": null,
       "topic": "activity",
       "imageSrc": null
@@ -4650,17 +4661,6 @@
       "publishedAt": "2026-07-20T00:10:21.000Z",
       "sourceId": "pharm",
       "category": "คณะเภสัชศาสตร์",
-      "image": null,
-      "topic": "activity",
-      "imageSrc": null
-    },
-    {
-      "title": "สโมสรน.ศ.คณะวิทย์ ม.ขอนแก่น แจงดราม่า ปมใช้เครื่องมือ AI สร้างงานส่งประกวดภาพวาด ขออภัยสื่อสารไม่ชัด",
-      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9xSFljR0NnWU54eDJZZXNfN2tqaVNvYlVDb2g3dWdHWXRtbnRkTi03QnRGR0FOTEpEY2RkRmFJZ243Q0ZxWnJCdXJ6bnFLVmFBUno0YkVNZ2dBNjNRRVQ5WFBPUGt6Zw?oc=5",
-      "outlet": "Matichon Online",
-      "publishedAt": "2026-07-16T07:00:00.000Z",
-      "sourceId": "sci",
-      "category": "คณะวิทยาศาสตร์",
       "image": null,
       "topic": "activity",
       "imageSrc": null
